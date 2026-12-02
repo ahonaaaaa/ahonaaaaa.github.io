@@ -675,6 +675,226 @@
       "observations": []
     },
     {
+      "id": "sadhana-1963",
+      "show": true,
+      "title": "Sādhanā, Kumār aṅk",
+      "title_script": {
+        "text": "সাধনা",
+        "lang": "bn"
+      },
+      "kind": "Periodical",
+      "languages": [
+        "Bengali"
+      ],
+      "place": "Calcutta",
+      "publisher": "",
+      "date": {
+        "display": "Kumār aṅk (children’s number), 1963",
+        "sort": 1963,
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "National Library of India, Kolkata"
+      },
+      "rights": {
+        "status": "in copyright",
+        "basis": "Post-1960 publication, still in copyright. Shown at reduced size for non-commercial research and commentary; rights remain with the publisher."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/sadhana-1963-cover.jpg",
+          "w": 777,
+          "h": 1100,
+          "alt": "Cover of the Bengali magazine Sadhana, children’s number: a painting of figures above a blue wall",
+          "caption": "Cover, Kumār aṅk (children’s number), 1963"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
+    },
+    {
+      "id": "sisusathi-1374",
+      "show": true,
+      "title": "Śiśusāthī",
+      "title_script": {
+        "text": "শিশুসাথী",
+        "lang": "bn"
+      },
+      "kind": "Periodical",
+      "languages": [
+        "Bengali"
+      ],
+      "place": "Calcutta",
+      "publisher": "",
+      "date": {
+        "display": "Baiśākh 1374 (April 1967)",
+        "sort": 1967,
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "Ahona Das, personal collection",
+        "collection": "Bought from a second-hand book seller"
+      },
+      "rights": {
+        "status": "in copyright",
+        "basis": "Post-1960 publication, still in copyright. Shown at reduced size for non-commercial research and commentary; rights remain with the publisher."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/sisusathi-1374-cover.jpg",
+          "w": 777,
+          "h": 1100,
+          "alt": "Cover of Sisusathi, Baishakh 1374: a boy in a cape riding an elephant while two children watch",
+          "caption": "Cover, Baiśākh 1374 (April 1967)"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
+    },
+    {
+      "id": "ananda-1380",
+      "show": true,
+      "title": "Ānanda",
+      "title_script": {
+        "text": "আনন্দ",
+        "lang": "bn"
+      },
+      "kind": "Annual",
+      "languages": [
+        "Bengali"
+      ],
+      "place": "Calcutta",
+      "publisher": "Calcutta Publishers, Calcutta; edited by Dhirendralal Dhar",
+      "date": {
+        "display": "1380 B.S. (1973–74)",
+        "sort": 1973,
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "National Library of India, Kolkata"
+      },
+      "rights": {
+        "status": "in copyright",
+        "basis": "Post-1960 publication, still in copyright. Shown at reduced size for non-commercial research and commentary; rights remain with the publisher."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/ananda-1380-title.jpg",
+          "w": 777,
+          "h": 1100,
+          "alt": "Title page of Ananda, edited by Dhirendralal Dhar, with a woodcut of two figures",
+          "caption": "Title page, 1380 B.S. (1973–74)"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
+    },
+    {
+      "id": "bal-bharati-uchicago",
+      "show": true,
+      "title": "Bāl Bhāratī",
+      "title_script": {
+        "text": "बाल भारती",
+        "lang": "hi"
+      },
+      "kind": "Periodical",
+      "languages": [
+        "Hindi"
+      ],
+      "place": "Delhi",
+      "publisher": "Publications Division, Ministry of Information and Broadcasting, Delhi",
+      "date": {
+        "display": "1973–1980",
+        "sort": 1973.5,
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "University of Chicago Library"
+      },
+      "rights": {
+        "status": "in copyright",
+        "basis": "Post-1960 publication, still in copyright. Shown at reduced size for non-commercial research and commentary; rights remain with the publisher."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/bal-bharati-uchicago-1973-05-cover.jpg",
+          "w": 778,
+          "h": 1100,
+          "alt": "Bal Bharati cover, May 1973: coloured birds on a yellow branching shape",
+          "caption": "Cover, May 1973"
+        },
+        {
+          "src": "/assets/img/archive/bal-bharati-uchicago-1979-02-cover.jpg",
+          "w": 778,
+          "h": 1100,
+          "alt": "Bal Bharati cover, February 1979: large flowers, with the library’s serial label",
+          "caption": "Cover, February 1979"
+        },
+        {
+          "src": "/assets/img/archive/bal-bharati-uchicago-1979-10-cover.jpg",
+          "w": 778,
+          "h": 1100,
+          "alt": "Bal Bharati cover, October 1979: an archer and a flying figure above a burning city, with the library’s serial label",
+          "caption": "Cover, October 1979"
+        },
+        {
+          "src": "/assets/img/archive/bal-bharati-uchicago-1979-11-cover.jpg",
+          "w": 778,
+          "h": 1100,
+          "alt": "Bal Bharati cover, November 1979: children waving from a hot-air balloon, with the library’s serial label",
+          "caption": "Cover, November 1979"
+        },
+        {
+          "src": "/assets/img/archive/bal-bharati-uchicago-1980-02-cover.jpg",
+          "w": 778,
+          "h": 1100,
+          "alt": "Bal Bharati cover, February 1980: two parrots among flowers and butterflies, with the library’s serial label",
+          "caption": "Cover, February 1980"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
+    },
+    {
+      "id": "sandesh-1961-2000",
+      "show": true,
+      "title": "Sandeś: serā upanyās saṅkalan 1961–2000",
+      "title_script": {
+        "text": "সন্দেশ সেরা উপন্যাস সংকলন",
+        "lang": "bn"
+      },
+      "kind": "Book",
+      "languages": [
+        "Bengali"
+      ],
+      "place": "Kolkata",
+      "publisher": "Dey’s Publishing, Kolkata",
+      "date": {
+        "display": "Novels from Sandeś, 1961–2000 (anthology)",
+        "sort": 2000,
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "Centre for Studies in Social Sciences, Calcutta",
+        "collection": "Digitised by the CSSSC"
+      },
+      "rights": {
+        "status": "in copyright",
+        "basis": "Post-1960 publication, still in copyright. Shown at reduced size for non-commercial research and commentary; rights remain with the publisher."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/sandesh-1961-2000-title.jpg",
+          "w": 498,
+          "h": 838,
+          "alt": "Title page of an anthology of the best novels from Sandesh, 1961–2000, published by Dey’s Publishing",
+          "caption": "Title page"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
+    },
+    {
       "id": "sisusathi-1961",
       "show": true,
       "title": "Śiśusāthī",
