@@ -13,7 +13,7 @@ archive_carousel: true
 
 <figure class="pe-header"><img src="/assets/img/writing/motherhood/00-header-first-steps.jpg" width="1600" height="900" alt="A painting of a father kneeling with open arms as a mother steadies a toddler in a cottage garden"><figcaption><span class="pe-src">Vincent van Gogh, <i>First Steps (after Millet)</i>, 1890. Metropolitan Museum of Art, New York.</span></figcaption></figure>
 
-<p class="prose" style="max-width:var(--measure)">This essay gathers figures of the mother and of other women who care for small children: goddesses, nurses, guardians and household protectors, in stone, clay, paint and paper. Some labels name the woman as a mother; others leave open whether she is a mother, a nurse or a goddess, and the captions keep that uncertainty.</p>
+<p class="prose" style="max-width:var(--measure)">An ode to caregiving, this essay brings together the mother and the many others who tend small children (goddesses, nurses, guardians and household protectors) as they appear in stone, clay, paint and paper.</p>
 
 <h2 class="list-sub" style="margin-top:44px">Of Mothers and Goddesses</h2>
 
