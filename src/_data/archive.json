@@ -84,67 +84,6 @@
       ]
     },
     {
-      "id": "akshar-bodh-1878",
-      "show": true,
-      "title": "Akṣar-bōdh",
-      "title_script": {
-        "text": "अक्षरबोध",
-        "lang": "hi"
-      },
-      "kind": "Primer",
-      "languages": [
-        "Hindi"
-      ],
-      "place": "Benares",
-      "maker": "Paṇḍit Lakṣmī Nārāyaṇ (title page); preface signed by Paṇḍit Śām Nārāyan, Qānūngo",
-      "publisher": "Medical Hall Press, Benares",
-      "date": {
-        "display": "1878 (third printing)",
-        "sort": 1878,
-        "basis": "Title page",
-        "certainty": "documented"
-      },
-      "holding": {
-        "library": "Rajnarayan Basu Smriti Pathagar, Paschim Medinipur",
-        "collection": "Digitised by the British Library Endangered Archives Programme (EAP921, Centre for Studies in Social Sciences, Calcutta)",
-        "shelfmark": "EAP921/4/1/27",
-        "link": "https://eap.bl.uk/archive-file/EAP921-4-1-27"
-      },
-      "rights": {
-        "status": "open",
-        "basis": "Published before 1931. Reproduced under the EAP terms for non-commercial academic use, with credit to the original location."
-      },
-      "images": [
-        {
-          "src": "/assets/img/archive/akshar-bodh-1878-cover.jpg",
-          "w": 551,
-          "h": 900,
-          "alt": "Cover of Akshar-bodh, a Hindi primer printed at the Medical Hall Press, Benares, 1878",
-          "caption": "Cover"
-        },
-        {
-          "src": "/assets/img/archive/akshar-bodh-1878-preface.jpg",
-          "w": 648,
-          "h": 900,
-          "alt": "Preface page of Akshar-bodh",
-          "caption": "Preface"
-        }
-      ],
-      "observations": [
-        {
-          "type": "documented",
-          "text": "A Hindi primer prepared for schools in the Bihar circle.",
-          "source": "Title page",
-          "reviewed": false
-        }
-      ],
-      "alphabet": [],
-      "lonlat": [
-        83.0,
-        25.32
-      ]
-    },
-    {
       "id": "anglo-oriental-primer-1889",
       "show": true,
       "hero": 4,
@@ -192,7 +131,8 @@
       "lonlat": [
         81.85,
         25.44
-      ]
+      ],
+      "archive_page": false
     },
     {
       "id": "third-urdu-reader",
@@ -261,111 +201,6 @@
         31.55
       ],
       "undated": true
-    },
-    {
-      "id": "hindustani-reader-1836",
-      "show": true,
-      "title": "Hindustani Reader, No. I",
-      "kind": "Reader",
-      "languages": [
-        "Hindustani",
-        "English"
-      ],
-      "place": "Calcutta",
-      "publisher": "Baptist Mission Press, Calcutta",
-      "date": {
-        "display": "1836",
-        "sort": 1836,
-        "basis": "Title page",
-        "certainty": "documented"
-      },
-      "holding": {
-        "library": "British Library",
-        "shelfmark": "14117.a.8"
-      },
-      "rights": {
-        "status": "open",
-        "basis": "Published before 1931: public domain."
-      },
-      "images": [
-        {
-          "src": "/assets/img/archive/hindustani-reader-1836-title.jpg",
-          "w": 636,
-          "h": 900,
-          "alt": "Title page of the Hindustani Reader No. I, Calcutta, 1836",
-          "caption": "Title page"
-        },
-        {
-          "src": "/assets/img/archive/hindustani-reader-1836-alphabet.jpg",
-          "w": 636,
-          "h": 900,
-          "alt": "The Anglo-Hindustani alphabet, pairing Roman letters with English and Urdu-script example words",
-          "caption": "Anglo-Hindustani alphabet"
-        }
-      ],
-      "alphabet": [
-        "hindustani-reader-1836-alphabet.jpg"
-      ],
-      "observations": [
-        {
-          "type": "documented",
-          "text": "“The Anglo-Hindustani Alphabet, with the powers of the letters”: each Roman letter is given an English example word and a Hindustani word in Perso-Arabic script and in romanisation.",
-          "source": "Alphabet page",
-          "reviewed": false,
-          "img": "hindustani-reader-1836-alphabet.jpg"
-        }
-      ],
-      "lonlat": [
-        88.36,
-        22.57
-      ]
-    },
-    {
-      "id": "sisuranjan-1868",
-      "show": true,
-      "title": "Śiśurañjan",
-      "kind": "Reader",
-      "languages": [
-        "Bengali"
-      ],
-      "place": "Calcutta",
-      "maker": "Chandramohan Chattopadhyay",
-      "date": {
-        "display": "BS 1275 (1868)",
-        "sort": 1868,
-        "basis": "Title page",
-        "certainty": "documented"
-      },
-      "holding": {
-        "library": "British Library",
-        "shelfmark": "VT 970"
-      },
-      "rights": {
-        "status": "open",
-        "basis": "Published before 1931: public domain."
-      },
-      "images": [
-        {
-          "src": "/assets/img/archive/sisuranjan-1868-title.jpg",
-          "w": 636,
-          "h": 900,
-          "alt": "Title page of Sisuranjan, Calcutta, Bengali year 1275",
-          "caption": "Title page"
-        }
-      ],
-      "observations": [
-        {
-          "type": "documented",
-          "text": "The title page addresses the book to boys and girls.",
-          "source": "Title page",
-          "reviewed": false
-        }
-      ],
-      "alphabet": [],
-      "lonlat": [
-        88.36,
-        22.57
-      ]
     },
     {
       "id": "athabalopadesh",
@@ -550,221 +385,376 @@
       "observations": []
     },
     {
-      "id": "sahaj-path-ta-tha-da-dha",
+      "id": "champak-2000",
       "show": true,
-      "title": "Sahaj Path, Part 1 (Rabindranath Tagore; illustrated by Nandalal Bose)",
+      "title": "Champak",
       "title_script": {
-        "text": "সহজ পাঠ",
-        "lang": "bn"
+        "text": "चंपक",
+        "lang": "hi"
       },
-      "kind": "Primer",
+      "kind": "Periodical",
       "languages": [
-        "Bengali"
+        "Hindi"
       ],
-      "place": "Calcutta: Visva-Bharati",
+      "place": "New Delhi",
+      "publisher": "Delhi Press, New Delhi",
       "date": {
-        "display": "first published Baiśākh 1337 (1930); these pages from the reprint of Jyaiṣṭha 1400 (1993)",
-        "sort": 1930,
-        "basis": "Imprint page of the copy: “প্রকাশ: বৈশাখ ১৩৩৭”, reprint list ending “জ্যৈষ্ঠ ১৪০০”, “নন্দলাল বসু-কর্তৃক চিত্রভূষিত”, © Visva-Bharati.",
+        "display": "October 2000 – April 2001",
+        "sort": 2000,
         "certainty": "documented"
       },
       "holding": {
-        "library": "Pages from the Visva-Bharati reprint of 1993. The 1930 edition is held at SOAS Library, London",
-        "shelfmark": "XII.Ben.164.5/36537",
-        "link": "https://digital.soas.ac.uk/AA00000298/00002"
+        "library": "University of Illinois Urbana-Champaign Library",
+        "collection": "Photographed and scanned by Ahona Das"
       },
       "rights": {
-        "status": "review",
-        "basis": "Tagore’s text is public domain in India. Nandalal Bose died in 1966, so his woodcuts enter the public domain in India on 1 January 2027; the pages shown are from a 1993 reprint."
+        "status": "in copyright",
+        "basis": "Post-1960 publication, still in copyright. Shown at reduced size for non-commercial research and commentary; rights remain with the publisher."
       },
       "images": [
         {
-          "src": "/assets/img/archive/sahaj-path-i-ii.jpg",
-          "w": 900,
-          "h": 1266,
-          "alt": "Bengali primer page 2: a cut of two birds facing a tree, the letters ই ঈ and a two-line rhyme",
-          "caption": "ই ঈ (p. 2)"
+          "src": "/assets/img/archive/champak-2000-10-1-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Champak cover, October 2000 (first issue): a skeleton barber cutting a startled man's hair",
+          "caption": "Cover, October 2000 (first issue)"
         },
         {
-          "src": "/assets/img/archive/sahaj-path-o-au.jpg",
-          "w": 900,
-          "h": 1268,
-          "alt": "Bengali primer page 6: a cut of a woman cooking at a pot on a stove, the letters ও ঔ and a two-line rhyme",
-          "caption": "ও ঔ (p. 6)"
+          "src": "/assets/img/archive/champak-2000-10-2-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Champak cover, October 2000 (second issue): a boy setting off a firecracker beside a sleeping policeman",
+          "caption": "Cover, October 2000 (second issue)"
         },
         {
-          "src": "/assets/img/archive/sahaj-path-nya.jpg",
-          "w": 350,
-          "h": 492,
-          "alt": "Bengali primer page 10: a small cut of a sleeping child, the letter ঞ and a two-line rhyme",
-          "caption": "ঞ (p. 10)"
+          "src": "/assets/img/archive/champak-2001-04-1-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Champak cover, April 2001 (first issue): a boy blowing a party horn that zigzags into the sky",
+          "caption": "Cover, April 2001 (first issue)"
         },
         {
-          "src": "/assets/img/archive/sahaj-path-ta-tha-da-dha.jpg",
-          "w": 339,
-          "h": 508,
-          "alt": "Bengali primer page 13: a black-and-white cut of a figure sitting in a tree, the letters ত থ দ ধ, and a two-line rhyme",
-          "caption": "ত থ দ ধ (p. 13)"
+          "src": "/assets/img/archive/champak-uiuc-envelopes-1.jpg",
+          "w": 1050,
+          "h": 1400,
+          "alt": "Issues of Champak filed in white library envelopes",
+          "caption": "Issues filed in the library’s envelopes"
+        },
+        {
+          "src": "/assets/img/archive/champak-uiuc-envelopes-2.jpg",
+          "w": 1050,
+          "h": 1400,
+          "alt": "Two rows of Champak issues in library envelopes, laid out on a table",
+          "caption": "Issues laid out for reading"
         }
       ],
-      "alphabet": [
-        "sahaj-path-i-ii.jpg",
-        "sahaj-path-o-au.jpg",
-        "sahaj-path-nya.jpg",
-        "sahaj-path-ta-tha-da-dha.jpg"
-      ],
-      "observations": [
-        {
-          "type": "documented",
-          "text": "The page sets the letters ত থ দ ধ under a picture of a figure in a tree, followed by the rhyme “ত থ দ ধ বলে ভাই / আম পাড়ি চলো যাই” (ta tha da dha bale bhāi / ām pāṛi calo yāi: “ta tha da dha says, brother, / let’s go and pick mangoes”). Page number 13.",
-          "source": "p. 13",
-          "reviewed": false,
-          "img": "sahaj-path-ta-tha-da-dha.jpg"
-        },
-        {
-          "type": "documented",
-          "text": "The page sets ই ঈ under a cut of two birds and a tree, with the rhyme “হ্রস্ব ই দীর্ঘ ঈ / বসে খায় ক্ষীর খই” (hrasva i dīrgha ī / base khāy kṣīr khai: “short i, long ī / sit and eat kheer and puffed rice”). Page number 2.",
-          "source": "p. 2",
-          "reviewed": false,
-          "img": "sahaj-path-i-ii.jpg"
-        },
-        {
-          "type": "documented",
-          "text": "The page sets ও ঔ under a cut of a woman stirring a cooking pot, with the rhyme “ডাক পাড়ে ও ঔ / ভাত আনো বড়ো বৌ” (ḍāk pāṛe o au / bhāt āno baṛo bau: “o and au call out: / bring the rice, elder bride”). Page number 6.",
-          "source": "p. 6",
-          "reviewed": false,
-          "img": "sahaj-path-o-au.jpg"
-        },
-        {
-          "type": "documented",
-          "text": "The page sets ঞ under a cut of a child lying down, with a rhyme beginning “খিদে পায়, খুকি ঞ” (khide pāy, khuki ña: “hungry, little girl ña…”). The second line is too small to read reliably in this scan. Page number 10.",
-          "source": "p. 10",
-          "reviewed": false,
-          "img": "sahaj-path-nya.jpg"
-        },
-        {
-          "type": "documented",
-          "text": "The imprint page names the book as Sahaj Path, illustrated by Nandalal Bose (“নন্দলাল বসু-কর্তৃক চিত্রভূষিত”), first published Baiśākh 1337 and reprinted many times up to Jyaiṣṭha 1400.",
-          "source": "imprint page",
-          "reviewed": false
-        },
-        {
-          "type": "documented",
-          "text": "The imprint page names the book as Sahaj Path, illustrated by Nandalal Bose (“নন্দলাল বসু-কর্তৃক চিত্রভূষিত”), first published Baiśākh 1337 and reprinted many times up to Jyaiṣṭha 1400.",
-          "source": "imprint page",
-          "reviewed": false
-        },
-        {
-          "type": "documented",
-          "text": "The imprint page names the book as Sahaj Path, illustrated by Nandalal Bose (“নন্দলাল বসু-কর্তৃক চিত্রভূষিত”), first published Baiśākh 1337 and reprinted many times up to Jyaiṣṭha 1400.",
-          "source": "imprint page",
-          "reviewed": false
-        },
-        {
-          "type": "documented",
-          "text": "The imprint page names the book as Sahaj Path, illustrated by Nandalal Bose (“নন্দলাল বসু-কর্তৃক চিত্রভূষিত”), first published Baiśākh 1337 and reprinted many times up to Jyaiṣṭha 1400.",
-          "source": "imprint page",
-          "reviewed": false
-        }
-      ]
+      "alphabet": [],
+      "observations": []
     },
     {
-      "id": "travelling-game-india-bl",
+      "id": "lotpot-1992",
       "show": true,
-      "title": "A Travelling Game of India",
-      "kind": "Game",
+      "title": "Lotpot",
+      "title_script": {
+        "text": "लोटपोट",
+        "lang": "hi"
+      },
+      "kind": "Periodical",
       "languages": [
-        "English"
+        "Hindi"
       ],
-      "place": "London",
+      "place": "New Delhi",
+      "publisher": "Mayapuri Group, New Delhi",
       "date": {
-        "display": "by 1858",
-        "sort": 1858,
-        "basis": "British Museum receipt stamp, 21 DE 58",
+        "display": "1992–2000",
+        "sort": 1992,
         "certainty": "documented"
       },
       "holding": {
-        "library": "British Library",
-        "shelfmark": "1298.a.31"
+        "library": "University of Illinois Urbana-Champaign Library",
+        "collection": "Photographed and scanned by Ahona Das"
       },
       "rights": {
-        "status": "open",
-        "basis": "Published before 1931: public domain."
+        "status": "in copyright",
+        "basis": "Post-1960 publication, still in copyright. Shown at reduced size for non-commercial research and commentary; rights remain with the publisher."
       },
       "images": [
         {
-          "src": "/assets/img/gallery/bl-reading-rooms-2026/05-travelling-game-india-case.jpg",
-          "w": 787,
-          "h": 1400,
-          "alt": "Illustrated case of A Travelling Game of India",
-          "caption": "Cover, the case: “Travelling Game of India, Amusing & Instructive”"
+          "src": "/assets/img/archive/lotpot-1992-07-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Lotpot cover, issue 1059 (July 1992): a large man scratching his head after a bath",
+          "caption": "Cover, issue 1059 (July 1992)"
         },
         {
-          "src": "/assets/img/gallery/bl-reading-rooms-2026/06-travelling-game-india-map.jpg",
-          "w": 1400,
-          "h": 788,
-          "alt": "Folding map of India laid out with the game’s guidebook, cards and teetotum",
-          "caption": "The folding map, “designed to afford instruction and amusement in the home circle”, with its guidebook, picture cards and teetotum"
+          "src": "/assets/img/archive/lotpot-2000-08-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Lotpot cover, issue 1480 (August 2000): Motu and a friend squeezed into a small red car",
+          "caption": "Cover, issue 1480 (August 2000)"
         },
         {
-          "src": "/assets/img/gallery/bl-reading-rooms-2026/07-travelling-game-india-card.jpg",
-          "w": 787,
-          "h": 1400,
-          "alt": "Picture card No. 1 from A Travelling Game of India",
-          "caption": "Picture card No. 1"
+          "src": "/assets/img/archive/lotpot-khel-khel-mein-seekho.jpg",
+          "w": 1100,
+          "h": 1375,
+          "alt": "Comic page Khel khel mein seekho: children learn to use a computer and its keyboard",
+          "caption": "“Khel khel meṁ sīkho” (Learn while you play): a comic about using a computer, issue 1161, p. 46"
         },
         {
-          "src": "/assets/img/gallery/bl-reading-rooms-2026/08-travelling-game-india-teetotum.jpg",
-          "w": 787,
-          "h": 1400,
-          "alt": "Teetotum and markers with a British Museum receipt stamp",
-          "caption": "Teetotum and markers, with the British Museum receipt stamp “21 DE 58”"
+          "src": "/assets/img/archive/lotpot-makkhiyan-jasoosi.jpg",
+          "w": 1100,
+          "h": 1375,
+          "alt": "Article Ab makkhiyan bhi jasoosi karengi, with a cartoon of a fly and a scientist",
+          "caption": "“Ab makkhiyāṁ bhī jāsūsī kareṁgī” (Now even flies will spy): a science column, issue 1161, p. 5"
         },
         {
-          "src": "/assets/img/gallery/bl-reading-rooms-2026/09-travelling-game-india-wrapper.jpg",
-          "w": 787,
-          "h": 1400,
-          "alt": "Printed wrapper with publishers’ names and price",
-          "caption": "Wrapper for the teetotum and markers. London: Thomas Hatchard; Simpkin, Marshall & Co.; Edinburgh: Oliver & Boyd; Liverpool: Arthur Newling. “Price 7s. 6d., with Map, in Case, and 36 Illustrations.”"
+          "src": "/assets/img/archive/lotpot-2000-08-06-chamatkar.jpg",
+          "w": 1100,
+          "h": 1375,
+          "alt": "Page headed Chamatkar with a rabbit mascot and drawings of a bowl of water experiment",
+          "caption": "“Camatkār” (Miracle): an experiment with matchsticks and water, 6 August 2000, p. 2"
+        },
+        {
+          "src": "/assets/img/archive/lotpot-2000-08-06-preetibhoj.jpg",
+          "w": 1100,
+          "h": 1375,
+          "alt": "Comic page Preetibhoj featuring Shekhchilli, with witches around a crystal ball",
+          "caption": "“Prītibhoj” (The feast): a Shekhchilli comic, 6 August 2000, p. 21"
         }
       ],
-      "observations": [],
-      "source": "gallery"
+      "alphabet": [],
+      "observations": []
     },
     {
-      "id": "ior-dpi-conference-1917",
+      "id": "bal-bharati-1970s",
       "show": true,
-      "title": "Report of the Conference of Directors of Public Instruction, Delhi, January 1917",
-      "kind": "Report",
+      "title": "Bāl Bhāratī",
+      "title_script": {
+        "text": "बाल भारती",
+        "lang": "hi"
+      },
+      "kind": "Periodical",
       "languages": [
-        "English"
+        "Hindi"
       ],
       "place": "Delhi",
+      "publisher": "Publications Division, Ministry of Information and Broadcasting, Delhi",
       "date": {
-        "display": "1917",
-        "sort": 1917,
-        "basis": "Printed on the item",
+        "display": "1970–1980",
+        "sort": 1970,
         "certainty": "documented"
       },
       "holding": {
-        "library": "British Library",
-        "shelfmark": "India Office Records V/27/860/9"
+        "library": "Internet Archive (archive.org)",
+        "collection": "Digitised copies",
+        "link": "https://archive.org/search?query=%22Bal+Bharati%22+magazine"
       },
       "rights": {
-        "status": "open",
-        "basis": "Published before 1931: public domain."
+        "status": "in copyright",
+        "basis": "Post-1960 publication, still in copyright. Shown at reduced size for non-commercial research and commentary; rights remain with the publisher."
       },
       "images": [
         {
-          "src": "/assets/img/gallery/bl-reading-rooms-2026/03-directors-public-instruction-1917.jpg",
-          "w": 787,
-          "h": 1400,
-          "alt": "Printed title of the 1917 report of the Conference of Directors of Public Instruction",
-          "caption": "Title page. Delhi: Superintendent Government Printing, India"
+          "src": "/assets/img/archive/bal-bharati-1970-01-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Bal Bharati cover, January 1970, Republic Day special: figures in traditional dress carrying gifts",
+          "caption": "Cover, January 1970 (Republic Day issue)"
+        },
+        {
+          "src": "/assets/img/archive/bal-bharati-1971-08-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Bal Bharati cover, August 1971: a boy and girl feeding pigeons",
+          "caption": "Cover, August 1971"
+        },
+        {
+          "src": "/assets/img/archive/bal-bharati-1973-02-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Bal Bharati cover, February 1973: a king on a throne with courtiers",
+          "caption": "Cover, February 1973"
+        },
+        {
+          "src": "/assets/img/archive/bal-bharati-1975-08-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Bal Bharati cover, August 1975: colourful birds, with a library catalogue slip",
+          "caption": "Cover, August 1975"
+        },
+        {
+          "src": "/assets/img/archive/bal-bharati-1977-02-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Bal Bharati cover, February 1977: a toy train with animals, with a library catalogue slip",
+          "caption": "Cover, February 1977"
+        },
+        {
+          "src": "/assets/img/archive/bal-bharati-1980-04-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Bal Bharati cover, April 1980: a flute player among flowers and birds",
+          "caption": "Cover, April 1980"
         }
       ],
-      "observations": [],
-      "source": "gallery"
+      "alphabet": [],
+      "observations": []
+    },
+    {
+      "id": "chandamama-1972",
+      "show": true,
+      "title": "Candāmāmā",
+      "title_script": {
+        "text": "चन्दामामा",
+        "lang": "hi"
+      },
+      "kind": "Periodical",
+      "languages": [
+        "Hindi"
+      ],
+      "place": "Madras",
+      "publisher": "Chandamama Publications, Madras",
+      "date": {
+        "display": "1972–2006",
+        "sort": 1972,
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "University of Illinois Urbana-Champaign Library",
+        "collection": "Photographed and scanned by Ahona Das"
+      },
+      "rights": {
+        "status": "in copyright",
+        "basis": "Post-1960 publication, still in copyright. Shown at reduced size for non-commercial research and commentary; rights remain with the publisher."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/chandamama-1972-01-cover.jpg",
+          "w": 935,
+          "h": 1210,
+          "alt": "Chandamama cover, January 1972: a mythological battle scene",
+          "caption": "Cover, January 1972"
+        },
+        {
+          "src": "/assets/img/archive/chandamama-1972-08-cover.jpg",
+          "w": 914,
+          "h": 1287,
+          "alt": "Chandamama cover, August 1972: two wrestlers in a temple courtyard",
+          "caption": "Cover, August 1972"
+        },
+        {
+          "src": "/assets/img/archive/chandamama-1972-12-cover.jpg",
+          "w": 914,
+          "h": 1287,
+          "alt": "Chandamama cover, December 1972: a king in a palace looking out over a lake",
+          "caption": "Cover, December 1972"
+        },
+        {
+          "src": "/assets/img/archive/chandamama-1981-03-cover.jpg",
+          "w": 661,
+          "h": 863,
+          "alt": "Chandamama cover, March 1981: deer in a forest beside a sleeping lion",
+          "caption": "Cover, March 1981 (English edition)"
+        },
+        {
+          "src": "/assets/img/archive/chandamama-2001-05-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Chandamama cover, May 2001: a dancing woman in a royal court",
+          "caption": "Cover, May 2001"
+        },
+        {
+          "src": "/assets/img/archive/chandamama-2006-06-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Chandamama cover, June 2006: two women in a palace",
+          "caption": "Cover, June 2006"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
+    },
+    {
+      "id": "cleveland-mother-goddess",
+      "show": true,
+      "title": "Mother Goddess",
+      "kind": "Museum object",
+      "languages": [],
+      "place": "Northwestern India, Rajasthan, Udaipur District",
+      "date": {
+        "display": "AD 400s–500s (museum label); c. 600 (museum catalogue)",
+        "sort": 550,
+        "certainty": "uncertain"
+      },
+      "holding": {
+        "library": "The Cleveland Museum of Art",
+        "shelfmark": "1970.12",
+        "link": "https://clevelandart.org/art/1970.12",
+        "collection": "Purchase from the J. H. Wade Fund"
+      },
+      "rights": {
+        "status": "open",
+        "basis": "Photographed by Ahona Das in the museum; the museum releases this work's record as CC0."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/cleveland-mother-goddess.jpg",
+          "w": 933,
+          "h": 1400,
+          "alt": "Schist sculpture of a standing mother goddess holding the wrist of a toddler at her side",
+          "caption": "Schist. From the museum label: one of a set of seven or eight mother goddesses placed in side chambers near the entrance to Hindu temples. She holds her toddler’s wrist to guide him."
+        },
+        {
+          "src": "/assets/img/archive/cleveland-mother-goddess-detail.jpg",
+          "w": 933,
+          "h": 1400,
+          "alt": "Detail: the toddler holding the goddess's hand",
+          "caption": "Detail: the toddler at her side"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
+    },
+    {
+      "id": "cleveland-mithila-ball",
+      "show": true,
+      "title": "Three Figures: woman with two children playing ball",
+      "kind": "Museum object",
+      "languages": [],
+      "place": "Eastern India, Bihar, Mithila (Madhubani) school",
+      "date": {
+        "display": "1900s",
+        "sort": 1950,
+        "certainty": "approximate"
+      },
+      "holding": {
+        "library": "The Cleveland Museum of Art",
+        "shelfmark": "2005.77",
+        "link": "https://clevelandart.org/art/2005.77",
+        "collection": "Gift of Pamela Elizabeth Ward in loving memory of her parents, William E. and Evelyn Svec Ward"
+      },
+      "rights": {
+        "status": "open",
+        "basis": "Photographed by Ahona Das in the museum; the museum releases this work's record as CC0."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/cleveland-mithila-ball-game.jpg",
+          "w": 933,
+          "h": 1400,
+          "alt": "Mithila painting of a woman and two children with balls and a net",
+          "caption": "Ink and colour on paper"
+        },
+        {
+          "src": "/assets/img/archive/cleveland-mithila-ball-game-detail.jpg",
+          "w": 1100,
+          "h": 733,
+          "alt": "Detail: the woman raising her hand toward the balls",
+          "caption": "Detail"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
     }
   ]
 }

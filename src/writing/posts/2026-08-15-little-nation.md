@@ -7,6 +7,7 @@ thumb: "/assets/img/writing/little-nation/01-chandamama-1950.jpg"
 wide: true
 templateEngineOverride: njk
 permalink: /writing/little-nation/
+archive_carousel: true
 ---
 
 <p class="prose">Snippets from the archive on Indian independence, where the child stands in for the nation’s future.</p>

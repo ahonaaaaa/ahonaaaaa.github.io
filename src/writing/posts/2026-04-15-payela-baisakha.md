@@ -8,6 +8,7 @@ thumb_pin: true
 wide: true
 templateEngineOverride: njk
 permalink: /writing/payela-baisakha/
+archive_carousel: true
 ---
 
 <figure class="pe-header" style="max-width:520px;margin-inline:auto"><img src="/assets/img/writing/payela-baisakha/01.jpg" width="960" height="1200" alt="Title card: Paẏelā Baiśākha, Flashbacks, 1906–1911. What this day looked like in Bengal 100 years ago!"></figure>

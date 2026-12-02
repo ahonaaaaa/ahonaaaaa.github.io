@@ -222,7 +222,7 @@ export default function (eleventyConfig) {
         posts: pick(posts, (p) => [p.data.title, p.data.summary, (p.data.tags || []).join(" "), p.data.category, p.data.cv && p.data.cv.title].join(" ")),
         notes: pick(notes, (p) => [p.data.title, p.data.summary].join(" ")),
         talks: pick(entries, (e) => [e.data.title, e.data.venue, e.data.detail].join(" ")).sort((a, b) => { const k = (e) => (e.data.when instanceof Date ? e.data.when.toISOString() : String(e.data.when || "")); return k(b).localeCompare(k(a)); }),
-        archive: arch.filter((i) => i.show !== false && !i.embargo && ((t.archive_kinds || []).includes(i.kind) || (t.archive_multilingual && (i.languages || []).length > 1) || hit([i.title, i.kind].join(" ")))),
+        archive: arch.filter((i) => i.show !== false && !i.embargo && !i.pending && ((t.archive_kinds || []).includes(i.kind) || (t.archive_multilingual && (i.languages || []).length > 1) || hit([i.title, i.kind].join(" ")))),
       };
     });
   });
@@ -278,6 +278,7 @@ export default function (eleventyConfig) {
   );
 
   eleventyConfig.addFilter("shown", (items) => (items || []).filter((i) => i.show));
+  eleventyConfig.addFilter("onArchivePage", (items) => (items || []).filter((i) => i.archive_page !== false && !(i.pending && !PREVIEW)));
   eleventyConfig.addFilter("hidden", (items) => (items || []).filter((i) => !i.show));
   eleventyConfig.addFilter("heroItems", (items) =>
     (items || []).filter((i) => i.show && i.hero && !i.embargo).sort((a, b) => a.hero - b.hero)
