@@ -466,8 +466,8 @@
       "place": "New Delhi",
       "publisher": "Mayapuri Group, New Delhi",
       "date": {
-        "display": "1992–2000",
-        "sort": 1992,
+        "display": "1991–2000",
+        "sort": 1991,
         "certainty": "documented"
       },
       "holding": {
@@ -492,6 +492,27 @@
           "h": 1287,
           "alt": "Lotpot cover, issue 1480 (August 2000): Motu and a friend squeezed into a small red car",
           "caption": "Cover, issue 1480 (August 2000)"
+        },
+        {
+          "src": "/assets/img/archive/lotpot-1991-06-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Lotpot cover, June 1991, with a previous owner’s signature",
+          "caption": "Cover, June 1991 (with a previous owner’s signature)"
+        },
+        {
+          "src": "/assets/img/archive/lotpot-1993-03-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Lotpot cover, March 1993, with a previous owner’s signature",
+          "caption": "Cover, March 1993 (with a previous owner’s signature)"
+        },
+        {
+          "src": "/assets/img/archive/lotpot-1994-07-cover.jpg",
+          "w": 910,
+          "h": 1287,
+          "alt": "Lotpot cover, July 1994, with a previous owner’s signature",
+          "caption": "Cover, July 1994 (with a previous owner’s signature)"
         },
         {
           "src": "/assets/img/archive/lotpot-khel-khel-mein-seekho.jpg",
@@ -520,6 +541,52 @@
           "h": 1375,
           "alt": "Comic page Preetibhoj featuring Shekhchilli, with witches around a crystal ball",
           "caption": "“Prītibhoj” (The feast): a Shekhchilli comic, 6 August 2000, p. 21"
+        },
+        {
+          "src": "/assets/img/archive/lotpot-1161-robot.jpg",
+          "w": 880,
+          "h": 1100,
+          "alt": "Lotpot news page: a schoolgirl from Lucknow shows her robot, which won a silver medal in Toronto in March 1994",
+          "caption": "“Bhāratīy chātrā ku. Jūlī ke robot ko rajat padak milā” (Indian student Julie’s robot wins silver): a news page, issue 1161, p. 30"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
+    },
+    {
+      "id": "uiuc-hindi-magazine-envelope",
+      "show": true,
+      "title": "Hindi children’s magazine",
+      "title_script": {
+        "text": "अपनी अपनी आदत",
+        "lang": "hi"
+      },
+      "kind": "Periodical",
+      "languages": [
+        "Hindi"
+      ],
+      "place": "",
+      "publisher": "",
+      "date": {
+        "display": "Post-1960 (issue not identified)",
+        "sort": 1990,
+        "certainty": "uncertain"
+      },
+      "holding": {
+        "library": "University of Illinois Urbana-Champaign Library",
+        "collection": "Photographed and scanned by Ahona Das"
+      },
+      "rights": {
+        "status": "in copyright",
+        "basis": "Post-1960 publication, still in copyright. Shown at reduced size for non-commercial research and commentary; rights remain with the publisher."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/hindi-magazine-envelope.jpg",
+          "w": 1100,
+          "h": 619,
+          "alt": "A Hindi children’s magazine open at the story Apni apni aadat, with an old postal envelope tucked between the pages; the address is blurred",
+          "caption": "“Apnī apnī ādat” (Each to their habit), p. 19, with a postal envelope left between the pages (address blurred)"
         }
       ],
       "alphabet": [],
