@@ -99,6 +99,7 @@ export default function (eleventyConfig) {
   });
 
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
+  eleventyConfig.addPassthroughCopy({ "src/CNAME": "CNAME" });
   // Public build: remove the files of embargoed images that no public page uses, so they cannot be fetched by URL.
   eleventyConfig.on("eleventy.after", async ({ dir }) => {
     if (PREVIEW) return;
