@@ -1,0 +1,36 @@
+---
+layout: base.njk
+---
+{% if private %}<p class="not-owner meta" style="margin-top:40px">This page is not public yet.</p>
+<p class="owner-only embargo-note">Private: only you can see this post. It is not on the public site.</p>
+{% endif %}<article class="{{ 'owner-only ' if private }}{{ 'tr-wide' if wide else 'narrow' }}{{ ' big-imgs' if big_images }}" style="margin:0 auto">
+  <header class="post-head">
+    <p class="eyebrow">{{ category or "Blog" }} · {% if date_label %}{{ date_label }}{% elif date_unknown %}<span class="date-tbc">Date to be confirmed</span>{% else %}<time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>{% endif %}</p>
+    <h1>{% if title_html %}{{ title_html | safe }}{% else %}{{ title }}{% endif %}</h1>
+    {% if summary %}<p class="lede">{{ summary | safe }}</p>{% endif %}
+  </header>
+  {% if wide %}{{ content | safe }}{% else %}<div class="prose">
+{{ content | safe }}
+  </div>{% endif %}
+  {% include "share.njk" %}
+  {%- set pool = collections.posts | concat(collections.reviews) | concat(collections.interviews) %}
+  {%- set rel = pool | relatedPosts(page.url, collections.themePages) %}
+  {%- if rel | length %}
+  <section class="related no-print" aria-labelledby="rel-h">
+    <div class="section-head"><h2 id="rel-h">More like this</h2><a href="/writing/">All posts →</a></div>
+    <div class="carousel" data-hcarousel>
+      <button class="car-btn prev" type="button" aria-label="Previous posts" data-car-prev>‹</button>
+      <ul class="car-track" tabindex="0">
+        {%- for p in rel %}{%- set img = p | postThumb %}
+        <li class="car-card{% if img %} has-img{% endif %}{% if p.data.private %} owner-only{% endif %}">{% if img %}<img class="car-img{% if p.data.thumb_fit == "contain" %} fit{% endif %}" src="{{ img }}" alt="" loading="lazy" onerror="this.parentNode.classList.remove('has-img');this.remove()">{% endif %}
+          <div class="car-body"><p class="car-meta">{{ p.data.category }}<br>{{ p.date | readableDate }}</p><h3><a href="{{ p.data.external_url or p.url }}">{{ p.data.title }}</a>{% if p.data.external_url %} <span aria-label="(opens the original publication)">↗</span>{% endif %}</h3></div>
+        </li>
+        {%- endfor %}
+      </ul>
+      <button class="car-btn next" type="button" aria-label="Next posts" data-car-next>›</button>
+    </div>
+  </section>
+  {%- endif %}
+  {% if cv %}<p class="meta" style="margin-top:32px">This appears on my <a href="/cv/">CV</a> under {{ cv.section }}.</p>{% endif %}
+  <p style="margin-top:32px">{% if back %}<a href="{{ back.url }}">{{ back.label }}</a>{% elif category == "Book reviews" %}<a href="/writing/#reviews">← All reviews</a>{% elif category == "Conversations" %}<a href="/writing/#interviews">← All interviews</a>{% elif in_writing == false %}<a href="/conferences/">← Conferences &amp; events</a>{% else %}<a href="/writing/">← All blog posts</a>{% endif %}</p>
+</article>

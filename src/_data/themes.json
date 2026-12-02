@@ -1,0 +1,184 @@
+{
+  "_comment": "The research tags on the home page. Each tag page lists everything on the site whose title, summary or tags contain one of the `words` (case-insensitive), plus archive items of the listed `archive_kinds`. A post, note or CV entry can also be placed under a theme by hand with `themes: [slug]` in its front matter.",
+  "themes": [
+    {
+      "slug": "childrens-literature",
+      "label": "Children’s literature",
+      "words": [
+        "children’s lit",
+        "children's lit",
+        "children’s book",
+        "childrens book",
+        "fairy tale",
+        "rupkatha",
+        "rhyme",
+        "story",
+        "stories",
+        "primer",
+        "periodical",
+        "magazine",
+        "translation"
+      ],
+      "archive_kinds": [
+        "Primer",
+        "Reader",
+        "Periodical",
+        "Textbook"
+      ]
+    },
+    {
+      "slug": "history-of-childhood",
+      "label": "History of childhood",
+      "words": [
+        "childhood",
+        "child",
+        "girlhood",
+        "playground",
+        "play",
+        "children"
+      ],
+      "archive_kinds": []
+    },
+    {
+      "slug": "book-history",
+      "label": "Book history and print culture",
+      "words": [
+        "print",
+        "book history",
+        "periodical",
+        "magazine",
+        "press",
+        "publishing"
+      ],
+      "archive_kinds": [
+        "Primer",
+        "Reader",
+        "Periodical",
+        "Textbook"
+      ]
+    },
+    {
+      "slug": "colonial-education",
+      "label": "Colonial education",
+      "words": [
+        "classroom",
+        "school",
+        "education",
+        "empire",
+        "imperial",
+        "colonial",
+        "primer",
+        "textbook",
+        "pedagog"
+      ],
+      "archive_kinds": [
+        "Primer",
+        "Reader",
+        "Textbook"
+      ]
+    },
+    {
+      "slug": "primers-and-periodicals",
+      "label": "Primers and periodicals",
+      "words": [
+        "primer",
+        "periodical",
+        "magazine"
+      ],
+      "archive_kinds": [
+        "Primer",
+        "Reader",
+        "Periodical"
+      ]
+    },
+    {
+      "slug": "sensory-history",
+      "label": "Sensory history",
+      "words": [
+        "sensory",
+        "senses",
+        "culinary",
+        "kitchen",
+        "food",
+        "taste",
+        "colour",
+        "color"
+      ],
+      "archive_kinds": []
+    },
+    {
+      "slug": "material-culture",
+      "label": "Material culture",
+      "words": [
+        "material",
+        "thing",
+        "object",
+        "kitchen",
+        "locomotive",
+        "playground",
+        "technology",
+        "toy",
+        "doll"
+      ],
+      "archive_kinds": []
+    },
+    {
+      "slug": "girlhood-and-gender",
+      "label": "Girlhood and gender",
+      "words": [
+        "girl",
+        "gender",
+        "women",
+        "feminist",
+        "bride",
+        "amma"
+      ],
+      "archive_kinds": []
+    },
+    {
+      "slug": "multilingual-archives",
+      "label": "Multilingual archives",
+      "words": [
+        "urdu",
+        "hindi",
+        "bengali",
+        "bangla",
+        "multilingual",
+        "translation",
+        "vocabulary"
+      ],
+      "archive_kinds": [],
+      "archive_multilingual": true,
+      "see_also": [
+        {
+          "url": "/atlas/",
+          "label": "Alphabet Atlas"
+        },
+        {
+          "url": "/resources/",
+          "label": "Digitised collections"
+        }
+      ]
+    },
+    {
+      "slug": "digital-humanities",
+      "label": "Digital humanities",
+      "words": [
+        "digital",
+        "atlas",
+        "database"
+      ],
+      "archive_kinds": [],
+      "see_also": [
+        {
+          "url": "/atlas/",
+          "label": "Alphabet Atlas"
+        },
+        {
+          "url": "/archive/",
+          "label": "Archive"
+        }
+      ]
+    }
+  ]
+}

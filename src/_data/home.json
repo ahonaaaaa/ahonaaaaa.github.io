@@ -1,0 +1,4 @@
+{
+  "_comment": "Order of the 'Recent blog posts' carousel on the home page. Leave 'featured' empty to show the newest posts automatically; list post titles (drag to reorder in the dashboard) to choose and order them yourself.",
+  "featured": []
+}

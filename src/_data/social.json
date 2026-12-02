@@ -1,0 +1,20 @@
+{
+  "_comment": "Social links. 'profiles' are shown in the footer; set show:false to hide one, or add a new entry. 'share' are the share buttons under each post; set show:true/false to choose. Edited from the site dashboard (Settings → Social).",
+  "profiles": [
+    { "network": "x", "label": "X (Twitter) · @aahonaaa", "url": "https://x.com/aahonaaa", "show": true },
+    { "network": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/ahonaaa/", "show": true },
+    { "network": "wordpress", "label": "WordPress blog", "url": "https://downtherabbithole482.wordpress.com/", "show": true },
+    { "network": "instagram", "label": "Instagram · @readingwithahona", "url": "https://www.instagram.com/readingwithahona", "show": true },
+    { "network": "instagram", "label": "Instagram · @wordsundermyfeet", "url": "https://www.instagram.com/wordsundermyfeet", "show": true }
+  ],
+  "share": [
+    { "network": "x", "label": "X", "show": true },
+    { "network": "linkedin", "label": "LinkedIn", "show": true },
+    { "network": "wordpress", "label": "WordPress", "show": true },
+    { "network": "facebook", "label": "Facebook", "show": false },
+    { "network": "bluesky", "label": "Bluesky", "show": false },
+    { "network": "whatsapp", "label": "WhatsApp", "show": false },
+    { "network": "email", "label": "Email", "show": false },
+    { "network": "copy", "label": "Copy link (for Instagram)", "show": true }
+  ]
+}

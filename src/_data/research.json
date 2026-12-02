@@ -1,0 +1,48 @@
+{
+  "dissertation": {
+    "title": "The Child, The Book, and Other Things",
+    "subtitle": "Sensory and Material Cultures of Childhood in India",
+    "period": "1890–1960",
+    "summary": "From the late nineteenth to mid-twentieth century in India, writing for children was crowded with things: consumer goods like books and toys, food, technological marvels, and other childhood things. My research examines the representation of children’s interactions with and sensory experiences of such things in Hindi children’s literature, with comparisons to contemporary Urdu and Bengali children’s literature.",
+    "archive": "My archive is grounded in textual materials, including primers, textbooks, and periodicals.",
+    "questions": "How do texts translate sensory experience into literary forms? How do specific genres (periodicals, primers, advertisements, autobiographies, short stories) construct childhood differently through sensory description and object-worlds?",
+    "position": "My research is situated at the intersection of South Asian studies, children’s literature, book history, and sensory and material culture.",
+    "significance": [
+      "This study intends to address several gaps. Firstly, the sensory worlds of childhood remain understudied within anglophone scholarship on Indian children’s literature. Secondly, scholarship on the history of Indian children's literature has overlooked representations of everyday objects of childhood.",
+      "Scholarship has privileged what children’s literature tried to teach children over how it constructed childhood as a sensory, material, and embodied experience.",
+      "It extends Anglophone debates on the commodification of childhood into a postcolonial and multilingual frame, while also offering South Asian literary history new ways of thinking about the role of objects, both real and imagined, in shaping readerly subjectivities."
+    ]
+  },
+  "areas": [
+    "Children’s literature",
+    "History of childhood",
+    "Book history and print culture",
+    "Colonial education",
+    "Primers and periodicals",
+    "Sensory history",
+    "Material culture",
+    "Girlhood and gender",
+    "Multilingual archives",
+    "Digital humanities"
+  ],
+  "languages": [
+    {
+      "lang": "bn",
+      "name": "Bengali",
+      "word": "বর্ণপরিচয়",
+      "gloss": "barṇaparicay, first acquaintance with letters"
+    },
+    {
+      "lang": "hi",
+      "name": "Hindi",
+      "word": "अक्षरावली / वर्णमाला",
+      "gloss": "akṣarāvalī / varṇamālā, row of letters"
+    },
+    {
+      "lang": "ur",
+      "name": "Urdu",
+      "word": "قاعدہ",
+      "gloss": "qāʿida, primer"
+    }
+  ]
+}

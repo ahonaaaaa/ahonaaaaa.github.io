@@ -1,0 +1,32 @@
+---
+layout: base.njk
+title: Teaching
+permalink: /teaching/
+description: Syllabi, courses and lecture slides by Ahona Das.
+---
+<p class="eyebrow">Teaching</p>
+<h1 class="page-title">Teaching</h1>
+
+<section class="section" id="syllabi" aria-labelledby="syllabi-h" style="margin-top:24px">
+  <div class="section-head"><h2 id="syllabi-h">Syllabi</h2></div>
+  {%- if collections.syllabi | length %}
+  <div class="grid cols-2">
+    {%- for n in collections.syllabi %}{% set img = n | postThumb %}
+    <article class="card{% if img %} thumb-card{% endif %}">{% if img %}<a class="thumb" href="{{ n.url }}" tabindex="-1" aria-hidden="true"><img src="{{ img }}" alt="" loading="lazy"></a><div>{% endif %}<p class="eyebrow">{{ n.data.term or "Syllabus" }}</p><h3><a href="{{ n.url }}">{{ n.data.title }}</a></h3>{% if n.data.summary %}<p>{{ n.data.summary | safe }}</p>{% endif %}{% if n.data.file %}<p><a href="{{ n.data.file }}">PDF ↓</a></p>{% endif %}{% if img %}</div>{% endif %}</article>
+    {%- endfor %}
+  </div>
+  {%- else %}
+  <p class="meta">Syllabi for courses I have designed will appear here.</p>
+  {%- endif %}
+</section>
+
+{%- for s in collections.cvItems | cvSections %}{% if s.key == "teaching" %}
+<section class="section" id="courses" aria-labelledby="courses-h">
+  <div class="section-head"><h2 id="courses-h">Courses and tutoring</h2><a href="/cv/#teaching">CV →</a></div>
+  <ul class="cv-list">
+    {%- for i in s.items %}
+    <li><span class="when">{{ i.when }}</span><span class="what"><span class="title">{{ i.title }}</span>{% if i.role %}<span class="sub">{{ i.role }}</span>{% endif %}{% if i.venue or i.place %}<span class="sub">{{ i.venue }}{% if i.venue and i.place %}, {% endif %}{{ i.place }}</span>{% endif %}{% if i.detail %}<span class="sub">{{ i.detail }}</span>{% endif %}{% if i.postUrl %}<span class="sub"><a href="{{ i.postUrl }}">Lecture slides →</a></span>{% endif %}</span></li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}{% endfor %}

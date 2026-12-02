@@ -1,0 +1,9 @@
+{%- set shares = social.share | selectattr("show") -%}
+{%- if shares | length %}
+<div class="share no-print" data-share data-title="{{ title }}" aria-label="Share this post">
+  <span class="share-label">Share</span>
+  {%- for s in shares %}
+  <button type="button" class="share-btn" data-net="{{ s.network }}">{{ s.label }}</button>
+  {%- endfor %}
+</div>
+{%- endif %}

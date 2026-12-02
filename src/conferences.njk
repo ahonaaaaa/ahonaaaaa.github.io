@@ -1,0 +1,47 @@
+---
+layout: base.njk
+title: Conferences & events
+permalink: /conferences/
+description: Conference papers, workshops, panels and reading groups by Ahona Das.
+---
+<p class="eyebrow">Conferences &amp; events</p>
+<h1 class="page-title">Conferences, Workshops and Other Events</h1>
+
+<section class="section" aria-labelledby="talks" style="margin-top:24px">
+  <div class="section-head"><h2 id="talks">Conference presentations</h2><a href="/cv/#talks">On the CV →</a></div>
+  <ul class="cv-list">
+    {%- for t in collections.cvItems | cvSection("talks") %}
+    <li><span class="when">{{ t.when }}</span><span class="what"><span class="title">{% set tt %}{% if t.title != "Paper presentation" and not t.title.startsWith("“") %}“{{ t.title }}”{% else %}{{ t.title }}{% endif %}{% endset %}{% if t.postUrl %}<a href="{{ t.postUrl }}">{{ tt | safe }}</a>{% elif t.link %}<a href="{{ t.link }}">{{ tt | safe }}</a>{% elif false %}<a href="{{ t.postUrl }}">{{ tt | safe }}</a>{% else %}{{ tt | safe }}{% endif %}</span>{% if t.venue or t.place %}<span class="sub">{{ t.venue }}{% if t.venue and t.place %}, {% endif %}{{ t.place }}</span>{% endif %}{% if t.detail %}<span class="sub">{{ t.detail }}</span>{% endif %}{% if t.postUrl and t.link and t.link != t.postUrl %}<span class="sub"><a href="{{ t.postUrl }}">Talk page →</a> · <a href="{{ t.link }}">Event page ↗</a></span>{% endif %}</span></li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="section" aria-labelledby="org">
+  <div class="section-head"><h2 id="org">Panels organised</h2></div>
+  <ul class="cv-list">
+    {%- for t in collections.cvItems | cvSection("organising") %}
+    <li><span class="when">{{ t.when }}</span><span class="what"><span class="title">{% if t.postUrl %}<a href="{{ t.postUrl }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</span>{% if t.role %}<span class="sub">{{ t.role }}</span>{% endif %}{% if t.venue or t.place %}<span class="sub">{{ t.venue }}{% if t.venue and t.place %}, {% endif %}{{ t.place }}</span>{% endif %}</span></li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="section" aria-labelledby="past">
+  <div class="section-head"><h2 id="past">Past activities</h2></div>
+  <div class="grid cols-2">
+    <article class="card thumb-card"><a class="thumb" href="/writing/girl-book-thing-reading-circle/" tabindex="-1" aria-hidden="true"><img src="/assets/img/writing/girl-book-thing.jpg" alt="" loading="lazy"></a><div><p class="eyebrow">Reading group · 2025</p><h3><a href="/writing/girl-book-thing-reading-circle/">Girl, Book, Thing: a reading circle</a></h3><p>A virtual reading group I convened for graduate students and early-career scholars in girlhood studies, children’s book history and the material cultures of childhood.</p></div></article>
+    <article class="card thumb-card"><a class="thumb" href="https://aclisa.in/about-us/" tabindex="-1" aria-hidden="true"><img src="/assets/img/writing/aclisa-logo.jpg" alt="" loading="lazy"></a><div><p class="eyebrow">Co-founder · 2021–2024</p><h3><a href="https://aclisa.in/about-us/">Association for Children’s Literature in South Asia (ACLiSA)</a></h3><p>I co-founded ACLiSA, which brings together scholarship, book reviews, conversations and creative work on children’s literature in South Asia.</p></div></article>
+    <article class="card thumb-card"><a class="thumb" href="https://www.theccysc.in/essay-1" tabindex="-1" aria-hidden="true"><img src="/assets/img/writing/chatterbox-call.jpg" alt="" loading="lazy"></a><div><p class="eyebrow">Intern · 2020–2021</p><h3>The Critical Childhoods and Youth Studies Collective (CCYSC)</h3><p>Developed Project Chatterbox, a repository of essays on the talkative child, and an audio gallery of children’s read-alouds. <a href="/cv/">More in the CV →</a></p></div></article>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="ws">
+  <div class="section-head"><h2 id="ws">Workshops</h2></div>
+  <div class="grid cols-2">
+    <a class="card card-link" href="/conferences/eth-zurich-2026/">
+      {%- set zp = galleries["eth-zurich-2026"] or [] %}{% if zp | length %}<img src="{{ zp[0].src }}" alt="" loading="lazy">{% endif %}
+      <p class="eyebrow">Workshop · ETH Zurich · Aug 2026</p>
+      <h3>“More than Child’s Play”: Global Perspectives on the History of Playgrounds</h3>
+      <p>Photographs from the workshop →</p>
+    </a>
+  </div>
+</section>

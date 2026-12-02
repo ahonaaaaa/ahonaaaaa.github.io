@@ -1,0 +1,14 @@
+{
+  "_comment": "Blog categories offered in the dashboard. Add or rename here (Settings → Categories).",
+  "categories": [
+    "Translation",
+    "Essays",
+    "Photo-essay",
+    "Calls & events",
+    "Editorial",
+    "Talks & workshops",
+    "Book reviews",
+    "Conversations",
+    "Lists"
+  ]
+}

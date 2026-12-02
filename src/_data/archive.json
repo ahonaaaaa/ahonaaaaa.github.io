@@ -1,0 +1,770 @@
+{
+  "_comment": "Public catalogue of archive items. Only items with a confirmed holding library appear (show: true). Observations with reviewed:false show an 'awaiting review' tag until Ahona checks them. Nothing from the private Obsidian vault is copied here.",
+  "items": [
+    {
+      "id": "barnabodhini-1868",
+      "show": true,
+      "hero": 1,
+      "title": "Barṇabodhinī",
+      "title_script": {
+        "text": "বর্ণবোধিনী",
+        "lang": "bn"
+      },
+      "kind": "Primer",
+      "languages": [
+        "Bengali"
+      ],
+      "place": "Calcutta",
+      "date": {
+        "display": "1868",
+        "sort": 1868,
+        "basis": "Printed on the item",
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "British Library",
+        "shelfmark": "VT 970"
+      },
+      "rights": {
+        "status": "open",
+        "basis": "Published before 1931: public domain."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/barnabodhini-1868-cover.jpg",
+          "w": 494,
+          "h": 900,
+          "alt": "Printed cover of Barnabodhini, a Bengali primer, Calcutta, 1868",
+          "caption": "Cover"
+        },
+        {
+          "src": "/assets/img/archive/barnabodhini-1868-vowels.jpg",
+          "w": 483,
+          "h": 900,
+          "alt": "Page of Bengali vowels from Barnabodhini, headed 'unjoined letters'",
+          "caption": "Vowels (p. 1)"
+        },
+        {
+          "src": "/assets/img/archive/barnabodhini-1868-consonants.jpg",
+          "w": 483,
+          "h": 900,
+          "alt": "Page of Bengali consonants from Barnabodhini, in rows",
+          "caption": "Consonants (p. 3)"
+        }
+      ],
+      "alphabet": [
+        "barnabodhini-1868-vowels.jpg",
+        "barnabodhini-1868-consonants.jpg"
+      ],
+      "observations": [
+        {
+          "type": "documented",
+          "text": "A Bengali primer whose cover addresses it to girls.",
+          "source": "Cover",
+          "reviewed": false
+        },
+        {
+          "type": "documented",
+          "text": "The vowel page ends with a note telling teachers what to explain to the girls (bālikādigake) about letters no longer counted as separate vowels.",
+          "source": "Vowels, p. 1",
+          "reviewed": false,
+          "img": "barnabodhini-1868-vowels.jpg"
+        },
+        {
+          "type": "documented",
+          "text": "Consonants are set out in the five classes (k, c, ṭ, t and p rows), as the note at the foot of p. 3 explains.",
+          "source": "Consonants, p. 3",
+          "reviewed": false,
+          "img": "barnabodhini-1868-consonants.jpg"
+        }
+      ],
+      "lonlat": [
+        88.36,
+        22.57
+      ]
+    },
+    {
+      "id": "akshar-bodh-1878",
+      "show": true,
+      "title": "Akṣar-bōdh",
+      "title_script": {
+        "text": "अक्षरबोध",
+        "lang": "hi"
+      },
+      "kind": "Primer",
+      "languages": [
+        "Hindi"
+      ],
+      "place": "Benares",
+      "maker": "Paṇḍit Lakṣmī Nārāyaṇ (title page); preface signed by Paṇḍit Śām Nārāyan, Qānūngo",
+      "publisher": "Medical Hall Press, Benares",
+      "date": {
+        "display": "1878 (third printing)",
+        "sort": 1878,
+        "basis": "Title page",
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "Rajnarayan Basu Smriti Pathagar, Paschim Medinipur",
+        "collection": "Digitised by the British Library Endangered Archives Programme (EAP921, Centre for Studies in Social Sciences, Calcutta)",
+        "shelfmark": "EAP921/4/1/27",
+        "link": "https://eap.bl.uk/archive-file/EAP921-4-1-27"
+      },
+      "rights": {
+        "status": "open",
+        "basis": "Published before 1931. Reproduced under the EAP terms for non-commercial academic use, with credit to the original location."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/akshar-bodh-1878-cover.jpg",
+          "w": 551,
+          "h": 900,
+          "alt": "Cover of Akshar-bodh, a Hindi primer printed at the Medical Hall Press, Benares, 1878",
+          "caption": "Cover"
+        },
+        {
+          "src": "/assets/img/archive/akshar-bodh-1878-preface.jpg",
+          "w": 648,
+          "h": 900,
+          "alt": "Preface page of Akshar-bodh",
+          "caption": "Preface"
+        }
+      ],
+      "observations": [
+        {
+          "type": "documented",
+          "text": "A Hindi primer prepared for schools in the Bihar circle.",
+          "source": "Title page",
+          "reviewed": false
+        }
+      ],
+      "alphabet": [],
+      "lonlat": [
+        83.0,
+        25.32
+      ]
+    },
+    {
+      "id": "anglo-oriental-primer-1889",
+      "show": true,
+      "hero": 4,
+      "title": "The Anglo-Oriental Primer for the Use of Beginners",
+      "kind": "Primer",
+      "languages": [
+        "English",
+        "Hindi"
+      ],
+      "place": "Allahabad",
+      "maker": "Pundit Shiam Lal, Book Agent, Muttra",
+      "publisher": "Indian Press, Allahabad",
+      "date": {
+        "display": "1889 (revised edition)",
+        "sort": 1889,
+        "basis": "Title page",
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "British Library",
+        "shelfmark": "14160.a.77"
+      },
+      "rights": {
+        "status": "open",
+        "basis": "Published before 1931: public domain."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/anglo-oriental-primer-1889-cover.jpg",
+          "w": 636,
+          "h": 900,
+          "alt": "Title page of The Anglo-Oriental Primer by Pundit Shiam Lal, Allahabad, 1889",
+          "caption": "Title page"
+        }
+      ],
+      "observations": [
+        {
+          "type": "documented",
+          "text": "Title page reads “All rights reserved” and gives a price per copy.",
+          "source": "Title page",
+          "reviewed": false
+        }
+      ],
+      "alphabet": [],
+      "lonlat": [
+        81.85,
+        25.44
+      ]
+    },
+    {
+      "id": "third-urdu-reader",
+      "show": true,
+      "hero": 3,
+      "title": "Urdū kī tīsrī kitāb (Third Urdu Reader)",
+      "title_script": {
+        "text": "اردو کی تیسری کتاب",
+        "lang": "ur"
+      },
+      "kind": "Reader",
+      "languages": [
+        "Urdu"
+      ],
+      "place": "Lahore",
+      "maker": "Education Department, Punjab",
+      "publisher": "Rai Sahib M. Gulab Singh & Sons, Mufid-i-Am Press, Lahore",
+      "date": {
+        "display": "Undated; 17th edition, before 1957",
+        "sort": 1925,
+        "basis": "No year on the cover. The price is given in annas (0-5-0), a currency replaced in 1957, so the copy predates 1957; a closer date is not yet established.",
+        "certainty": "uncertain"
+      },
+      "holding": {
+        "library": "Bodleian Libraries, University of Oxford",
+        "collection": "Opie Collection of Children’s Literature.",
+        "shelfmark": "Opie T 995"
+      },
+      "rights": {
+        "status": "open",
+        "basis": "A Punjab Education Department publication priced in annas, so published before 1957; Indian government works enter the public domain 60 years after publication (inferred)."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/third-urdu-reader-cover.jpg",
+          "w": 608,
+          "h": 900,
+          "alt": "Cover of the Third Urdu Reader, Education Department Punjab, Mufid-i-Am Press, Lahore, 17th edition",
+          "caption": "Cover"
+        },
+        {
+          "src": "/assets/img/archive/third-urdu-reader-lesson.jpg",
+          "w": 1170,
+          "h": 900,
+          "alt": "Opening of an Urdu lesson on milk-giving animals, beginning with the cow, faced by engravings of cattle and a street scene",
+          "caption": "Lesson on milk-giving animals: the cow"
+        }
+      ],
+      "alphabet": [],
+      "observations": [
+        {
+          "type": "documented",
+          "text": "Cover gives the Education Department, Punjab, the 17th edition and a price of 0-5-0.",
+          "source": "Cover",
+          "reviewed": false
+        },
+        {
+          "type": "documented",
+          "text": "A lesson headed “an account of animals that give milk” begins with the cow and is faced by two engravings.",
+          "source": "Lesson page",
+          "reviewed": false
+        }
+      ],
+      "lonlat": [
+        74.34,
+        31.55
+      ],
+      "undated": true
+    },
+    {
+      "id": "hindustani-reader-1836",
+      "show": true,
+      "title": "Hindustani Reader, No. I",
+      "kind": "Reader",
+      "languages": [
+        "Hindustani",
+        "English"
+      ],
+      "place": "Calcutta",
+      "publisher": "Baptist Mission Press, Calcutta",
+      "date": {
+        "display": "1836",
+        "sort": 1836,
+        "basis": "Title page",
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "British Library",
+        "shelfmark": "14117.a.8"
+      },
+      "rights": {
+        "status": "open",
+        "basis": "Published before 1931: public domain."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/hindustani-reader-1836-title.jpg",
+          "w": 636,
+          "h": 900,
+          "alt": "Title page of the Hindustani Reader No. I, Calcutta, 1836",
+          "caption": "Title page"
+        },
+        {
+          "src": "/assets/img/archive/hindustani-reader-1836-alphabet.jpg",
+          "w": 636,
+          "h": 900,
+          "alt": "The Anglo-Hindustani alphabet, pairing Roman letters with English and Urdu-script example words",
+          "caption": "Anglo-Hindustani alphabet"
+        }
+      ],
+      "alphabet": [
+        "hindustani-reader-1836-alphabet.jpg"
+      ],
+      "observations": [
+        {
+          "type": "documented",
+          "text": "“The Anglo-Hindustani Alphabet, with the powers of the letters”: each Roman letter is given an English example word and a Hindustani word in Perso-Arabic script and in romanisation.",
+          "source": "Alphabet page",
+          "reviewed": false,
+          "img": "hindustani-reader-1836-alphabet.jpg"
+        }
+      ],
+      "lonlat": [
+        88.36,
+        22.57
+      ]
+    },
+    {
+      "id": "sisuranjan-1868",
+      "show": true,
+      "title": "Śiśurañjan",
+      "kind": "Reader",
+      "languages": [
+        "Bengali"
+      ],
+      "place": "Calcutta",
+      "maker": "Chandramohan Chattopadhyay",
+      "date": {
+        "display": "BS 1275 (1868)",
+        "sort": 1868,
+        "basis": "Title page",
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "British Library",
+        "shelfmark": "VT 970"
+      },
+      "rights": {
+        "status": "open",
+        "basis": "Published before 1931: public domain."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/sisuranjan-1868-title.jpg",
+          "w": 636,
+          "h": 900,
+          "alt": "Title page of Sisuranjan, Calcutta, Bengali year 1275",
+          "caption": "Title page"
+        }
+      ],
+      "observations": [
+        {
+          "type": "documented",
+          "text": "The title page addresses the book to boys and girls.",
+          "source": "Title page",
+          "reviewed": false
+        }
+      ],
+      "alphabet": [],
+      "lonlat": [
+        88.36,
+        22.57
+      ]
+    },
+    {
+      "id": "athabalopadesh",
+      "show": true,
+      "title": "Athabālōpadēś kī Pustak",
+      "title_script": {
+        "text": "अथबालोपदेशकीपुस्तक",
+        "lang": "hi"
+      },
+      "kind": "Primer",
+      "languages": [
+        "Hindi"
+      ],
+      "place": "Delhi",
+      "maker": "Gaṅgādās Jainī",
+      "publisher": "Gangadas, bookseller, Dariba Kalan, Delhi",
+      "date": {
+        "display": "c. 1900",
+        "sort": 1900,
+        "basis": "Undated; the catalogue estimates about 1900.",
+        "certainty": "inferred"
+      },
+      "holding": {
+        "library": "Library of Congress",
+        "collection": "Microfiche.",
+        "shelfmark": "Microfiche 91/70130"
+      },
+      "rights": {
+        "status": "open",
+        "basis": "Published about 1900, before 1931: public domain."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/athabalopadesh-title.jpg",
+          "w": 609,
+          "h": 900,
+          "alt": "Lithographed title page of Athabalopadesh ki Pustak, showing Ganesh above and a teacher with pupils below",
+          "caption": "Title page"
+        },
+        {
+          "src": "/assets/img/archive/athabalopadesh-pictures-1.jpg",
+          "w": 553,
+          "h": 900,
+          "alt": "Picture alphabet: a grid of animals and objects, each labelled with a Devanagari letter and word",
+          "caption": "Picture alphabet (p. 2)"
+        },
+        {
+          "src": "/assets/img/archive/athabalopadesh-pictures-2.jpg",
+          "w": 553,
+          "h": 900,
+          "alt": "Second page of the picture alphabet, with birds, animals and plants",
+          "caption": "Picture alphabet (p. 3)"
+        },
+        {
+          "src": "/assets/img/archive/athabalopadesh-alphabet.jpg",
+          "w": 527,
+          "h": 900,
+          "alt": "Devanagari alphabet page headed svar, with a second run of letters printed out of order",
+          "caption": "Alphabet (p. 5)"
+        }
+      ],
+      "alphabet": [
+        "athabalopadesh-pictures-1.jpg",
+        "athabalopadesh-pictures-2.jpg",
+        "athabalopadesh-alphabet.jpg"
+      ],
+      "observations": [
+        {
+          "type": "documented",
+          "text": "Each letter is paired with a labelled picture, for example क with कुत्ता (dog), ग with गाय (cow), घ with घोड़ा (horse), प with पतंग (kite) and त with तोता (parrot).",
+          "source": "p. 2",
+          "reviewed": false,
+          "img": "athabalopadesh-pictures-1.jpg"
+        },
+        {
+          "type": "documented",
+          "text": "After the alphabet in order, a note says the letters are written again out of order so that children learn to recognise them.",
+          "source": "p. 5",
+          "reviewed": false,
+          "img": "athabalopadesh-alphabet.jpg"
+        },
+        {
+          "type": "documented",
+          "text": "The title page shows Ganesh above a teacher with pupils.",
+          "source": "Title page",
+          "reviewed": false
+        }
+      ],
+      "hero": 2,
+      "hero_image": "/assets/img/archive/athabalopadesh-title.jpg"
+    },
+    {
+      "id": "mouchak-1934",
+      "show": true,
+      "title": "Mouchak",
+      "title_script": {
+        "text": "মৌচাক",
+        "lang": "bn"
+      },
+      "kind": "Periodical",
+      "languages": [
+        "Bengali"
+      ],
+      "place": "Calcutta",
+      "publisher": "Sudhir Chandra Sarkar, Calcutta",
+      "date": {
+        "display": "1934 (BS 1341)",
+        "sort": 1934,
+        "basis": "CSSSC digitisation record (BS 1341, 1934)",
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "Sadharan Brahmo Samaj, Kolkata",
+        "collection": "Digitised by the Centre for Studies in Social Sciences, Calcutta, for the British Library Endangered Archives Programme (EAP921)",
+        "shelfmark": "EAP921/7/2/393",
+        "link": "https://eap.bl.uk/archive-file/EAP921-7-2-393"
+      },
+      "rights": {
+        "status": "open",
+        "basis": "Institutional digitisation for research. Reproduced for non-commercial academic use with credit to the holding library."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/mouchak-1934-cover.jpg",
+          "w": 851,
+          "h": 900,
+          "alt": "Colour cover of Mouchak, a Bengali children's monthly, 1934, showing children dancing among large leaves and flowers",
+          "caption": "Cover, year 15 (1934)"
+        }
+      ],
+      "alphabet": [],
+      "lonlat": [
+        88.36,
+        22.57
+      ],
+      "observations": []
+    },
+    {
+      "id": "sandesh-1918",
+      "show": true,
+      "title": "Sandesh",
+      "title_script": {
+        "text": "সন্দেশ",
+        "lang": "bn"
+      },
+      "kind": "Periodical",
+      "languages": [
+        "Bengali"
+      ],
+      "place": "Calcutta",
+      "publisher": "Calcutta",
+      "date": {
+        "display": "1918–19 (BS 1325)",
+        "sort": 1918,
+        "basis": "National Library stamp and handwritten note: year 6, BS 1325",
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "National Library of India, Kolkata",
+        "collection": "",
+        "shelfmark": "Class 182.Qc, Book 917.52",
+        "link": ""
+      },
+      "rights": {
+        "status": "open",
+        "basis": "Institutional digitisation for research. Reproduced for non-commercial academic use with credit to the holding library."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/sandesh-1918-title.jpg",
+          "w": 677,
+          "h": 900,
+          "alt": "Masthead and contents page of Sandesh, a Bengali children's monthly, year 6, with a decorated title showing children's faces",
+          "caption": "Title page, year 6 (1918–19)"
+        }
+      ],
+      "alphabet": [],
+      "lonlat": [
+        88.36,
+        22.57
+      ],
+      "observations": []
+    },
+    {
+      "id": "sahaj-path-ta-tha-da-dha",
+      "show": true,
+      "title": "Sahaj Path, Part 1 (Rabindranath Tagore; illustrated by Nandalal Bose)",
+      "title_script": {
+        "text": "সহজ পাঠ",
+        "lang": "bn"
+      },
+      "kind": "Primer",
+      "languages": [
+        "Bengali"
+      ],
+      "place": "Calcutta: Visva-Bharati",
+      "date": {
+        "display": "first published Baiśākh 1337 (1930); these pages from the reprint of Jyaiṣṭha 1400 (1993)",
+        "sort": 1930,
+        "basis": "Imprint page of the copy: “প্রকাশ: বৈশাখ ১৩৩৭”, reprint list ending “জ্যৈষ্ঠ ১৪০০”, “নন্দলাল বসু-কর্তৃক চিত্রভূষিত”, © Visva-Bharati.",
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "Pages from the Visva-Bharati reprint of 1993. The 1930 edition is held at SOAS Library, London",
+        "shelfmark": "XII.Ben.164.5/36537",
+        "link": "https://digital.soas.ac.uk/AA00000298/00002"
+      },
+      "rights": {
+        "status": "review",
+        "basis": "Tagore’s text is public domain in India. Nandalal Bose died in 1966, so his woodcuts enter the public domain in India on 1 January 2027; the pages shown are from a 1993 reprint."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/sahaj-path-i-ii.jpg",
+          "w": 900,
+          "h": 1266,
+          "alt": "Bengali primer page 2: a cut of two birds facing a tree, the letters ই ঈ and a two-line rhyme",
+          "caption": "ই ঈ (p. 2)"
+        },
+        {
+          "src": "/assets/img/archive/sahaj-path-o-au.jpg",
+          "w": 900,
+          "h": 1268,
+          "alt": "Bengali primer page 6: a cut of a woman cooking at a pot on a stove, the letters ও ঔ and a two-line rhyme",
+          "caption": "ও ঔ (p. 6)"
+        },
+        {
+          "src": "/assets/img/archive/sahaj-path-nya.jpg",
+          "w": 350,
+          "h": 492,
+          "alt": "Bengali primer page 10: a small cut of a sleeping child, the letter ঞ and a two-line rhyme",
+          "caption": "ঞ (p. 10)"
+        },
+        {
+          "src": "/assets/img/archive/sahaj-path-ta-tha-da-dha.jpg",
+          "w": 339,
+          "h": 508,
+          "alt": "Bengali primer page 13: a black-and-white cut of a figure sitting in a tree, the letters ত থ দ ধ, and a two-line rhyme",
+          "caption": "ত থ দ ধ (p. 13)"
+        }
+      ],
+      "alphabet": [
+        "sahaj-path-i-ii.jpg",
+        "sahaj-path-o-au.jpg",
+        "sahaj-path-nya.jpg",
+        "sahaj-path-ta-tha-da-dha.jpg"
+      ],
+      "observations": [
+        {
+          "type": "documented",
+          "text": "The page sets the letters ত থ দ ধ under a picture of a figure in a tree, followed by the rhyme “ত থ দ ধ বলে ভাই / আম পাড়ি চলো যাই” (ta tha da dha bale bhāi / ām pāṛi calo yāi: “ta tha da dha says, brother, / let’s go and pick mangoes”). Page number 13.",
+          "source": "p. 13",
+          "reviewed": false,
+          "img": "sahaj-path-ta-tha-da-dha.jpg"
+        },
+        {
+          "type": "documented",
+          "text": "The page sets ই ঈ under a cut of two birds and a tree, with the rhyme “হ্রস্ব ই দীর্ঘ ঈ / বসে খায় ক্ষীর খই” (hrasva i dīrgha ī / base khāy kṣīr khai: “short i, long ī / sit and eat kheer and puffed rice”). Page number 2.",
+          "source": "p. 2",
+          "reviewed": false,
+          "img": "sahaj-path-i-ii.jpg"
+        },
+        {
+          "type": "documented",
+          "text": "The page sets ও ঔ under a cut of a woman stirring a cooking pot, with the rhyme “ডাক পাড়ে ও ঔ / ভাত আনো বড়ো বৌ” (ḍāk pāṛe o au / bhāt āno baṛo bau: “o and au call out: / bring the rice, elder bride”). Page number 6.",
+          "source": "p. 6",
+          "reviewed": false,
+          "img": "sahaj-path-o-au.jpg"
+        },
+        {
+          "type": "documented",
+          "text": "The page sets ঞ under a cut of a child lying down, with a rhyme beginning “খিদে পায়, খুকি ঞ” (khide pāy, khuki ña: “hungry, little girl ña…”). The second line is too small to read reliably in this scan. Page number 10.",
+          "source": "p. 10",
+          "reviewed": false,
+          "img": "sahaj-path-nya.jpg"
+        },
+        {
+          "type": "documented",
+          "text": "The imprint page names the book as Sahaj Path, illustrated by Nandalal Bose (“নন্দলাল বসু-কর্তৃক চিত্রভূষিত”), first published Baiśākh 1337 and reprinted many times up to Jyaiṣṭha 1400.",
+          "source": "imprint page",
+          "reviewed": false
+        },
+        {
+          "type": "documented",
+          "text": "The imprint page names the book as Sahaj Path, illustrated by Nandalal Bose (“নন্দলাল বসু-কর্তৃক চিত্রভূষিত”), first published Baiśākh 1337 and reprinted many times up to Jyaiṣṭha 1400.",
+          "source": "imprint page",
+          "reviewed": false
+        },
+        {
+          "type": "documented",
+          "text": "The imprint page names the book as Sahaj Path, illustrated by Nandalal Bose (“নন্দলাল বসু-কর্তৃক চিত্রভূষিত”), first published Baiśākh 1337 and reprinted many times up to Jyaiṣṭha 1400.",
+          "source": "imprint page",
+          "reviewed": false
+        },
+        {
+          "type": "documented",
+          "text": "The imprint page names the book as Sahaj Path, illustrated by Nandalal Bose (“নন্দলাল বসু-কর্তৃক চিত্রভূষিত”), first published Baiśākh 1337 and reprinted many times up to Jyaiṣṭha 1400.",
+          "source": "imprint page",
+          "reviewed": false
+        }
+      ]
+    },
+    {
+      "id": "travelling-game-india-bl",
+      "show": true,
+      "title": "A Travelling Game of India",
+      "kind": "Game",
+      "languages": [
+        "English"
+      ],
+      "place": "London",
+      "date": {
+        "display": "by 1858",
+        "sort": 1858,
+        "basis": "British Museum receipt stamp, 21 DE 58",
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "British Library",
+        "shelfmark": "1298.a.31"
+      },
+      "rights": {
+        "status": "open",
+        "basis": "Published before 1931: public domain."
+      },
+      "images": [
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/05-travelling-game-india-case.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Illustrated case of A Travelling Game of India",
+          "caption": "Cover, the case: “Travelling Game of India, Amusing & Instructive”"
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/06-travelling-game-india-map.jpg",
+          "w": 1400,
+          "h": 788,
+          "alt": "Folding map of India laid out with the game’s guidebook, cards and teetotum",
+          "caption": "The folding map, “designed to afford instruction and amusement in the home circle”, with its guidebook, picture cards and teetotum"
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/07-travelling-game-india-card.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Picture card No. 1 from A Travelling Game of India",
+          "caption": "Picture card No. 1"
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/08-travelling-game-india-teetotum.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Teetotum and markers with a British Museum receipt stamp",
+          "caption": "Teetotum and markers, with the British Museum receipt stamp “21 DE 58”"
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/09-travelling-game-india-wrapper.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Printed wrapper with publishers’ names and price",
+          "caption": "Wrapper for the teetotum and markers. London: Thomas Hatchard; Simpkin, Marshall & Co.; Edinburgh: Oliver & Boyd; Liverpool: Arthur Newling. “Price 7s. 6d., with Map, in Case, and 36 Illustrations.”"
+        }
+      ],
+      "observations": [],
+      "source": "gallery"
+    },
+    {
+      "id": "ior-dpi-conference-1917",
+      "show": true,
+      "title": "Report of the Conference of Directors of Public Instruction, Delhi, January 1917",
+      "kind": "Report",
+      "languages": [
+        "English"
+      ],
+      "place": "Delhi",
+      "date": {
+        "display": "1917",
+        "sort": 1917,
+        "basis": "Printed on the item",
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "British Library",
+        "shelfmark": "India Office Records V/27/860/9"
+      },
+      "rights": {
+        "status": "open",
+        "basis": "Published before 1931: public domain."
+      },
+      "images": [
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/03-directors-public-instruction-1917.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Printed title of the 1917 report of the Conference of Directors of Public Instruction",
+          "caption": "Title page. Delhi: Superintendent Government Printing, India"
+        }
+      ],
+      "observations": [],
+      "source": "gallery"
+    }
+  ]
+}

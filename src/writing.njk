@@ -1,0 +1,59 @@
+---
+layout: base.njk
+title: Blog
+permalink: /writing/
+description: Essays, translations and calls by Ahona Das.
+---
+{%- set cats = (collections.posts | postCategory | unique) -%}{%- if "Photo-essay" not in cats %}{% set cats = (cats.concat(["Photo-essay"])) %}{% endif -%}
+<p class="eyebrow">Blog</p>
+<h1 class="page-title">Blog</h1>
+<p class="lede">A room for my writings! Translations, book reviews, editorials, author interviews, and essays. Pieces published elsewhere are linked to the original publication.</p>
+
+<nav class="atlas-nav no-print" aria-label="Blog sections"><a href="#posts">Posts</a><a href="#reviews">Reviews</a><a href="#interviews">Interviews</a></nav>
+
+<section class="section" id="posts" aria-labelledby="posts-h" style="margin-top:24px">
+<div class="section-head"><h2 id="posts-h">Posts</h2></div>
+<div class="filters no-print" role="group" aria-label="Filter blog posts">
+  <button type="button" data-filter="all" aria-pressed="true">All</button>
+  {%- for c in cats %}<button type="button" data-filter="{{ c }}" aria-pressed="false">{{ c }}</button>{% endfor %}
+  <span class="meta" data-count aria-live="polite" style="align-self:center">{{ collections.posts | length }} pieces</span>
+</div>
+
+<div class="grid cols-2">
+  {%- for p in collections.posts %}{% set img = p | postThumb %}
+  <article class="card{% if img %} thumb-card{% endif %}{% if p.data.private %} owner-only{% endif %}" data-category="{{ p.data.category }}">{% if img %}<a class="thumb{% if p.data.thumb_fit == "contain" %} fit{% endif %}" href="{{ p.data.external_url or p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ img }}" alt="" loading="lazy" onerror="this.closest('.thumb-card').classList.remove('thumb-card');this.parentNode.remove()"></a><div>{% endif %}
+    <p class="eyebrow">{{ p.data.category }} · {% if p.data.date_unknown %}Date to be confirmed{% else %}{{ p.date | readableDate }}{% endif %}{% if p.data.venue %} · {{ p.data.venue | replace("Association for Children’s Literature in South Asia (ACLiSA)", "ACLiSA") }}{% endif %}</p>
+    <h3><a href="{{ p.data.external_url or p.url }}">{{ p.data.title }}</a>{% if p.data.external_url %} <span aria-label="(opens the original publication)">↗</span>{% endif %}</h3>
+    {% if p.data.summary %}<p>{{ p.data.summary | safe }}</p>{% endif %}
+  {% if img %}</div>{% endif %}</article>
+  {%- endfor %}
+</div>
+</section>
+
+<section class="section" id="reviews" aria-labelledby="reviews-h">
+<div class="section-head"><h2 id="reviews-h">Book reviews</h2></div>
+<p class="meta">Reviews of children’s books.</p>
+<div class="grid cols-2">
+  {%- for p in collections.reviews %}{% set img = p | postThumb %}
+  <article class="card thumb-card{% if p.data.private %} owner-only{% endif %}">{% if img %}<a class="thumb{% if p.data.thumb_fit == "contain" %} fit{% endif %}" href="{{ p.data.external_url or p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ img }}" alt="" loading="lazy" onerror="this.closest('.thumb-card').classList.remove('thumb-card');this.parentNode.remove()"></a>{% endif %}<div>
+    <p class="eyebrow">{{ p.date | readableDate }}{% if p.data.venue %} · {{ p.data.venue | replace("Association for Children’s Literature in South Asia (ACLiSA)", "ACLiSA") }}{% endif %}</p>
+    <h3><a href="{{ p.data.external_url or p.url }}">{{ p.data.title }}</a>{% if p.data.external_url %} <span aria-label="(opens the original publication)">↗</span>{% endif %}</h3>
+    {% if p.data.summary %}<p>{{ p.data.summary | safe }}</p>{% endif %}
+  </div></article>
+  {%- endfor %}
+</div>
+</section>
+
+<section class="section" id="interviews" aria-labelledby="interviews-h">
+<div class="section-head"><h2 id="interviews-h">Interviews</h2></div>
+<p class="meta">Conversations with writers and illustrators.</p>
+<div class="grid cols-2">
+  {%- for p in collections.interviews %}{% set img = p | postThumb %}
+  <article class="card thumb-card{% if p.data.private %} owner-only{% endif %}">{% if img %}<a class="thumb{% if p.data.thumb_fit == "contain" %} fit{% endif %}" href="{{ p.data.external_url or p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ img }}" alt="" loading="lazy" onerror="this.closest('.thumb-card').classList.remove('thumb-card');this.parentNode.remove()"></a>{% endif %}<div>
+    <p class="eyebrow">{{ p.date | readableDate }}{% if p.data.venue %} · {{ p.data.venue | replace("Association for Children’s Literature in South Asia (ACLiSA)", "ACLiSA") }}{% endif %}</p>
+    <h3><a href="{{ p.data.external_url or p.url }}">{{ p.data.title }}</a>{% if p.data.external_url %} <span aria-label="(opens the original publication)">↗</span>{% endif %}</h3>
+    {% if p.data.summary %}<p>{{ p.data.summary | safe }}</p>{% endif %}
+  </div></article>
+  {%- endfor %}
+</div>
+</section>

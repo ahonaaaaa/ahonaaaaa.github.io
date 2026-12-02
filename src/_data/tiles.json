@@ -1,0 +1,411 @@
+{
+ "_comment": "Letter tiles cut from alphabet pages and charts for the margin border. `from` is an archive item id or a chart description.",
+ "items": [
+  {
+   "src": "/assets/img/tiles/ka-kabutar.jpg",
+   "w": 245,
+   "h": 184,
+   "from": "Hindi varnamala chart, Indian Book Depot (Map House), Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/kha-khargosh.jpg",
+   "w": 236,
+   "h": 184,
+   "from": "Hindi varnamala chart, Indian Book Depot (Map House), Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/gha-ghadi.jpg",
+   "w": 245,
+   "h": 184,
+   "from": "Hindi varnamala chart, Indian Book Depot (Map House), Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/cha-charkha.jpg",
+   "w": 245,
+   "h": 174,
+   "from": "Hindi varnamala chart, Indian Book Depot (Map House), Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/chha-chhatri.jpg",
+   "w": 236,
+   "h": 174,
+   "from": "Hindi varnamala chart, Indian Book Depot (Map House), Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/jha-jhanda.jpg",
+   "w": 245,
+   "h": 174,
+   "from": "Hindi varnamala chart, Indian Book Depot (Map House), Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/pa-patang.jpg",
+   "w": 245,
+   "h": 184,
+   "from": "Hindi varnamala chart, Indian Book Depot (Map House), Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/bha-bhalu.jpg",
+   "w": 245,
+   "h": 184,
+   "from": "Hindi varnamala chart, Indian Book Depot (Map House), Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ga-gadha.jpg",
+   "w": 236,
+   "h": 123,
+   "from": "Hindi alphabet chart, Madan Half-Tone Co., Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ta-tamatar.jpg",
+   "w": 246,
+   "h": 133,
+   "from": "Hindi alphabet chart, Madan Half-Tone Co., Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/da-dakiya.jpg",
+   "w": 236,
+   "h": 133,
+   "from": "Hindi alphabet chart, Madan Half-Tone Co., Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/tha-thermos.jpg",
+   "w": 235,
+   "h": 123,
+   "from": "Hindi alphabet chart, Madan Half-Tone Co., Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/da-davat.jpg",
+   "w": 236,
+   "h": 123,
+   "from": "Hindi alphabet chart, Madan Half-Tone Co., Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/pa-pustak.jpg",
+   "w": 246,
+   "h": 133,
+   "from": "Hindi alphabet chart, Madan Half-Tone Co., Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ba-battakh.jpg",
+   "w": 236,
+   "h": 133,
+   "from": "Hindi alphabet chart, Madan Half-Tone Co., Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/la-lattu.jpg",
+   "w": 236,
+   "h": 134,
+   "from": "Hindi alphabet chart, Madan Half-Tone Co., Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/sa-sabun.jpg",
+   "w": 235,
+   "h": 133,
+   "from": "Hindi alphabet chart, Madan Half-Tone Co., Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ha-hathi.jpg",
+   "w": 236,
+   "h": 133,
+   "from": "Hindi alphabet chart, Madan Half-Tone Co., Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/jhanda.jpg",
+   "w": 211,
+   "h": 256,
+   "from": "Anusvāra mātrā chart",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/patang.jpg",
+   "w": 210,
+   "h": 256,
+   "from": "Anusvāra mātrā chart",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/gend-khel.jpg",
+   "w": 225,
+   "h": 320,
+   "from": "Anusvāra mātrā chart",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/c-cat.jpg",
+   "w": 200,
+   "h": 128,
+   "from": "English alphabet chart",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/k-kite.jpg",
+   "w": 200,
+   "h": 128,
+   "from": "English alphabet chart",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/o-owl.jpg",
+   "w": 200,
+   "h": 128,
+   "from": "English alphabet chart",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/w-watch.jpg",
+   "w": 200,
+   "h": 128,
+   "from": "English alphabet chart",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/i-imli.jpg",
+   "w": 160,
+   "h": 104,
+   "from": "Hindi varnamala chart, Indian Book Depot, Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ja-jahaz.jpg",
+   "w": 160,
+   "h": 96,
+   "from": "Hindi varnamala chart, Indian Book Depot, Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ha-havaijahaz.jpg",
+   "w": 160,
+   "h": 104,
+   "from": "Hindi varnamala chart, Indian Book Depot, Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/va-vachan.jpg",
+   "w": 160,
+   "h": 104,
+   "from": "Hindi varnamala chart, Indian Book Depot, Delhi",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ka-kutta.jpg",
+   "w": 140,
+   "h": 120,
+   "from": "athabalopadesh",
+   "colour": false
+  },
+  {
+   "src": "/assets/img/tiles/ga-gai.jpg",
+   "w": 145,
+   "h": 120,
+   "from": "athabalopadesh",
+   "colour": false
+  },
+  {
+   "src": "/assets/img/tiles/gha-ghoda.jpg",
+   "w": 140,
+   "h": 120,
+   "from": "athabalopadesh",
+   "colour": false
+  },
+  {
+   "src": "/assets/img/tiles/pa-patang-bw.jpg",
+   "w": 130,
+   "h": 120,
+   "from": "athabalopadesh",
+   "colour": false
+  },
+  {
+   "src": "/assets/img/tiles/ta-tota.jpg",
+   "w": 140,
+   "h": 125,
+   "from": "athabalopadesh",
+   "colour": false
+  },
+  {
+   "src": "/assets/img/tiles/na-nahar.jpg",
+   "w": 130,
+   "h": 125,
+   "from": "athabalopadesh",
+   "colour": false
+  },
+  {
+   "src": "/assets/img/tiles/ha-hathi-bw.jpg",
+   "w": 171,
+   "h": 121,
+   "from": "athabalopadesh",
+   "colour": false
+  },
+  {
+   "src": "/assets/img/tiles/u-ullu-bw.jpg",
+   "w": 135,
+   "h": 114,
+   "from": "athabalopadesh",
+   "colour": false
+  },
+  {
+   "src": "/assets/img/tiles/uu-unt-bw.jpg",
+   "w": 157,
+   "h": 114,
+   "from": "athabalopadesh",
+   "colour": false
+  },
+  {
+   "src": "/assets/img/tiles/a-anar.jpg",
+   "w": 360,
+   "h": 270,
+   "from": "Hindi alphabetical chart, Annainilayam, Tiruchirapalli",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/aa-aam.jpg",
+   "w": 360,
+   "h": 270,
+   "from": "Hindi alphabetical chart, Annainilayam, Tiruchirapalli",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ah-aha.jpg",
+   "w": 360,
+   "h": 290,
+   "from": "Hindi alphabetical chart, Annainilayam, Tiruchirapalli",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ai-ainak.jpg",
+   "w": 360,
+   "h": 266,
+   "from": "Hindi alphabetical chart, Annainilayam, Tiruchirapalli",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/am-anda.jpg",
+   "w": 360,
+   "h": 270,
+   "from": "Hindi alphabetical chart, Annainilayam, Tiruchirapalli",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/au-aushadh.jpg",
+   "w": 360,
+   "h": 270,
+   "from": "Hindi alphabetical chart, Annainilayam, Tiruchirapalli",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/e-elak.jpg",
+   "w": 360,
+   "h": 266,
+   "from": "Hindi alphabetical chart, Annainilayam, Tiruchirapalli",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/i-imarat.jpg",
+   "w": 360,
+   "h": 270,
+   "from": "Hindi alphabetical chart, Annainilayam, Tiruchirapalli",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ii-ikh.jpg",
+   "w": 360,
+   "h": 270,
+   "from": "Hindi alphabetical chart, Annainilayam, Tiruchirapalli",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/o-okhli.jpg",
+   "w": 360,
+   "h": 270,
+   "from": "Hindi alphabetical chart, Annainilayam, Tiruchirapalli",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ri-rishabh.jpg",
+   "w": 360,
+   "h": 266,
+   "from": "Hindi alphabetical chart, Annainilayam, Tiruchirapalli",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/u-ullu.jpg",
+   "w": 360,
+   "h": 270,
+   "from": "Hindi alphabetical chart, Annainilayam, Tiruchirapalli",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/uu-unt.jpg",
+   "w": 360,
+   "h": 270,
+   "from": "Hindi alphabetical chart, Annainilayam, Tiruchirapalli",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ur-alif-anar.jpg",
+   "w": 294,
+   "h": 184,
+   "from": "Urdu primer, title not yet recorded",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ur-be-bakri.jpg",
+   "w": 336,
+   "h": 184,
+   "from": "Urdu primer, title not yet recorded",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ur-pe-patta.jpg",
+   "w": 394,
+   "h": 184,
+   "from": "Urdu primer, title not yet recorded",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ur-te-tala.jpg",
+   "w": 312,
+   "h": 184,
+   "from": "Urdu primer, title not yet recorded",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ur-jim-jahaz.jpg",
+   "w": 318,
+   "h": 184,
+   "from": "Urdu primer, title not yet recorded",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ur-dal-davat.jpg",
+   "w": 296,
+   "h": 184,
+   "from": "Urdu primer, title not yet recorded",
+   "colour": true
+  },
+  {
+   "src": "/assets/img/tiles/ur-ye-yakka.jpg",
+   "w": 489,
+   "h": 184,
+   "from": "Urdu primer, title not yet recorded",
+   "colour": true
+  }
+ ]
+}

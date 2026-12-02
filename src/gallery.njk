@@ -1,0 +1,37 @@
+---
+layout: base.njk
+title: Gallery
+permalink: /gallery/
+description: Photographs from Ahona Das's archival trips, conferences, workshops and events.
+---
+<p class="eyebrow">Gallery</p>
+<h1 class="page-title">Gallery</h1>
+<p class="lede">Photographs from archival trips, conferences, workshops and events.</p>
+
+<div class="filters gal-filters" role="group" aria-label="Show photos from">
+  <button type="button" data-gfilter="all" aria-pressed="true">All</button>
+  {%- for a in photoGallery.albums | publicAlbums | sort(true, false, "date") %}
+  <button type="button" data-gfilter="{{ a.id }}" aria-pressed="false">{{ a.kind }} · {{ a.when }}</button>
+  {%- endfor %}
+</div>
+
+{%- for a in photoGallery.albums | publicAlbums | sort(true, false, "date") %}
+<section class="gal-album" data-album="{{ a.id }}" aria-labelledby="g-{{ a.id }}">
+  <div class="gal-head">
+    <h2 id="g-{{ a.id }}">{% if a.link %}<a href="{{ a.link }}">{{ a.title | safe }}</a>{% else %}{{ a.title | safe }}{% endif %}</h2>
+    <p class="meta">{{ a.kind }}{% if a.place %} · {{ a.place }}{% endif %} · {{ a.when }}</p>
+  </div>
+  <div class="gal-grid">
+    {%- for p in a.photos | unembargoed %}
+    <figure class="gal-item{% if p.embargo %} owner-only embargoed{% endif %}"><a href="{{ p.src }}" data-lightbox="{{ a.id }}{% if p.embargo %}-hidden{% endif %}" data-caption="{{ p.caption | striptags }} · {{ a.title | striptags }}, {{ a.when }}"><img src="{{ p.src }}" alt="{{ p.alt or (p.caption | striptags) }}" loading="lazy"></a><figcaption>{{ p.caption | safe }}</figcaption></figure>
+    {%- endfor %}
+  </div>
+</section>
+{%- endfor %}
+
+<div class="lightbox" hidden data-lb role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button type="button" class="lb-close" data-lb-close aria-label="Close">×</button>
+  <button type="button" class="lb-nav prev" data-lb-prev aria-label="Previous photo">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button type="button" class="lb-nav next" data-lb-next aria-label="Next photo">›</button>
+</div>

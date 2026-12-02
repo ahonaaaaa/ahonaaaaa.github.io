@@ -1,0 +1,52 @@
+---
+layout: base.njk
+title: Home
+---
+{%- set hero = archive.items | heroItems -%}
+<section class="hero" aria-labelledby="hero-name">
+  <div>
+    <p class="eyebrow">{{ site.role }}</p>
+    <h1 class="name" id="hero-name">Ahona Das</h1>
+    <p>Ahona is a PhD candidate in the South Asian Languages and Civilizations Department (SALC), University of Chicago. Her research is situated at the intersection of South Asian studies, children’s literature, book history, and sensory and material culture.</p>
+    <p>In her dissertation, titled <i>{{ research.dissertation.title }}: {{ research.dissertation.subtitle }} ({{ research.dissertation.period }})</i>, she examines how late-nineteenth and early twentieth-century children’s literature adopted a materialist tone: how it attempted to guide children’s interactions with objects, as well as how children, in turn, engaged with and reimagined these objects for their own purposes. Her archive is grounded in textual materials, including primers, textbooks, and periodicals. Trained in literature but drawn towards material culture, she studies how stories written for children in colonial and postcolonial India taught them to imagine and inhabit a world made of things.</p>
+    <p class="cv-actions"><a class="button" href="/research/">Research</a> <a class="button" href="/cv/">CV</a> <a class="button" href="mailto:{{ site.email }}">Email</a></p>
+  </div>
+  <div class="hero-photo"><figure><img src="/assets/img/ahona-portrait-full.jpg" width="616" height="760" alt="Portrait of Ahona Das in front of a bookshelf"></figure></div>
+</section>
+
+<section class="fan-band" aria-label="From the archive">
+  <div class="fan-inner">
+    <div class="covers">
+      {%- for item in hero %}
+      {%- set im = item.images[0] %}{% for x in item.images %}{% if item.hero_image and x.src == item.hero_image %}{% set im = x %}{% endif %}{% endfor %}
+      <figure><a href="/archive/#{{ item.id }}"><img src="{{ im.src }}" width="{{ im.w }}" height="{{ im.h }}" alt="{{ im.alt }}" {% if loop.index > 2 %}loading="lazy"{% endif %}></a></figure>
+      {%- endfor %}
+    </div>
+    <p class="covers-caption">From the archive: a Bengali primer (1868), a Hindi primer (Delhi, c. 1900), an Urdu reader from Lahore (undated) and an English–Hindi primer (1889). <a href="/archive/">Library credits and details →</a></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="areas">
+  <div class="section-head"><h2 id="areas">Areas of research</h2><a href="/research/">Research →</a></div>
+  <div class="keywords">{% for t in collections.themePages %}<a class="tag" href="/themes/{{ t.slug }}/">{{ t.label }}</a>{% endfor %}</div>
+  <div class="grid cols-3" style="margin-top:28px">
+    <article class="card has-thumb"><a class="card-thumb" href="/archive/" tabindex="-1" aria-hidden="true"><img src="/assets/img/archive/sandesh-1918-title.jpg" alt="" loading="lazy"></a><p class="eyebrow">Archive</p><h3><a href="/archive/">From the archive</a></h3><p>Primers, readers and periodicals in Bengali, Hindi and Urdu, with the libraries that hold them.</p></article>
+    <article class="card has-thumb"><a class="card-thumb" href="/conferences/" tabindex="-1" aria-hidden="true"><img src="/assets/img/events/eth-zurich-2026/01-collage.jpg" alt="" loading="lazy"></a><p class="eyebrow">Events</p><h3><a href="/conferences/">Conferences &amp; events</a></h3><p>Papers, workshops and panels, with photographs.</p></article>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="writing">
+  <div class="section-head"><h2 id="writing">Recent blog posts</h2><a href="/writing/">All posts →</a></div>
+  <div class="carousel" data-hcarousel>
+    <button class="car-btn prev" type="button" aria-label="Previous posts" data-car-prev>‹</button>
+    <ul class="car-track" tabindex="0">
+      {%- for p in collections.posts | concat(collections.reviews) | concat(collections.interviews) | sort(true, false, "date") | featuredFirst(home.featured) | limit(9) %}
+      {%- set img = p | postThumb %}
+      <li class="car-card{% if img %} has-img{% endif %}{% if p.data.private %} owner-only{% endif %}">{% if img %}<img class="car-img{% if p.data.thumb_fit == "contain" %} fit{% endif %}" src="{{ img }}" alt="" loading="lazy" onerror="this.parentNode.classList.remove('has-img');this.remove()">{% endif %}
+        <div class="car-body"><p class="car-meta">{{ p.data.category }}<br>{{ p.date | readableDate }}</p><h3><a href="{{ p.data.external_url or p.url }}">{{ p.data.title }}</a>{% if p.data.external_url %} <span aria-label="(opens the original publication)">↗</span>{% endif %}</h3><p class="car-foot">{{ p.data.publication or "" }}</p></div>
+      </li>
+      {%- endfor %}
+    </ul>
+    <button class="car-btn next" type="button" aria-label="Next posts" data-car-next>›</button>
+  </div>
+</section>

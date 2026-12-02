@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% if title and page.url != "/" %}{{ title }} · {{ site.name }}{% else %}{{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ (description or summary or site.description) | striptags }}">
+{%- if robots %}<meta name="robots" content="{{ robots }}">{% endif %}
+<meta property="og:title" content="{{ title or site.title }}">
+<meta property="og:description" content="{{ (description or summary or site.description) | striptags }}">
+<meta property="og:type" content="{{ 'article' if (page.url and '/writing/' in page.url and page.url != '/writing/') else 'website' }}">
+<meta property="og:image" content="{{ site.url }}{{ (thumb if thumb and thumb.startsWith('/assets/') else '/assets/img/archive/barnabodhini-1868-cover.jpg') }}">
+<meta name="twitter:card" content="summary_large_image">
+{%- if site.url %}
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+{%- endif %}
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Eczar:wght@400;600&family=Karma:wght@400;600&family=Tiro+Bangla&family=Tiro+Devanagari+Hindi&family=Noto+Nastaliq+Urdu&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+{%- if preview %}
+<style>html:not(.is-owner) .owner-only{display:none!important}html.is-owner .not-owner{display:none!important}html:not(.is-owner).splash-open,html:not(.is-owner).splash-open body{overflow:auto!important}</style>
+<script>(function(){try{if(window.claude&&window.claude.use){window.claude.use("user").then(function(u){return u.isOwner()}).then(function(ok){if(ok)document.documentElement.classList.add("is-owner")}).catch(function(){})}}catch(e){}})();</script>
+{%- endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="wm" href="/" aria-label="{{ site.name }}, home">
+      <span class="tiles" aria-hidden="true"><span class="bn" lang="bn">অ</span><span class="hi" lang="hi">अ</span><span class="ur" lang="ur">ا</span><span>A</span></span>
+      <span class="nm">{{ site.name }}</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      {%- for item in site.nav | publicLinks %}
+      {%- if item.children %}
+      <div class="nav-drop">
+        <a href="{{ item.url }}"{% if page.url and page.url.startsWith(item.url) %} aria-current="page"{% endif %} aria-haspopup="true">{{ item.label }} <span aria-hidden="true" class="caret">▾</span></a>
+        <div class="nav-sub">
+          {%- for c in item.children %}<a href="{{ c.url }}"{% if page.url and page.url.startsWith(c.url) %} aria-current="page"{% endif %}>{{ c.label }}</a>{% endfor %}
+        </div>
+      </div>
+      {%- else %}
+      <a href="{{ item.url }}"{% if item.url in privateUrls %} class="owner-only"{% endif %}{% if page.url and page.url.startsWith(item.url) %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      {%- endif %}
+      {%- endfor %}
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap">
+{{ content | safe }}
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-cols">
+    <nav class="foot-col" aria-label="Footer">
+      <h2>Navigate</h2>
+      <ul>
+        <li><a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a></li>
+        {%- for n in site.nav | publicLinks %}<li{% if n.url in privateUrls %} class="owner-only"{% endif %}><a href="{{ n.url }}"{% if page.url == n.url %} aria-current="page"{% endif %}>{{ n.label }}</a></li>{% endfor %}
+      </ul>
+    </nav>
+    <div class="foot-col">
+      <h2>About</h2>
+      <p class="foot-bio"><img class="portrait portrait-foot" src="/assets/img/ahona-portrait.jpg" width="400" height="502" alt="" loading="lazy">Ahona Das is a PhD candidate in the South Asian Languages and Civilizations Department (SALC), University of Chicago. Her research is situated at the intersection of South Asian studies, children’s literature, book history, and sensory and material culture.</p>
+      <a class="uc-logo-link" href="https://salc.uchicago.edu/"><span class="uc-logo" role="img" aria-label="The University of Chicago, Division of the Humanities, South Asian Languages and Civilizations"></span></a>
+    </div>
+    <div class="foot-col">
+      <h2>Write to me</h2>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <ul>{% for p in site.profiles %}{% if p.label != "ACLiSA" %}<li><a href="{{ p.url }}">{{ p.label }}</a></li>{% endif %}{% endfor %}</ul>
+      <ul class="social">{% for p in social.profiles %}{% if p.show %}<li><a href="{{ p.url }}" rel="me noopener" data-net="{{ p.network }}">{{ p.label }}</a></li>{% endif %}{% endfor %}</ul>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <span>© {{ "" | thisYear }} {{ site.name }} · Archive images are credited to their holding libraries.</span>
+    <span><button class="theme-toggle" type="button" data-theme-toggle>Light / dark</button> <a class="to-top" href="#main">Back to top ↑</a></span>
+  </div>
+</footer>
+<div class="tile-rail no-print" aria-hidden="true" data-mode="band"><template>{% for t in tiles.items %}<img src="{{ t.src }}" width="{{ t.w }}" height="{{ t.h }}" alt="" loading="lazy" data-colour="{{ 'y' if t.colour else 'n' }}">{% endfor %}</template></div>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

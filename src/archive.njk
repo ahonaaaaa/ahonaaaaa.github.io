@@ -1,0 +1,51 @@
+---
+layout: base.njk
+title: Archive
+permalink: /archive/
+description: Snippets of text, paratexts and images from the archives of children's literature and print in Bengali, Hindi and Urdu, each credited to its holding library.
+---
+{%- set shown = archive.items | shown | unembargoed | byDate -%}
+{%- set waiting = archive.items | hidden -%}
+<p class="eyebrow">Archive</p>
+<h1 class="page-title">From the archive</h1>
+<p class="lede" style="max-width:888px;margin:8px 0 19px">In my journey through the archives of children’s literature from India, I came across these snippets of text, paratexts, and images: primers, readers and periodicals in Bengali, Hindi and Urdu, and the things that fill their pages. Each piece holds a special place in this collection and shows how print shaped the sensory and material worlds of childhood.</p>
+<p>If you have ideas suitable for this page, please write to me at <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+<p class="rights-note" style="max-width:none;margin:16px 0 0">Images on this page are reproduced for non-commercial research and educational purposes. To the best of my knowledge they are out of copyright: most were published before 1931, and the rest are institutional publications whose copyright term has expired. Each image is credited to its holding library with its shelfmark, and images from digitised collections are used under that library’s terms. Please consult the holding library before reusing any image. If you hold rights in an item shown here and object to its use, write to <a href="mailto:{{ site.email }}">{{ site.email }}</a> and I will remove it.</p>
+
+<section aria-label="Pages from the archive" class="section" style="margin-top:20px">
+<div class="carousel big" data-carousel>
+  <div class="carousel-track" tabindex="0" aria-label="Pages from the archive, scroll sideways">
+    {%- for item in shown %}{% for img in item.images %}{% if img.caption == "Cover" or img.caption.startsWith("Title page") or img.caption.startsWith("Cover,") %}
+    <figure class="slide{% if item.embargo %} owner-only embargoed{% endif %}"{% if loop.first %} id="{{ item.id }}"{% endif %}>
+      <a href="{{ item.holding.link or img.src }}"><img src="{{ img.src }}" width="{{ img.w }}" height="{{ img.h }}" alt="{{ img.alt }}" loading="lazy"></a>
+      <figcaption><b>{{ item.title }}</b>, {{ img.caption }}<br><span class="meta">{{ item.languages | join(", ") }} · {{ item.date.display }} · {{ item.holding.library | replace(", University of Oxford", "") }}{% if item.holding.shelfmark %}, {{ item.holding.shelfmark }}{% endif %}</span></figcaption>
+    </figure>
+    {%- endif %}{% endfor %}{% endfor %}
+  </div>
+  <div class="carousel-nav no-print"><button type="button" data-prev aria-label="Previous pages">←</button><span class="meta" data-pos></span><button type="button" data-next aria-label="Next pages">→</button></div>
+</div>
+</section>
+
+<section class="section" aria-labelledby="archives-h">
+  <div class="section-head"><h2 id="archives-h">Archives</h2><span class="meta">Consulted and still to visit, by place</span></div>
+  {%- set allarch = sources.consulted | concat(sources.future) %}
+  {%- set cities = allarch | pluck("place") | unique | onlineLast %}
+  <div class="future">
+    {%- for c in cities %}
+    <div><h3 class="h4">{{ c }}</h3><ul class="plain">{% for f in allarch | where("place", c) | uniqueBy("name") %}<li>{{ f.name }}</li>{% endfor %}</ul></div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="section" aria-labelledby="gal">
+  <div class="section-head"><h2 id="gal">Snippets</h2><span class="meta">Pages, pictures and paratexts</span></div>
+  <div class="masonry">
+    {%- for item in shown %}{% for img in item.images %}{% if img.caption != "Cover" and not img.caption.startsWith("Title page") and not img.caption.startsWith("Cover,") %}
+    <figure{% if item.embargo %} class="owner-only embargoed"{% endif %}{% if loop.first %} id="{{ item.id }}"{% endif %}><a href="{{ item.holding.link or img.src }}"><img src="{{ img.src }}" width="{{ img.w }}" height="{{ img.h }}" alt="{{ img.alt }}" loading="lazy"></a><figcaption><b>{{ item.title }}</b> · {{ img.caption }}<br><span class="meta">{{ item.holding.library | replace(", University of Oxford", "") }}{% if item.holding.shelfmark %}, {{ item.holding.shelfmark }}{% endif %}</span></figcaption></figure>
+    {%- endif %}{% endfor %}{% endfor %}
+    {%- for f in fragments %}
+    <figure><img src="{{ f.src }}" alt="{{ f.caption or 'Page from a Bengali children’s periodical' }}" loading="lazy">{% if f.caption %}<figcaption>{{ f.caption }}</figcaption>{% endif %}</figure>
+    {%- endfor %}
+  </div>
+</section>
+

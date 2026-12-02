@@ -1,0 +1,187 @@
+{
+  "_comment": "Archives consulted (confirmed by Ahona) and archives planned for future research (from her list, 2026-11-24).",
+  "consulted": [
+    {
+      "name": "National Library of India",
+      "place": "Kolkata",
+      "status": "Consulted",
+      "basis": "Confirmed by Ahona, 2026-11-24"
+    },
+    {
+      "name": "Bangiya Sahitya Parishad",
+      "place": "Kolkata",
+      "status": "Consulted",
+      "basis": "Confirmed by Ahona, 2026-11-24"
+    },
+    {
+      "name": "Yale University Library",
+      "place": "New Haven",
+      "status": "Collected from",
+      "basis": "Proposal"
+    },
+    {
+      "name": "Stanford Libraries",
+      "place": "Stanford",
+      "status": "Consulted",
+      "basis": "Confirmed by Ahona, 2026-11-24"
+    },
+    {
+      "name": "UC Berkeley Library",
+      "place": "Berkeley",
+      "status": "Consulted",
+      "basis": "Confirmed by Ahona, 2026-11-24"
+    },
+    {
+      "name": "University of Illinois Library",
+      "place": "Urbana-Champaign",
+      "status": "Consulted",
+      "basis": "Confirmed by Ahona, 2026-11-24"
+    },
+    {
+      "name": "University of Chicago Library",
+      "place": "Chicago",
+      "status": "Consulted",
+      "basis": "Confirmed by Ahona, 2026-11-24"
+    },
+    {
+      "name": "Bodleian Libraries, University of Oxford",
+      "place": "Oxford",
+      "status": "Consulted",
+      "basis": "Confirmed by Ahona, 2026-11-24"
+    },
+    {
+      "name": "British Library",
+      "place": "London",
+      "status": "Consulted",
+      "basis": "Confirmed by Ahona, 2026-11-24"
+    },
+    {
+      "name": "Library of Congress",
+      "place": "Washington, DC",
+      "status": "Consulted",
+      "basis": "Confirmed by Ahona, 2026-11-24"
+    },
+    {
+      "name": "Endangered Archives Programme (EAP127, EAP781, EAP921)",
+      "place": "Online",
+      "status": "Digitised source",
+      "basis": "Items in this archive"
+    },
+    {
+      "name": "Rekhta",
+      "place": "Online",
+      "status": "Digitised source (linked, not shown)",
+      "basis": "Urdu periodicals in this archive"
+    },
+    {
+      "name": "Internet Archive (archive.org)",
+      "place": "Online",
+      "status": "Digitised source",
+      "basis": "Ahona, 2026-11-25"
+    },
+    {
+      "name": "HathiTrust",
+      "place": "Online",
+      "status": "Digitised source",
+      "basis": "Ahona, 2026-11-25"
+    },
+    {
+      "name": "ProQuest Historical Newspapers",
+      "place": "Online",
+      "status": "Digitised source",
+      "basis": "Ahona, 2026-11-25"
+    },
+    {
+      "name": "Schoolbooks Archive, Azim Premji University",
+      "place": "Online",
+      "status": "Digitised source",
+      "basis": "Ahona, 2026-11-25"
+    }
+  ],
+  "future": [
+    {
+      "name": "Hindi Sahitya Sammelan library",
+      "place": "Allahabad"
+    },
+    {
+      "name": "Bharati Bhavan Library",
+      "place": "Allahabad"
+    },
+    {
+      "name": "Allahabad Public Library",
+      "place": "Allahabad"
+    },
+    {
+      "name": "Vigyan Parishad Prayag",
+      "place": "Allahabad"
+    },
+    {
+      "name": "Nagari Pracharini Sabha",
+      "place": "Varanasi"
+    },
+    {
+      "name": "UP State Archives",
+      "place": "Lucknow"
+    },
+    {
+      "name": "Amir-ud-Daula Public Library",
+      "place": "Lucknow"
+    },
+    {
+      "name": "Nehru Memorial Museum & Library (PMML)",
+      "place": "Delhi"
+    },
+    {
+      "name": "National Archives of India",
+      "place": "Delhi"
+    },
+    {
+      "name": "Jamia Millia Islamia Library",
+      "place": "Delhi"
+    },
+    {
+      "name": "CSDS Archive",
+      "place": "Delhi"
+    },
+    {
+      "name": "NCERT Library",
+      "place": "Delhi"
+    },
+    {
+      "name": "Central Institute of Education (CIE) Library",
+      "place": "Delhi"
+    },
+    {
+      "name": "ISPCK Library, Kashmere Gate",
+      "place": "Delhi"
+    },
+    {
+      "name": "Hardayal, Marwari and Dyal Singh public libraries",
+      "place": "Delhi"
+    },
+    {
+      "name": "Shri Hanuman Pustakalaya, Salkia",
+      "place": "Howrah"
+    },
+    {
+      "name": "Surajmal Jalan Pustakalaya",
+      "place": "Kolkata"
+    },
+    {
+      "name": "Bangiya Sahitya Parishad",
+      "place": "Kolkata"
+    },
+    {
+      "name": "Boys’ Own Library",
+      "place": "Kolkata"
+    },
+    {
+      "name": "Visva-Bharati Central Library and Rabindra Bhavana",
+      "place": "Santiniketan"
+    },
+    {
+      "name": "Sapre Sangrahalaya (newspaper museum)",
+      "place": "Bhopal"
+    }
+  ]
+}

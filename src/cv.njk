@@ -1,0 +1,31 @@
+---
+layout: base.njk
+title: CV
+permalink: /cv/
+description: Curriculum vitae of Ahona Das, PhD candidate in South Asian Languages and Civilizations at the University of Chicago.
+---
+<p class="eyebrow no-print">Curriculum vitae</p>
+<div class="cv-id"><img class="portrait portrait-cv no-print" src="/assets/img/ahona-portrait.jpg" width="400" height="502" alt="Portrait of Ahona Das"><h1 class="page-title">Ahona Das</h1></div>
+<p>{{ site.role }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+<p class="cv-logo"><span class="uc-logo" role="img" aria-label="The University of Chicago, Division of the Humanities, South Asian Languages and Civilizations"></span></p>
+<p class="cv-actions"><button class="theme-toggle" type="button" data-print style="font-size:1rem;padding:6px 14px">Save as PDF / print</button></p>
+
+{%- for s in collections.cvItems | cvSections %}
+<section class="cv-section" id="{{ s.key }}">
+  <h2>{{ s.label }}</h2>
+  <ul class="cv-list">
+    {%- for i in s.items %}
+    <li>
+      <span class="when">{{ i.when }}</span>
+      <span class="what">
+        <span class="title">{% set t %}{% if i.section == "talks" or i.section == "publications" %}{% if not i.title.startsWith("“") and i.title != "Paper presentation" %}“{{ i.title }}”{% else %}{{ i.title }}{% endif %}{% else %}{{ i.title }}{% endif %}{% endset %}{% if i.link and i.link != i.postUrl %}<a href="{{ i.link }}">{{ t | safe }}</a>{% else %}{{ t | safe }}{% endif %}</span>
+        {%- if i.role %}<span class="sub">{{ i.role }}</span>{% endif %}
+        {%- if i.venue or i.place %}<span class="sub">{{ i.venue }}{% if i.venue and i.place %}, {% endif %}{{ i.place }}</span>{% endif %}
+        {%- if i.detail %}<span class="sub">{{ i.detail }}</span>{% endif %}
+        {%- if i.postUrl or i.certificate %}<span class="sub no-print">{% if i.postUrl %}<a class="from-post" href="{{ i.postUrl }}">Post on this site</a>{% endif %}{% if i.postUrl and i.certificate %} · {% endif %}{% if i.certificate %}<a href="{{ i.certificate }}">Certificate (PDF)</a>{% endif %}</span>{% endif %}
+      </span>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}

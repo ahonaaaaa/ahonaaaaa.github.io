@@ -1,0 +1,128 @@
+---
+layout: base.njk
+title: Resources
+permalink: /resources/
+description: Digitised archives, repositories and communities for the history of childhood, schoolbooks and children's print in South Asia.
+---
+<p class="eyebrow">The reading desk</p>
+<h1 class="page-title">Places to begin</h1>
+<p class="lede">Digitised collections and projects for the histories of childhood, schoolbooks and children’s print in Bengali, Hindi and Urdu.</p>
+
+<nav class="atlas-nav no-print" aria-label="Resources sections"><a href="#notes">My notes</a><a href="#reading-lists">Lists</a><a href="#col-h">Digitised collections</a><a href="#vis-h">Visual archives</a><a href="#play-h">Games and play</a><a href="#teach-h">Networks</a><a href="#proj-h">Projects</a></nav>
+
+<section class="section" id="notes" style="margin-top:24px" aria-labelledby="notes-h">
+  <div class="section-head"><h2 id="notes-h">My notes</h2></div>
+  {%- if collections.researchNotes | length %}
+  <div class="grid cols-2">
+    {%- for n in collections.researchNotes %}
+    <article class="card"><p class="eyebrow">{{ n.data.category or "Note" }} · {{ n.date | readableDate }}</p><h3><a href="{{ n.url }}">{{ n.data.title }}</a></h3>{% if n.data.summary %}<p>{{ n.data.summary | safe }}</p>{% endif %}{% if n.data.file %}<p><a href="{{ n.data.file }}">PDF ↓</a></p>{% endif %}</article>
+    {%- endfor %}
+  </div>
+  {%- else %}
+  <p class="meta">Notes will appear here.</p>
+  {%- endif %}
+</section>
+
+<section class="section" id="reading-lists" aria-labelledby="reading-lists-h">
+  <div class="section-head"><h2 id="reading-lists-h">Lists</h2></div>
+  <h3 class="list-sub" id="lists-reading">Reading lists</h3>
+  {%- if collections.readingLists | length %}
+  <div class="grid cols-2">
+    {%- for n in collections.readingLists %}
+    <article class="card"><p class="eyebrow">{{ n.data.term or "Reading list" }}</p><h3><a href="{{ n.url }}">{{ n.data.title }}</a></h3>{% if n.data.summary %}<p>{{ n.data.summary | safe }}</p>{% endif %}{% if n.data.file %}<p><a href="{{ n.data.file }}">PDF ↓</a></p>{% endif %}</article>
+    {%- endfor %}
+  </div>
+  {%- else %}
+  <p class="meta">Reading lists will appear here.</p>
+  {%- endif %}
+  <h3 class="list-sub" id="lists-misc">Misc</h3>
+  {%- set misc = [] %}{% for n in collections.all %}{% if n.data.misc_list and not n.data.draft %}{% set misc = (misc.push(n), misc) %}{% endif %}{% endfor %}
+  {%- if misc | length %}
+  <div class="grid cols-2">
+    {%- for n in misc %}
+    <article class="card"><p class="eyebrow">{{ n.data.category or "List" }} · {{ n.date | readableDate }}</p><h3><a href="{{ n.url }}">{{ n.data.title }}</a></h3>{% if n.data.summary %}<p>{{ n.data.summary | safe }}</p>{% endif %}</article>
+    {%- endfor %}
+  </div>
+  {%- else %}
+  <p class="meta">Other lists will appear here.</p>
+  {%- endif %}
+</section>
+
+<section class="section" aria-labelledby="col-h">
+  <div class="section-head"><h2 id="col-h">Digitised collections</h2></div>
+  <div class="grid cols-2">
+    <article class="card"><p class="eyebrow">Schoolbooks · Azim Premji University</p><h3><a href="https://schoolbooksarchive.azimpremjiuniversity.edu.in/">Schoolbooks Archive ↗</a></h3><p>An open-access archive of more than 5,600 school books from India and South Asia, from 1819 to the present, in many languages.</p></article>
+    <article class="card"><p class="eyebrow">Urdu periodicals · Rekhta</p><h3><a href="https://www.rekhta.org/emagazines/collection/children-s-magazines">Rekhta: children’s magazines ↗</a></h3><p>Rekhta’s e-magazine collection of Urdu children’s periodicals, including Phūl, Ghuncha and Payām-i Taʿlīm.</p></article>
+    <article class="card"><p class="eyebrow">Bengali print · Kolkata</p><h3><a href="https://jbmrc.cssscal.org/archives/">CSSSC Jadunath Bhavan Museum and Resource Centre ↗</a></h3><p>The Centre for Studies in Social Sciences, Calcutta: digitised Bengali books, periodicals and ephemera, many through the Endangered Archives Programme.</p></article>
+    <article class="card"><p class="eyebrow">Digitised archives · British Library</p><h3><a href="https://eap.bl.uk/">Endangered Archives Programme ↗</a></h3><p>At-risk collections worldwide, including Bengali children’s books, primers and periodicals (EAP127, EAP781, EAP921).</p></article>
+    <article class="card"><p class="eyebrow">Hindi print · University of Tübingen</p><h3><a href="https://uni-tuebingen.de/it/197414">Karmendu Shishir Shodhagar ↗</a></h3><p>A research collection of Hindi periodicals and print, built from the library of the scholar Karmendu Shishir.</p></article>
+    <article class="card"><p class="eyebrow">Open access · JSTOR</p><h3><a href="https://www.jstor.org/site/saoa/">South Asia Open Archives ↗</a></h3><p>Open-access digitised books, periodicals and records from South Asia, in many languages.</p></article>
+    <article class="card"><p class="eyebrow">Digital library</p><h3><a href="https://www.hathitrust.org/">HathiTrust ↗</a></h3><p>Full-view nineteenth-century primers, readers and education reports from research libraries.</p></article>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="vis-h">
+  <div class="section-head"><h2 id="vis-h">Childhood, memory and visual archives</h2></div>
+  <div class="grid cols-2">
+    <article class="card"><p class="eyebrow">Photographs · Personal archives</p><h3><a href="https://www.indianmemoryproject.com/">Indian Memory Project ↗</a></h3><p>Traces the history of the Indian subcontinent via images in personal archives.</p></article>
+    <article class="card"><p class="eyebrow">Material culture · South Asia</p><h3><a href="https://www.museumofmaterialmemory.com/">The Museum of Material Memory ↗</a></h3><p>A digital repository of material culture of the Indian subcontinent, tracing family history and social ethnography through heirlooms, collectibles and objects of antiquity.</p></article>
+    <article class="card"><p class="eyebrow">Children’s art · Duke University</p><h3><a href="https://sites.duke.edu/bisforbapu/">B is for Bapu ↗</a></h3><p>This project pays tribute to the art produced by child artists of Mumbai on Mahatma Gandhi, or Bapu, the father of the nation.</p></article>
+    <article class="card"><p class="eyebrow">Children’s photography</p><h3><a href="https://childhoodpublics.org/">Childhood Publics ↗</a></h3><p>Children’s Photography Archive exploring the relationship between childhood and public life.</p></article>
+    <article class="card"><p class="eyebrow">School notebooks</p><h3><a href="https://exercisebookarchive.org/">Exercise Book Archive ↗</a></h3><p>A growing collection of school exercise notebooks from across the world.</p></article>
+    <article class="card"><p class="eyebrow">Mission photographs</p><h3><a href="https://www.bmarchives.org/">Basel Evangelical Mission ↗</a></h3><p>Browse missionary photographs from nineteenth- and twentieth-century colonial India and Africa.</p></article>
+    <article class="card"><p class="eyebrow">Visual archive · Nepal</p><h3><a href="https://www.nepalpicturelibrary.org/">Nepal Picture Library ↗</a></h3><p>A broad and inclusive visual archive of Nepal’s social and cultural history.</p></article>
+    <article class="card"><p class="eyebrow">Rural India</p><h3><a href="https://ruralindiaonline.org/">PARI: People’s Archive of Rural India ↗</a></h3><p>A living archive of rural India, its people, and everyday life.</p></article>
+    <article class="card"><p class="eyebrow">Diaspora</p><h3><a href="https://www.saada.org/">South Asian American Digital Archive ↗</a></h3><p>Documenting, preserving, and sharing stories of South Asian Americans.</p></article>
+    <article class="card"><p class="eyebrow">Childhood and schooling</p><h3><a href="https://coldwarchildhoods.org/">Memories of Everyday Childhoods ↗</a></h3><p>De-colonial and de-Cold War dialogues on childhood and schooling.</p></article>
+    <article class="card"><p class="eyebrow">Childhood in Britain and Turkey</p><h3><a href="https://changingchildhoods.com/">Changing Childhoods ↗</a></h3><p>Childhoods in Britain and Turkey during the 1980s and 1990s.</p></article>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="lib-h">
+  <div class="section-head"><h2 id="lib-h">Library initiatives</h2></div>
+  <div class="grid cols-2">
+    <article class="card"><p class="eyebrow">Mobile library · Kabul</p><h3><a href="https://www.charmaghz.org">Charmaghz ↗</a></h3><p>Kabul’s first mobile library.</p></article>
+    <article class="card"><p class="eyebrow">Free public libraries · Delhi</p><h3><a href="https://thecommunitylibraryproject.org/">The Community Library Project ↗</a></h3><p>Free public libraries for children and adolescents.</p></article>
+    <article class="card"><p class="eyebrow">Classroom libraries · Pratham Books</p><h3><a href="https://prathambooks.org/the-classroom-library/amp/">Pratham’s Library in a Classroom ↗</a></h3></article>
+    <article class="card"><p class="eyebrow">Persian / Farsi</p><h3><a href="https://icdl-lb.cs.umd.edu/library/lang43.html">Persian/Farsi Children’s Library ↗</a></h3></article>
+    <article class="card"><p class="eyebrow">Digital library · Nepal</p><h3><a href="https://olenepal.org/digital-learning-solutions/e-pustakalaya">E-Pustakalaya, OLE Nepal ↗</a></h3></article>
+    <article class="card"><p class="eyebrow">Mobile library · Islamabad</p><h3><a href="https://www.npr.org/2013/02/28/173161452/at-a-pakistani-mobile-library-kids-can-check-out-books-and-hope">Bright Star Mobile Library ↗</a></h3></article>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="play-h">
+  <div class="section-head"><h2 id="play-h">Games, puzzles and play</h2></div>
+  <div class="grid cols-2">
+    <article class="card"><p class="eyebrow">Library guide · Bodleian Libraries</p><h3><a href="https://libguides.bodleian.ox.ac.uk/jj-games">John Johnson Collection: games ↗</a></h3><p>A guide to the printed games in the Bodleian’s John Johnson Collection of printed ephemera.</p></article>
+    <article class="card"><p class="eyebrow">Museum collection · V&amp;A</p><h3><a href="https://collections.vam.ac.uk/search/?is_requestable=true&amp;kw_resident_venue=ES&amp;page=1&amp;page_size=15&amp;q=puzzles">V&amp;A collections: puzzles ↗</a></h3><p>Puzzles in the Victoria and Albert Museum’s online collections.</p></article>
+    <article class="card"><p class="eyebrow">Database · Board games</p><h3><a href="http://www.gamesboard.org.uk/GARD-intro.htm">GARD ↗</a></h3><p>A database of historical board games.</p></article>
+    <article class="card"><p class="eyebrow">Science toys · Books</p><h3><a href="https://www.arvindguptatoys.com/">Arvind Gupta Toys and Books ↗</a></h3><p>Science for children.</p></article>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="teach-h">
+  <div class="section-head"><h2 id="teach-h">Reading lists and research networks</h2></div>
+  <div class="grid cols-2">
+    <article class="card"><p class="eyebrow">History of childhood</p><h3><a href="https://histchilduk.wordpress.com/resources/">HistChildUK: resources ↗</a></h3><p>A list of resources for the history of childhood, gathered by a UK research network.</p></article>
+    <article class="card"><p class="eyebrow">Teaching · Children’s Literature Association</p><h3><a href="https://childlitassn.wixsite.com/intlcommittee/syllabus-exchange">ChLA International Committee: syllabus exchange ↗</a></h3><p>Shared syllabi for teaching children’s literature from around the world.</p></article>
+    <article class="card"><p class="eyebrow">Bengali children’s books</p><h3><a href="http://bengalichildrensbooks.in/index.php">Bengali Children’s Books ↗</a></h3><p>An online resource on Bengali books for children.</p></article>
+    <article class="card"><p class="eyebrow">Childhood and youth studies</p><h3><a href="https://www.theccysc.com/">CCYSC ↗</a></h3><p>A collective for childhood and youth studies.</p></article>
+    <article class="card"><p class="eyebrow">Girlhood studies</p><h3><a href="https://www.girlhoodstudiescollective.com/welcome">Girlhood Studies Collective ↗</a></h3><p>A network for scholars of girlhood.</p></article>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="proj-h">
+  <div class="section-head"><h2 id="proj-h">Projects and communities</h2></div>
+  <div class="grid cols-2">
+    <article class="card"><p class="eyebrow">Digital history · University of Chicago</p><h3><a href="https://chapakhana.uchicago.edu/">Chapakhana ↗</a></h3><p>Maps, images and histories tracing the spread of printing in South Asia. A project conceived and directed by Ulrike Stark.</p></article>
+    <article class="card"><p class="eyebrow">Research community · Children’s literature</p><h3><a href="https://aclisa.in/">ACLiSA ↗</a></h3><p>The Association for Children’s Literature in South Asia brings together scholarship, book reviews, conversations and creative work.</p></article>
+    <article class="card"><p class="eyebrow">Reading & translation</p><h3><a href="https://storyweaver.org.in/">Pratham StoryWeaver ↗</a></h3><p>An open access initiative to read, listen, and translate multilingual stories for children, from Pratham Books.</p></article>
+    <article class="card"><p class="eyebrow">Youth mobility</p><h3><a href="https://www.youthcirculations.com/">Youth Circulations ↗</a></h3><p>A nexus for research, art and activism around youth mobility and the politics of representation.</p></article>
+    <article class="card"><p class="eyebrow">Citizenship · The Commutiny</p><h3><a href="https://commutiny.in/node/221">Samvidhan Live: The Jagrik Project ↗</a></h3><p>The Commutiny’s public initiative for youth citizenship action.</p></article>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="contact">
+  <div class="section-head"><h2 id="contact">Working on something related?</h2></div>
+  <p class="prose">I am glad to hear from readers and researchers interested in childhood, books, translation and material culture: <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+</section>

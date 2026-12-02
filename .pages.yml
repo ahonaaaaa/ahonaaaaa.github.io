@@ -1,0 +1,120 @@
+# Pages CMS (https://pagescms.org): a free, no-code editor for this site.
+# Sign in with GitHub at app.pagescms.org, open this repository, and you get
+# forms for posts, CV entries and archive items. Saving commits to GitHub,
+# and GitHub Pages rebuilds the site in about a minute.
+media:
+  input: src/assets/img
+  output: /assets/img
+content:
+  - name: posts
+    label: Writing (posts, talks, reviews)
+    type: collection
+    path: src/writing/posts
+    filename: "{year}-{month}-{primary}.md"
+    view:
+      fields: [title, date, category, draft]
+      sort: [date]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - name: category
+        label: Category
+        type: select
+        options: { values: ["Essays", "Book reviews", "Conversations", "Translation", "Talks & workshops", "Calls & events"] }
+      - { name: summary, label: One-line summary, type: text }
+      - { name: external_url, label: "Published elsewhere? Link to it (leave empty for a post on this site)", type: string }
+      - { name: venue, label: Where it was published, type: string }
+      - { name: tags, label: Tags, type: string, list: true }
+      - { name: draft, label: "Draft (hidden from the site)", type: boolean, default: false }
+      - name: cv
+        label: "Show on CV (leave empty to keep it off the CV)"
+        type: object
+        fields:
+          - name: section
+            label: CV section
+            type: select
+            options: { values: [publications, talks, organising, awards, teaching, service] }
+          - { name: title, label: "Title on CV (if different from the post title)", type: string }
+          - { name: role, label: Role, type: string }
+          - { name: venue, label: "Conference, journal or venue", type: string }
+          - { name: place, label: Place, type: string }
+          - { name: when, label: "Date (YYYY, YYYY-MM or YYYY-MM-DD)", type: string }
+      - { name: body, label: Text, type: rich-text }
+  - name: notes
+    label: Research notes (short posts on the Research page)
+    type: collection
+    path: src/research/notes
+    filename: "{primary}.md"
+    view:
+      fields: [title, date, draft]
+      default: { sort: date, order: desc }
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date, type: date, required: true }
+      - name: category
+        label: Kind of note
+        type: select
+        options: { values: ["From the archive", "Sources", "Methods", "Work in progress"] }
+      - { name: summary, label: One-line summary, type: text }
+      - { name: draft, label: "Draft (hidden from the site)", type: boolean, default: true }
+      - { name: body, label: Text, type: rich-text }
+  - name: cv
+    label: CV entries (without a post)
+    type: collection
+    path: src/cv/entries
+    view: { fields: [title, section, when] }
+    fields:
+      - name: section
+        label: CV section
+        type: select
+        options: { values: [education, publications, talks, organising, awards, teaching, service, languages] }
+      - { name: title, label: Title, type: string, required: true }
+      - { name: role, label: Role, type: string }
+      - { name: venue, label: "Institution, conference or venue", type: string }
+      - { name: place, label: Place, type: string }
+      - { name: when, label: "Date (YYYY, YYYY-MM or YYYY-MM-DD)", type: string }
+      - { name: when_label, label: "Date as shown (optional, e.g. 2022–present)", type: string }
+      - { name: link, label: Link, type: string }
+      - { name: detail, label: Extra line, type: string }
+  - name: research
+    label: Research page
+    type: file
+    path: src/_data/research.json
+  - name: archive
+    label: Archive items
+    type: file
+    path: src/_data/archive.json
+  - name: site
+    label: Site settings (name, email, menu)
+    type: file
+    path: src/_data/site.json
+  - name: syllabi
+    label: Syllabi (courses I designed)
+    type: collection
+    path: src/resources/syllabi
+    filename: "{primary}.md"
+    view:
+      fields: [title, term, draft]
+    fields:
+      - { name: title, label: Course title, type: string, required: true }
+      - { name: date, label: Date (for ordering), type: date, required: true }
+      - { name: term, label: "Level or term (e.g. Undergraduate seminar, Spring 2027)", type: string }
+      - { name: summary, label: One-line description, type: text }
+      - { name: file, label: Syllabus PDF, type: file }
+      - { name: draft, label: "Draft (hidden from the site)", type: boolean, default: true }
+      - { name: body, label: Description, type: rich-text }
+  - name: readinglists
+    label: Reading lists
+    type: collection
+    path: src/resources/reading-lists
+    filename: "{primary}.md"
+    view:
+      fields: [title, draft]
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - { name: date, label: Date (for ordering), type: date, required: true }
+      - { name: summary, label: One-line description, type: text }
+      - { name: file, label: "PDF (optional)", type: file }
+      - { name: draft, label: "Draft (hidden from the site)", type: boolean, default: true }
+      - { name: body, label: The list, type: rich-text }

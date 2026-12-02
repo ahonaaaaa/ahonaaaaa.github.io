@@ -1,0 +1,52 @@
+{
+  "name": "Ahona Das",
+  "title": "Ahona Das · Childhood, print and material worlds in South Asia",
+  "description": "Ahona Das is a PhD candidate in South Asian Languages and Civilizations at the University of Chicago, working on children's literature, colonial education and print culture in South Asia.",
+  "email": "ahona@uchicago.edu",
+  "role": "PhD candidate · South Asian Languages and Civilizations · University of Chicago",
+  "url": "",
+  "profiles": [
+    {
+      "label": "UChicago SALC profile",
+      "url": "https://salc.uchicago.edu/ahona-das"
+    },
+    {
+      "label": "ACLiSA",
+      "url": "https://aclisa.in/"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Research",
+      "url": "/research/"
+    },
+    {
+      "label": "Archive",
+      "url": "/archive/"
+    },
+    {
+      "label": "Blog",
+      "url": "/writing/"
+    },
+    {
+      "label": "Conferences",
+      "url": "/conferences/"
+    },
+    {
+      "label": "Gallery",
+      "url": "/gallery/"
+    },
+    {
+      "label": "Teaching",
+      "url": "/teaching/"
+    },
+    {
+      "label": "CV",
+      "url": "/cv/"
+    },
+    {
+      "label": "Resources",
+      "url": "/resources/"
+    }
+  ]
+}

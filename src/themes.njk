@@ -1,0 +1,62 @@
+---
+layout: base.njk
+pagination:
+  data: collections.themePages
+  size: 1
+  alias: th
+permalink: "/themes/{{ th.slug }}/"
+eleventyComputed:
+  title: "{{ th.label }}"
+  description: "Talks, writing, notes and archive items by Ahona Das on {{ th.label | lower }}."
+---
+<p class="eyebrow">Research theme</p>
+<h1 class="page-title">{{ th.label }}</h1>
+<div class="keywords no-print">{% for t in collections.themePages %}<a class="tag{% if t.slug == th.slug %} on{% endif %}" href="/themes/{{ t.slug }}/"{% if t.slug == th.slug %} aria-current="page"{% endif %}>{{ t.label }}</a>{% endfor %}</div>
+
+{%- if th.see_also %}<p class="meta">See also: {% for l in th.see_also | publicLinks %}<a href="{{ l.url }}"{% if l.url in privateUrls %} class="owner-only"{% endif %}>{{ l.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+{%- set n = th.talks.length + th.posts.length + th.notes.length + th.archive.length %}
+{%- if n == 0 %}<p class="meta">No talks, posts or archive items are tagged with this theme yet.</p>{% endif %}
+
+{%- if th.talks.length %}
+<section class="section" aria-labelledby="t-talks">
+  <div class="section-head"><h2 id="t-talks">Talks and panels</h2></div>
+  <ul class="cv-list">
+    {%- for e in th.talks | sort(true, false, "data.when") %}
+    <li><span class="when">{{ e.data.when_label or e.data.when }}</span><span class="what"><span class="title">{% if e.data.link %}<a href="{{ e.data.link }}">{{ e.data.title }}</a>{% else %}{{ e.data.title }}{% endif %}</span><span class="sub">{{ e.data.venue }}</span></span></li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}
+
+{%- if th.posts.length %}
+<section class="section" aria-labelledby="t-posts">
+  <div class="section-head"><h2 id="t-posts">Blog, reviews and interviews</h2></div>
+  <div class="grid cols-2">
+    {%- for p in th.posts | reverse %}
+    <article class="card{% if p.data.private %} owner-only{% endif %}"><p class="eyebrow">{{ p.data.category }} · {% if p.data.date_unknown %}Date to be confirmed{% else %}{{ p.date | readableDate }}{% endif %}</p><h3><a href="{{ p.data.external_url or p.url }}">{{ p.data.title }}</a>{% if p.data.external_url %} ↗{% endif %}</h3>{% if p.data.summary %}<p>{{ p.data.summary | safe }}</p>{% endif %}</article>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
+
+{%- if th.notes.length %}
+<section class="section" aria-labelledby="t-notes">
+  <div class="section-head"><h2 id="t-notes">Notes</h2></div>
+  <div class="grid cols-2">
+    {%- for p in th.notes %}
+    <article class="card"><p class="eyebrow">{{ p.data.category or "Note" }}</p><h3><a href="{{ p.url }}">{{ p.data.title_html | safe if p.data.title_html else p.data.title }}</a></h3>{% if p.data.summary %}<p>{{ p.data.summary | safe }}</p>{% endif %}</article>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
+
+{%- if th.archive.length %}
+<section class="section" aria-labelledby="t-arch">
+  <div class="section-head"><h2 id="t-arch">From the archive</h2><a href="/archive/">Archive →</a></div>
+  <div class="masonry">
+    {%- for item in th.archive %}{% set img = item.images[0] %}{% if img %}
+    <figure><a href="/archive/#{{ item.id }}"><img src="{{ img.src }}" width="{{ img.w }}" height="{{ img.h }}" alt="{{ img.alt }}" loading="lazy"></a><figcaption><b>{{ item.title }}</b>{% if item.date and item.date.display %} · {{ item.date.display }}{% endif %}<br><span class="meta">{{ item.holding.library | replace(", University of Oxford", "") }}{% if item.holding.shelfmark %}, {{ item.holding.shelfmark }}{% endif %}</span></figcaption></figure>
+    {%- endif %}{% endfor %}
+  </div>
+</section>
+{%- endif %}

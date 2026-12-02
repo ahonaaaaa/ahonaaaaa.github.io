@@ -1,0 +1,47 @@
+{
+ "_comment": "Wall charts supplied by Ahona. Dates and holdings not yet confirmed; do not guess.",
+ "items": [
+  {
+   "src": "/assets/img/charts/hindi-varnamala-chart-1.jpg",
+   "w": 673,
+   "h": 1000,
+   "alt": "Printed wall chart: Hindi varnamala chart"
+  },
+  {
+   "src": "/assets/img/charts/madan-halftone-varnamala.jpg",
+   "w": 700,
+   "h": 929,
+   "alt": "Printed wall chart: Hindi alphabet chart, Madan Half-Tone Co., Durga Art Press, Delhi"
+  },
+  {
+   "src": "/assets/img/charts/hindi-alphabetical-chart.jpg",
+   "w": 700,
+   "h": 933,
+   "alt": "Printed wall chart: Hindi alphabetical chart"
+  },
+  {
+   "src": "/assets/img/charts/anusvara-matra-chart.jpg",
+   "w": 700,
+   "h": 975,
+   "alt": "Printed wall chart: Chart of the anusvāra mātrā"
+  },
+  {
+   "src": "/assets/img/charts/hindi-varnamala-chart-2.jpg",
+   "w": 700,
+   "h": 933,
+   "alt": "Printed wall chart: Hindi varnamala chart"
+  },
+  {
+   "src": "/assets/img/charts/english-alphabet-chart.jpg",
+   "w": 683,
+   "h": 1000,
+   "alt": "Printed wall chart: English alphabet and counting chart"
+  },
+  {
+   "src": "/assets/img/charts/barahkhadi-chart.jpg",
+   "w": 700,
+   "h": 919,
+   "alt": "Printed wall chart: Bārahkhaṛī chart"
+  }
+ ]
+}

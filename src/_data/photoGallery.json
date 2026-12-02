@@ -1,0 +1,925 @@
+{
+  "_comment": "Photos for the Gallery page, grouped into albums. Add an album or photo here, or through the site dashboard (Settings → Gallery).",
+  "albums": [
+    {
+      "id": "csmvs-2026",
+      "title": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (CSMVS), Mumbai",
+      "date": "2026-11",
+      "when": "November 2026",
+      "place": "Mumbai",
+      "kind": "Museum visit",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/csmvs-2026/01-museum.jpg",
+          "caption": "The museum building, Mumbai"
+        },
+        {
+          "src": "/assets/img/gallery/csmvs-2026/02-dome.jpg",
+          "caption": "Under the central dome"
+        },
+        {
+          "src": "/assets/img/gallery/csmvs-2026/03-nursing-woman-babylon.jpg",
+          "caption": "Nursing woman (?). Clay, fired. Babylon, Iraq; 600–500 BCE. Vorderasiatisches Museum, Staatliche Museen zu Berlin (VA Bab 00055). “Mother or nurse? Wet-nursing was common in ancient societies. These intimate terracotta figurines from Mesopotamia and Italy, though centuries apart, are surprisingly similar. In wealthy families, children often had a closer bond with their nurse than their birth mother.”"
+        },
+        {
+          "src": "/assets/img/gallery/csmvs-2026/04-nursing-woman-curti.jpg",
+          "caption": "Nursing woman (?). Clay, fired. Curti, Italy; 300–200 BCE. Antikensammlung, Staatliche Museen zu Berlin (TC 7023). Shown with the Babylonian figurine under the label “Mother or nurse?”"
+        },
+        {
+          "src": "/assets/img/gallery/csmvs-2026/05-chous.jpg",
+          "caption": "Miniature wine jug (chous). Clay, fired. Crimea; 300–330 CE [as printed on the label]. Antikensammlung, Staatliche Museen zu Berlin (VI 4982,26). “Getting to their third birthday was a big deal for an Athenian child – thereafter, chances of survival greatly increased. To celebrate, they were given a miniature wine jug, like the one shown with the boy here. Yet this jar was placed in a tomb – the toddler had died prematurely.”"
+        },
+        {
+          "src": "/assets/img/gallery/csmvs-2026/06-bes.jpg",
+          "caption": "Bes. Stone. Egypt; c. 1200–1100 BCE. CSMVS S 323. “Ancient Egyptians worshipped Bes as protector of the home, women and children. To ward off evil, he was depicted as a fearsome creature with large head, protruding eyes and tongue, bowlegs and a feather crown.”"
+        },
+        {
+          "src": "/assets/img/gallery/csmvs-2026/07-lamashtu-amulet.jpg",
+          "caption": "Amulet against the demoness Lamashtu. Limestone. Probably Iraq; 1000–612 BCE. Vorderasiatisches Museum, Staatliche Museen zu Berlin. “The myth of demons stealing your child expresses the universal fear of infant illness and death – so everywhere, children wore protective amulets. In Mesopotamia, Lamashtu was the dreaded lion-headed and donkey-toothed demon. To hold Lamashtu at bay, families kept an amulet with her image or of Pazuzu, the demon that attacked her.”"
+        },
+        {
+          "src": "/assets/img/gallery/csmvs-2026/08-figure-with-child.jpg",
+          "caption": "Seated figure holding a child, with fruit. Terracotta. (No label photographed.)"
+        },
+        {
+          "src": "/assets/img/gallery/csmvs-2026/09-boy-figurine.jpg",
+          "caption": "Terracotta figurine group: a figure leaning on a small structure, with an animal lying beside it. (No label photographed.)"
+        },
+        {
+          "src": "/assets/img/gallery/csmvs-2026/10-relief-child-dog.jpg",
+          "caption": "Relief of a child holding out food to a dog. (No label photographed.)"
+        },
+        {
+          "src": "/assets/img/gallery/csmvs-2026/11-incised-stone.jpg",
+          "caption": "Stone disc covered with small incised signs. (No label photographed.)"
+        },
+        {
+          "src": "/assets/img/gallery/csmvs-2026/12-garden.jpg",
+          "caption": "In the museum garden"
+        }
+      ]
+    },
+    {
+      "id": "bl-fairy-tales-2026",
+      "title": "Fairy Tales, British Library",
+      "date": "2026-04",
+      "when": "2026",
+      "place": "London",
+      "kind": "Exhibition",
+      "link": "https://www.bl.uk/about/press/releases/fairy-tales-opens-at-the-british-library",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/01-cinderella-cruikshank.jpg",
+          "caption": "<i>Cinderella and the Glass Slipper</i>, frontispiece “designed &amp; etched by George Cruikshank” (as signed on the plate). Hand-coloured etching."
+        },
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/02-perrault-chaperon-rouge.jpg",
+          "caption": "“Le Petit Chaperon Rouge” in Charles Perrault’s <i>Histoires ou contes du temps passé</i>, open at pp. 34–35, with a woodcut of the wolf in the grandmother’s bed."
+        },
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/03-aulnoy-contes-des-fees.jpg",
+          "caption": "Madame d’Aulnoy, <i>Les Contes des Fées</i>, tome premier. Amsterdam: Michel Charles Le Cène, 1735 (from the title page)."
+        },
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/04-grimm-kinder-und-hausmarchen.jpg",
+          "caption": "<i>Kinder- und Hausmärchen gesammelt durch die Brüder Grimm</i>. Berlin: Ferd. Dümmler’s Verlagsbuchhandlung. Chromolithographed title page."
+        },
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/05-jacob-grimm-letter-1844.jpg",
+          "caption": "Letter signed by Jacob Grimm, dated Berlin, 15 January 1844."
+        },
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/06-andersen-eventyr.jpg",
+          "caption": "H. C. Andersen, <i>Eventyr og Historier</i>, vol. I, engraved title and frontispiece."
+        },
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/07-persian-manuscript-birds.jpg",
+          "caption": "Illustrated manuscript page of birds, with text in Persian (Nastaliq) script."
+        },
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/08-jack-beanstalk.jpg",
+          "caption": "<i>Jack and the Bean Stalk</i>, hand-coloured fold-out plate: “Jack cutting down the Bean Stalk and the Ogre’s Fall”, “Jack running away with the Ogre’s Money Bags”, “Jack’s Narrow Escape with the Ogre’s Harp”."
+        },
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/09-tom-thumb-cat.jpg",
+          "caption": "Hand-coloured plate from a small <i>Tom Thumb</i> chapbook: Tom with sword and shield on a branch, facing the cat."
+        },
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/10-goody-homespun.jpg",
+          "caption": "Verse tale with an engraved plate, in which the pudding sticks to Goody Homespun’s nose (the “three wishes” story)."
+        },
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/11-rushen-coatie.jpg",
+          "caption": "“Rushen Coatie”, a Scottish Cinderella tale, with a headpiece illustration."
+        },
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/12-red-riding-hood-carousel.jpg",
+          "caption": "Fairy tale carousel book: <i>Little Red Riding Hood</i>, illustrated by Patricia Turner. London, about 1953. British Library W.P.1119.(3). “There are lots of different versions of the story. In some the ending has been changed, or there are different morals or lessons, and even different characters.”"
+        },
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/14-toy-theatre.jpg",
+          "caption": "Toy theatre staging <i>The Sleeping Beauty in the Wood, or Harlequin and the Magic Horn</i>. On loan from Pollock’s Toy Museum Trust. “People have put on plays in toy theatres like this one for over 150 years.”"
+        },
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/15-puss-in-boots-poster.jpg",
+          "caption": "Poster for Augustus Harris’s pantomime <i>Puss in Boots</i>, Drury Lane, London."
+        },
+        {
+          "src": "/assets/img/gallery/bl-fairy-tales-2026/16-lancashire-bewitched.jpg",
+          "caption": "Lilian Lancaster, “Lancashire Bewitched!!”, from her <i>Geographical Fun</i> series: the county outline drawn as Red Riding Hood and the wolf. London: Simpkin, Marshall &amp; Co.; Manchester: John Heywood."
+        }
+      ]
+    },
+    {
+      "id": "bl-reading-rooms-2026",
+      "title": "In the British Library reading rooms",
+      "date": "2026-08",
+      "when": "July–August 2026",
+      "place": "London",
+      "kind": "Archive research",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/01-british-library.jpg",
+          "caption": "The British Library, St Pancras"
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/03-directors-public-instruction-1917.jpg",
+          "caption": "<i>Report of the Conference of Directors of Public Instruction</i>, Delhi, January 1917. Delhi: Superintendent Government Printing, India, 1917. India Office Records V/27/860/9."
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/05-travelling-game-india-case.jpg",
+          "caption": "<i>Travelling Game of India, Amusing &amp; Instructive</i>: the case."
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/06-travelling-game-india-map.jpg",
+          "caption": "<i>A Travelling Game of India</i>, “designed to afford instruction and amusement in the home circle”: the folding map, with its guidebook, picture cards and teetotum."
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/07-travelling-game-india-card.jpg",
+          "caption": "One of the game’s picture cards (No. 1)."
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/08-travelling-game-india-teetotum.jpg",
+          "caption": "The teetotum and markers. The British Museum receipt stamp reads 21 DE 58, so the game was received in December 1858."
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/09-travelling-game-india-wrapper.jpg",
+          "caption": "Wrapper for the teetotum and markers. London: Thomas Hatchard; Simpkin, Marshall &amp; Co.; Edinburgh: Oliver &amp; Boyd; Liverpool: Arthur Newling. “Price 7s. 6d., with Map, in Case, and 36 Illustrations.”"
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/12-infant-teacher-alphabet.jpg",
+          "caption": "<i>The Infant Teacher</i>: an alphabet sheet. “Price One Shilling. Entered at Stationers’ Hall.”"
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/13-good-children-street.jpg",
+          "caption": "Eugene Field’s poem “Good-Children Street”, from a bound children’s periodical (p. 2008)."
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/14-making-a-dolls-house.jpg",
+          "caption": "“Things to Make, Things to Do: Making a Doll’s House”, from the same bound volume (p. 2031)."
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/15-edmondson-calendar-1869.jpg",
+          "caption": "Thos. Edmondson’s calendar with a “diurnal indicator”, 1869. 9 Dame Street, Dublin."
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/16-bretts-daily-indicator.jpg",
+          "caption": "Brett’s Daily Indicator perpetual calendars, 1867–1872."
+        },
+        {
+          "src": "/assets/img/gallery/bl-reading-rooms-2026/17-printing-press.jpg",
+          "caption": "Replica hand press in the British Library."
+        }
+      ]
+    },
+    {
+      "id": "bl-treasures-2026",
+      "title": "Treasures of the British Library",
+      "date": "2026-08",
+      "when": "August 2026",
+      "place": "London",
+      "kind": "Exhibition",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/bl-treasures-2026/01-wax-tablets-homework.jpg",
+          "caption": "Two wax tablets once bound as a schoolchild’s homework book. Egypt, 2nd century AD. British Library Add MS 34186. The teacher wrote lines at the top and the student copied them; the second tablet has a multiplication table."
+        },
+        {
+          "src": "/assets/img/gallery/bl-treasures-2026/02-illustrated-manuscript-devi.jpg",
+          "caption": "Illustrated Devanagari manuscript open at a painting of the goddess on a lion."
+        },
+        {
+          "src": "/assets/img/gallery/bl-treasures-2026/03-christopher-robin-letter.jpg",
+          "caption": "Letter from Christopher Robin to “Uncle Anstey” (the author Thomas Anstey Guthrie), thanking him for a birthday aeroplane. England, about 1930. The printed border is E. H. Shepard’s drawings for “Missing” in <i>When We Were Very Young</i>. Bequeathed by Eric Millar, acquired 1968. Add MS 72705, f. 21."
+        },
+        {
+          "src": "/assets/img/gallery/bl-treasures-2026/04-winnie-the-pooh-1926.jpg",
+          "caption": "A. A. Milne, <i>Winnie-the-Pooh</i>, with decorations by E. H. Shepard. London, 1926. A presentation copy on Japanese vellum, signed by author and illustrator. Acquired by legal deposit, 1926."
+        },
+        {
+          "src": "/assets/img/gallery/bl-treasures-2026/05-pooh-eeyore-pop-up.jpg",
+          "caption": "<i>Winnie-the-Pooh and Eeyore’s Tail: a Pop-Up Picture Book</i>, adapted by A. Schenk from Shepard’s illustrations. London, [1953]. British Library 12828.d.52."
+        }
+      ]
+    },
+    {
+      "id": "british-museum-2026",
+      "title": "South Asia gallery, British Museum",
+      "date": "2026-08",
+      "when": "August 2026",
+      "place": "London",
+      "kind": "Museum visit",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/british-museum-2026/01-painted-scroll.jpg",
+          "caption": "Painted narrative scroll, shown partly unrolled."
+        },
+        {
+          "src": "/assets/img/gallery/british-museum-2026/02-shadow-puppet.jpg",
+          "caption": "Painted leather shadow puppet with jointed arms."
+        },
+        {
+          "src": "/assets/img/gallery/british-museum-2026/03-narrative-painting.jpg",
+          "caption": "Painted narrative sheet in a bold folk style."
+        },
+        {
+          "src": "/assets/img/gallery/british-museum-2026/04-rasa-mandala.jpg",
+          "caption": "Painting of a circle dance around Krishna, with Devanagari text above."
+        },
+        {
+          "src": "/assets/img/gallery/british-museum-2026/05-steiner-print-janakpur.jpg",
+          "caption": "Colour-printed picture label of a scene at Janakpur, printed for F. Steiner &amp; Co., Manchester, and Kerr Tarruck &amp; Co., Calcutta (from the print). A trade print for textiles sold in India."
+        },
+        {
+          "src": "/assets/img/gallery/british-museum-2026/06-ravana.jpg",
+          "caption": "Carved ten-headed Ravana."
+        },
+        {
+          "src": "/assets/img/gallery/british-museum-2026/07-clay-figures.jpg",
+          "caption": "Painted clay figures in a group scene."
+        }
+      ]
+    },
+    {
+      "id": "young-va-2026",
+      "title": "Young V&amp;A",
+      "date": "2026-08",
+      "when": "August 2026",
+      "place": "London",
+      "kind": "Museum visit",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/young-va-2026/01-floor.jpg",
+          "caption": "“V&amp;A Museum of Childhood”, the old name set into the paving outside"
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/02-cabinet-dolls-house.jpg",
+          "caption": "A doll’s house fitted inside a lacquered cabinet on legs."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/03-dolls-house-bedroom.jpg",
+          "caption": "The cabinet house’s bedroom."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/04-dolls-house-kitchen.jpg",
+          "caption": "Its kitchen."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/05-froebel-gifts.jpg",
+          "caption": "Froebel gifts and a student’s exercise book of “occupations”. “Much of Froebel’s thinking explores the forms of life, beauty and knowledge.”"
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/06-montessori-letters.jpg",
+          "caption": "Letter and number tiles for tracing. “Tracing around the forms of letters and numbers is a tactile way of learning.”"
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/07-ellen-lancaster-sampler.jpg",
+          "caption": "Alphabet and numbers sampler worked by Ellen Lancaster."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/08-childs-story-notebook.jpg",
+          "caption": "A child’s handwritten and illustrated story (“Chapter 8. Exploring”), with a paintbox."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/09-picture-blocks.jpg",
+          "caption": "Printed picture blocks, with Arnold Arnold’s “the builder” behind."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/10-toy-scales.jpg",
+          "caption": "Toy scales and a box of weights."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/11-toy-elephant-india.jpg",
+          "caption": "Toy elephant on wheels. India, 1900–20."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/12-rattles-and-bells.jpg",
+          "caption": "Rattles and bells: “Swing and Shake”."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/14-childs-armchair.jpg",
+          "caption": "Child’s cane-seated armchair with twisted legs."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/15-owl-chair.jpg",
+          "caption": "Carved wooden child’s chair with an owl back."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/16-knitting.jpg",
+          "caption": "Knitting for children: a needle case, a Sirdar pattern book for ages 10–14, and French knitting dolls."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/17-dollys-knitting.jpg",
+          "caption": "<i>Dolly’s Knitting</i>, a French-knitting set."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/18-weaving-loom.jpg",
+          "caption": "A child’s weaving loom."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/19-toy-sewing-machine.jpg",
+          "caption": "Toy sewing machine, a <i>Style</i> pattern, baby shoes and an embroidered cover."
+        },
+        {
+          "src": "/assets/img/gallery/young-va-2026/20-etch-a-sketch.jpg",
+          "caption": "Etch A Sketch, Ohio Art Company, 1970s."
+        }
+      ]
+    },
+    {
+      "id": "oxford-pets-2026",
+      "title": "Pets &amp; their People, Weston Library",
+      "date": "2026-08",
+      "when": "August 2026",
+      "place": "Oxford",
+      "kind": "Exhibition",
+      "link": "https://visit.bodleian.ox.ac.uk/node/4806336",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/oxford-pets-2026/01-english-struwwelpeter.jpg",
+          "caption": "<i>The English Struwwelpeter</i>, Leipzig, 1848. Bodleian, Opie PP 136."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-pets-2026/02-robins-at-home.jpg",
+          "caption": "<i>The Robins at Home</i>, a pop-up book published by Ernest Nister, 1895. Bodleian, Opie EE 244."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-pets-2026/03-widow-and-cat.jpg",
+          "caption": "A fable of a widow and her cat, 1712. Bodleian, Firth b.21."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-pets-2026/04-dear-pussy.jpg",
+          "caption": "A handwritten “dear Pussy” letter."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-pets-2026/05-rival-pets.jpg",
+          "caption": "“Rival Pets”, from the John Johnson Collection of printed ephemera."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-pets-2026/06-harry-ye-haywarde.jpg",
+          "caption": "“Harry ye Haywarde”."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-pets-2026/07-tolkien-rover.jpg",
+          "caption": "J. R. R. Tolkien’s watercolour for <i>Roverandom</i>, 1927. Bodleian, MS. Tolkien Drawings 89."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-pets-2026/08-qajar-woman-cat.jpg",
+          "caption": "Painting of a woman holding a cat, Persian (Qajar style)."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-pets-2026/09-falcon.jpg",
+          "caption": "Falcon, from a Persian manuscript, 16th century. Bodleian, MS. Canon. Or. 122."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-pets-2026/10-ottoman-album.jpg",
+          "caption": "Ottoman album, 1588. Bodleian, MS. Bodl. Or. 430."
+        }
+      ]
+    },
+    {
+      "id": "oxford-bodleian-2026",
+      "title": "Bodleian Libraries, Oxford",
+      "date": "2026-08",
+      "when": "July–August 2026",
+      "place": "Oxford",
+      "kind": "Archive research",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/oxford-bodleian-2026/04-parcheesi.jpg",
+          "caption": "Parcheesi board."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-bodleian-2026/07-game-board.jpg",
+          "caption": "Board game."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-bodleian-2026/08-counters.jpg",
+          "caption": "Game counters."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-bodleian-2026/09-ballam-card.jpg",
+          "caption": "Card from the Ballam collection of games."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-bodleian-2026/10-weston-reading-room.jpg",
+          "caption": "Weston Library reading room."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-bodleian-2026/11-schola-door.jpg",
+          "caption": "Doorway of the Schola Grammaticae et Historiae, Old Schools Quadrangle."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-bodleian-2026/12-tower-five-orders.jpg",
+          "caption": "The Tower of the Five Orders, with James I."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-bodleian-2026/13-divinity-school.jpg",
+          "caption": "The Divinity School."
+        },
+        {
+          "src": "/assets/img/gallery/oxford-bodleian-2026/14-radcliffe.jpg",
+          "caption": "The Radcliffe Camera."
+        }
+      ]
+    },
+    {
+      "id": "fitzwilliam-2026",
+      "title": "Fitzwilliam Museum, Cambridge",
+      "date": "2026-07",
+      "when": "July 2026",
+      "place": "Cambridge",
+      "kind": "Museum visit",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/fitzwilliam-2026/01-cradle-1703.jpg",
+          "caption": "Cradle. Staffordshire, dated 1703. Slip-decorated earthenware with lead glaze, trailed with the name and date “IOSEPH 1703 GLASS 1703”. Dr J. W. L. Glaisher Bequest, C.254-1928."
+        },
+        {
+          "src": "/assets/img/gallery/fitzwilliam-2026/02-slipware-cradles.jpg",
+          "caption": "Slipware cradles in the Glaisher collection, several with names and dates trailed on the sides."
+        },
+        {
+          "src": "/assets/img/gallery/fitzwilliam-2026/03-derby-cupids.jpg",
+          "caption": "Derby porcelain, c. 1770–80: Cupid with a falcon; Cupid playing a pipe (given by Mrs W. D. Dickson, C.99-1932); Cupid as a nursemaid (Glaisher Bequest, C.3075-1928)."
+        },
+        {
+          "src": "/assets/img/gallery/fitzwilliam-2026/04-hurdy-gurdy.jpg",
+          "caption": "Boy and girl playing a hurdy-gurdy. Ludwigsburg, c. 1765–70. Hard-paste porcelain. Given by Mrs W. D. Dickson, C.63-1950."
+        }
+      ]
+    },
+    {
+      "id": "national-gallery-2026",
+      "title": "National Gallery, London",
+      "date": "2026-08",
+      "when": "August 2026",
+      "place": "London",
+      "kind": "Museum visit",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/national-gallery-2026/01-liotard-lavergne.jpg",
+          "caption": "Jean-Étienne Liotard, <i>The Lavergne Family Breakfast</i>, 1754."
+        },
+        {
+          "src": "/assets/img/gallery/national-gallery-2026/02-hogarth-graham-children.jpg",
+          "caption": "William Hogarth, <i>The Graham Children</i>, 1742."
+        },
+        {
+          "src": "/assets/img/gallery/national-gallery-2026/03-degas-dancers.jpg",
+          "caption": "Edgar Degas, <i>Ballet Dancers</i>, about 1890–1900."
+        }
+      ]
+    },
+    {
+      "id": "yale-2025",
+      "title": "Beinecke Library and Peabody Museum, Yale",
+      "date": "2025-08",
+      "when": "August 2025",
+      "place": "New Haven",
+      "kind": "Exhibition",
+      "link": "https://library.yale.edu/event/textured-stories-chirimen-books-modern-japan",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/yale-2025/01-goblin-spider.jpg",
+          "caption": "<i>The Goblin Spider</i>, a Japanese fairy tale “rendered into English” by Lafcadio Hearn, printed on crêpe paper (<i>chirimen</i>). From the Beinecke exhibition “Textured Stories: The Chirimen Books of Modern Japan”."
+        },
+        {
+          "src": "/assets/img/gallery/yale-2025/02-soga-kusazoshi.jpg",
+          "caption": "An eighteenth-century <i>kusa-zōshi</i> telling the tale of the Soga Brothers. “Woodblock-printed graphic narratives known as kusa-zōshi (‘grass booklets’) … emerged as popular New Year’s gifts for children, although adults also enjoyed reading them.”"
+        },
+        {
+          "src": "/assets/img/gallery/yale-2025/03-holiday-gifts-case.jpg",
+          "caption": "The case “Holiday Gifts for Children: Printed Graphic Narratives”, with two copies of the tale of the warrior nicknamed Bag of Rice, one on <i>chirimen</i> paper and one on plain paper."
+        },
+        {
+          "src": "/assets/img/gallery/yale-2025/04-muromachi-genji.jpg",
+          "caption": "Ryūtei Tanehiko II and others, illustrated by Utagawa Kunisada II and others, <i>Muromachi Genji kochō no maki</i>. Edo: Kōeidō, 1864–83. Beinecke Library, East Asia Library Special Collections. The M-shaped cover designs are diagrams from incense-comparing games."
+        },
+        {
+          "src": "/assets/img/gallery/yale-2025/05-muromachi-genji-covers.jpg",
+          "caption": "Covers from the same series."
+        },
+        {
+          "src": "/assets/img/gallery/yale-2025/06-inu-no-soshi.jpg",
+          "caption": "Ryūtei Senka, illustrated by Utagawa Kunisada II and others, <i>Inu no sōshi (hyōshishū)</i> [Dog Booklets, collection of covers]. Edo: Tsutaya Kichizō, 1848–52. Beinecke Library."
+        },
+        {
+          "src": "/assets/img/gallery/yale-2025/07-kusazoshi-spread.jpg",
+          "caption": "Colour-printed double spread from a Japanese picture book."
+        },
+        {
+          "src": "/assets/img/gallery/yale-2025/08-tea-gathering.jpg",
+          "caption": "Colour woodblock print of women at a tea gathering."
+        },
+        {
+          "src": "/assets/img/gallery/yale-2025/09-magic-lanterns.jpg",
+          "caption": "Magic lanterns, Yale Peabody Museum."
+        },
+        {
+          "src": "/assets/img/gallery/yale-2025/10-lantern-slides.jpg",
+          "caption": "Natural history lantern slides of animals and birds."
+        },
+        {
+          "src": "/assets/img/gallery/yale-2025/11-magic-lantern-case.jpg",
+          "caption": "Magic lantern case. “The magic lantern entertained and instructed audiences for over 300 years … They were used in homes, classrooms, and theaters for everything, including storytelling, lectures, news reporting, sing-alongs, and even ghost shows.”"
+        },
+        {
+          "src": "/assets/img/gallery/yale-2025/12-folding-camera.jpg",
+          "caption": "Folding camera."
+        },
+        {
+          "src": "/assets/img/gallery/yale-2025/13-first-memory-wall.jpg",
+          "caption": "“Write or draw your first memory”: a visitor wall of cards."
+        }
+      ]
+    },
+    {
+      "id": "uchicago-2026",
+      "title": "University of Chicago Library",
+      "date": "2026-04",
+      "when": "January–April 2026",
+      "place": "Chicago",
+      "kind": "Exhibition",
+      "link": "https://voices.uchicago.edu/yearofgames",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/uchicago-2026/05-hanafuda-echigo.jpg",
+          "caption": "<i>Hanafuda</i> flower cards (Echigo <i>kobana</i>), Ōishi Tengudō."
+        },
+        {
+          "src": "/assets/img/gallery/uchicago-2026/06-hanafuda.jpg",
+          "caption": "More <i>hanafuda</i> cards."
+        },
+        {
+          "src": "/assets/img/gallery/uchicago-2026/07-playing-cards.jpg",
+          "caption": "Italian and Swiss playing cards."
+        },
+        {
+          "src": "/assets/img/gallery/uchicago-2026/08-railway-rivals.jpg",
+          "caption": "<i>Railway Rivals</i>, David Watts, 1973."
+        }
+      ]
+    },
+    {
+      "id": "cleveland-2025",
+      "title": "Cleveland Museum of Art",
+      "date": "2025-06",
+      "when": "June 2025",
+      "place": "Cleveland",
+      "kind": "Museum visit",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/cleveland-2025/01-mother-goddess.jpg",
+          "caption": "<i>Mother Goddess</i>, AD 400s–500s. Schist. Northwestern India, Rajasthan. Purchase from the J. H. Wade Fund, 1970.12. “This mother attentively grasps the wrist of her toddler to gently guide him.”"
+        },
+        {
+          "src": "/assets/img/gallery/cleveland-2025/02-mithila-painting.jpg",
+          "caption": "<i>Three Figures: woman with two children playing ball</i>, Mithila (Madhubani) painting, Bihar, 1900s, ink and colour on paper. Cleveland Museum of Art."
+        },
+        {
+          "src": "/assets/img/gallery/cleveland-2025/03-renoir-apple-seller.jpg",
+          "caption": "Pierre-Auguste Renoir, <i>The Apple Seller</i>, 1890. Bequest of Leonard C. Hanna Jr., 1958.47. “A young country girl offering apples to Renoir’s wife, Aline.”"
+        },
+        {
+          "src": "/assets/img/gallery/cleveland-2025/04-renoir-romaine-lacaux.jpg",
+          "caption": "Pierre-Auguste Renoir, <i>Mademoiselle Romaine Lacaux</i>, 1864."
+        },
+        {
+          "src": "/assets/img/gallery/cleveland-2025/05-hundred-children.jpg",
+          "caption": "Painting on silk of children at play in a garden beside a balustrade, in the Chinese “hundred children” theme."
+        }
+      ]
+    },
+    {
+      "id": "dolls-museum-kolkata",
+      "title": "Nehru Children’s Museum, Kolkata",
+      "date": "2019-07",
+      "when": "2019",
+      "place": "Kolkata",
+      "kind": "Museum visit",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/dolls-museum-kolkata/01-sign.jpg",
+          "caption": "Nehru Children’s Museum, Kolkata."
+        },
+        {
+          "src": "/assets/img/gallery/dolls-museum-kolkata/02-dolls-of-india.jpg",
+          "caption": "Dolls dressed in the costume of different Indian states."
+        },
+        {
+          "src": "/assets/img/gallery/dolls-museum-kolkata/03-west-bengal.jpg",
+          "caption": "Dolls: West Bengal."
+        },
+        {
+          "src": "/assets/img/gallery/dolls-museum-kolkata/04-gujarat.jpg",
+          "caption": "Dolls: Gujarat."
+        },
+        {
+          "src": "/assets/img/gallery/dolls-museum-kolkata/05-bengali-bride.jpg",
+          "caption": "A Bengali bride."
+        },
+        {
+          "src": "/assets/img/gallery/dolls-museum-kolkata/06-christian-bride.jpg",
+          "caption": "A Christian bride."
+        },
+        {
+          "src": "/assets/img/gallery/dolls-museum-kolkata/07-epic-court-diorama.jpg",
+          "caption": "Doll diorama of a court scene from the epics."
+        },
+        {
+          "src": "/assets/img/gallery/dolls-museum-kolkata/08-diorama.jpg",
+          "caption": "Doll diorama."
+        },
+        {
+          "src": "/assets/img/gallery/dolls-museum-kolkata/09-mahabharata-map.jpg",
+          "caption": "Map of the kingdoms of the Mahabharata, with flags."
+        },
+        {
+          "src": "/assets/img/gallery/dolls-museum-kolkata/10-gallery.jpg",
+          "caption": "The doll galleries."
+        },
+        {
+          "src": "/assets/img/gallery/dolls-museum-kolkata/11-world-dolls.jpg",
+          "caption": "Dolls from around the world."
+        },
+        {
+          "src": "/assets/img/gallery/dolls-museum-kolkata/12-japanese-dolls.jpg",
+          "caption": "Japanese dolls, a gift of the Consulate General of Japan."
+        },
+        {
+          "src": "/assets/img/gallery/dolls-museum-kolkata/13-matryoshka.jpg",
+          "caption": "Russian nesting dolls."
+        }
+      ]
+    },
+    {
+      "id": "other-visits",
+      "title": "Other visits and finds",
+      "date": "2025-12",
+      "when": "2023–2026",
+      "place": "Various",
+      "kind": "Museum visit",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/other-visits/01-school-days-notebook.jpg",
+          "caption": "“School Days” notebook and pencil holder, 1925. Lent by YIVO."
+        },
+        {
+          "src": "/assets/img/gallery/other-visits/03-babys-own-alphabet.jpg",
+          "caption": "Walter Crane, <i>The Baby’s Own Alphabet</i> (1875)."
+        },
+        {
+          "src": "/assets/img/gallery/other-visits/04-boucher-jeu-echecs.jpg",
+          "caption": "<i>Le jeu d’échecs chinois</i> (The Game of Chinese Chess), engraved by John Ingram after François Boucher."
+        },
+        {
+          "src": "/assets/img/gallery/other-visits/05-van-gogh-first-steps.jpg",
+          "caption": "Vincent van Gogh, <i>First Steps (after Millet)</i>, 1890. Metropolitan Museum of Art, New York."
+        },
+        {
+          "src": "/assets/img/gallery/other-visits/06-bouguereau-1897.jpg",
+          "caption": "William-Adolphe Bouguereau, <i>Apples</i> (<i>Les Pommes</i>), 1897, oil on canvas. Chazen Museum of Art, University of Wisconsin–Madison, 69.5.2, bequest of Harry Steenbock."
+        },
+        {
+          "src": "/assets/img/gallery/other-visits/07-oak-street.jpg",
+          "caption": "University of Illinois Oak Street Library Facility, Champaign, where the library’s run of <i>Champak</i> is shelved."
+        },
+        {
+          "src": "/assets/img/gallery/other-visits/08-boys-own-library-kolkata.jpg",
+          "caption": "The Boys’ Own Library and Young Men’s Institute, 2 Boys’ Own Library Row, Kolkata (founded 1909). The banner reads <span lang=\"bn\">শিক্ষা সংস্কৃতি সেবায় দায়বদ্ধতার ১০০ বছর (১৯০৯–২০০৮-০৯)</span>, “100 years of commitment to education, culture and service”. A plaque by the door records that the Union Education Minister Dr Triguna Sen opened this new building on 22 December 1968 (7 Pauṣ 1375 BS). According to the library’s own timeline board, it was founded in 1909 by three pupils of the Boys’ Own School and Kindergarten, Krishnaprasanna Ghosh, Jiban Krishna De and Prodyot Kumar Rudra, and began a handwritten monthly magazine, <i>Bālya Pratibhā</i>, in 1913."
+        },
+        {
+          "src": "/assets/img/gallery/other-visits/09-boys-own-library-emblem.jpg",
+          "caption": "Inside the Boys’ Own Library: its emblem, <span lang=\"bn\">দি বয়েজ ওন লাইব্রেরী এ্যাণ্ড ইয়ং মেনস্ ইনস্টিটিউট, স্থাপিত ১৯০৯</span> (“The Boys’ Own Library and Young Men’s Institute, founded 1909”), with the motto <span lang=\"bn\">শিক্ষা · সংস্কৃতি · সেবা</span> (education, culture, service) around a rising sun and an open book."
+        },
+        {
+          "src": "/assets/img/gallery/other-visits/10-boys-own-library-committee-1935.jpg",
+          "caption": "Framed photograph of the library’s Executive Committee, 1935–36. Names as printed on the mount, standing, left to right: Ahindra K. Basak, Sachindra L. Mitra, Khagendra N. Chowdhury, Nirmal K. Bose, Prodyot K. Rudra, Jiban K. De, Krishna Prosanna Ghosh, Bijoy K. De; sitting: Debi Prosanna Mitra, Banku B. Ghosh, Dr Bankim Ch. Mukherjee, Jyotish Ch. Mitra, Birendra K. Sett, Pranay K. Rudra, Jibendra Kr. Barat."
+        },
+        {
+          "src": "/assets/img/gallery/other-visits/11-bangiya-sahitya-parishad.jpg",
+          "caption": "The gate of the Bangiya Sahitya Parishad, Kolkata. The plaque above records that the Parishad’s building (<i>mandir</i>) stands on land given by Maharaja Sir Manindra Chandra Nandy."
+        }
+      ]
+    },
+    {
+      "id": "wellcome-coming-of-age-2026",
+      "title": "Coming-of-Age Exhibition, Wellcome Collection (London)",
+      "date": "2026-07",
+      "when": "July 2026",
+      "place": "London",
+      "kind": "Travel",
+      "photos": [
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/01-stufenjahre-1820.jpg",
+          "caption": "<i>Die Stufenjahre des Menschen</i> (The stages of human life). A. Leitner, Vienna, 1820. Hand-coloured engraving. A man and woman climb the steps of life through childhood and education to marriage and standing in society, then descend as their health declines; each decade has a verse, such as “Fifty years of stagnation”. Wellcome Collection 26285i."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/02-exhibition-booklet.jpg",
+          "caption": "The exhibition booklet, <i>The Coming of Age</i>."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/03-panel-a-note-on-language.jpg",
+          "caption": "Exhibition panel: “A Note on Language”, on the words used for age and ageing, and why the exhibition gives specific ages where possible."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/04-panel-the-coming-of-age.jpg",
+          "caption": "Introduction panel: “The Coming of Age”. Is age really just a number? The exhibition asks what increased longevity means for all of us."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/05-sake-cups-japan.jpg",
+          "caption": "Commemorative sake cups for turning 100 in Japan: a silver cup awarded in 1998 and a nickel-silver cup awarded in 2023 (courtesy of Hakujyuji Nursing Home, Tokyo). Since 1963 the Japanese government has given every citizen who turns 100 a sake cup on Respect for the Aged Day; 153 were awarded in the first year, over 29,000 by 2014."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/06-sakazuki-kotobuki.jpg",
+          "caption": "Nickel-silver <i>sakazuki</i> sake cup of the kind presented in Japan to people reaching 100. The character 寿 (<i>ju/kotobuki</i>) on the inner surface means “longevity”. A handling object in the exhibition."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/07-panel-living-longer.jpg",
+          "caption": "Section panel: “Living Longer”, on how age and ageing have been viewed across time, and on the desire to live longer without growing old."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/08-netsuke-moon-hare.jpg",
+          "caption": "Two ivory netsuke of the moon hare, Japan, 1701–1900: a hare standing on clouds and leaning on the moon, by Mitsutsugu (A641095), and a hare pounding with pestle and mortar (A641096). In Japan the moon hare pounds rice cakes; in Chinese myth it makes the elixir of immortality for the moon goddess. Wellcome Collection / Science Museum Group."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/09-still-life-taylor-johnson.jpg",
+          "caption": "<i>Still Life</i>, Sam Taylor-Johnson, 2001. 35mm film transferred to digital file, 3 minutes 44 seconds. A bowl of fruit decays in a timelapse, beside a plastic biro that does not rot, echoing 16th- and 17th-century <i>vanitas</i> paintings. Museum of Fine Arts Boston, Catherine and Paul Buttenwieser Fund, 2008.645."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/10-fountain-of-youth-1536.jpg",
+          "caption": "<i>The Fountain of Youth</i>. Sebald Beham, Nuremberg, 1536. Woodcut. Old people make their way to the mythical fountain, throw their crutches and walking sticks on a bonfire, and, newly youthful, enjoy the pleasures of a bath house. Wellcome Collection 572323i."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/11-fountain-of-youth-water-1936.jpg",
+          "caption": "Medicinal water from the “Fountain of Youth”, St Augustine, Florida. USA, 1936, collected by Peter Johnston Saint for the Wellcome Historical Medical Museum. The sample comes from a well where the 16th-century Spanish coloniser Juan Ponce de León is said to have searched for the fountain. Wellcome Collection / Science Museum Group A635899."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/12-darwin-walking-stick.jpg",
+          "caption": "Walking stick belonging to Charles Darwin. Unknown maker, England, 1839–81. Whalebone, ivory and glass; the skull is a reminder of death and of life’s preciousness. Wellcome Collection / Science Museum Group A4962."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/13-immortals-birthday-tammi.jpg",
+          "caption": "<i>Immortal’s Birthday</i>, Maija Tammi, 2020. Archival pigment print. A lonely birthday party for an immortal hydra in a petri dish, among taxidermied long-lived species, including a tortoise in a party hat. Courtesy of the artist."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/14-panel-lifes-courses.jpg",
+          "caption": "Section panel: “Life’s Courses”, on how cultures have mapped life in stages, and on the assumptions about age that shape them."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/15-life-and-age-of-man.jpg",
+          "caption": "<i>The Life &amp; Age of Man, Shewing the Different Stages of Man’s Life from the Cradle to the Grave</i>. Unknown artist, W. Birmingham, Dublin, c. 1848–55. Woodcut. Each decade of a man’s life is compared with an animal, and alphabetical verses below urge a virtuous Christian life. Wellcome Collection EPH++83:6."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/16-game-of-life-1984.jpg",
+          "caption": "<i>Game of Life</i>, MB Games, UK, 1984 edition. Devised in the 1860s, the board game sets players on a chance-based journey through life; in this version the winning path led via marriage to retirement in a millionaire’s mansion."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/17-panel-acting-your-age.jpg",
+          "caption": "Section panel: “Acting Your Age?”"
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/18-adokorach-favourite-thing.jpg",
+          "caption": "<i>My favourite thing is doing what I want</i>, Sharon Adokorach, 2025. Acrylic on printed canvas. Camouflaged in the abstract painting is a message: “I love doing my shopping. My favourite thing is doing what I want.” Courtesy of the artist and Action Space."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/19-harlene-for-the-hair.jpg",
+          "caption": "Edwards’ “Harlene” for the Hair. Unknown artist, Edwards’ Harlene Co., London, c. 1890–99. Chromolithograph broadside promoting hair growth with a young woman with long blonde tresses. Wellcome Collection EPH/154/21."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/20-buckinghams-dye.jpg",
+          "caption": "Buckingham’s Dye for the Whiskers. R. P. Hall &amp; Co., New Hampshire, USA, c. 1890. Printed advertisement: a finely dressed man whose full beard shows no grey. Wellcome Collection EPH/154/10."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/21-kelloggs-all-bran.jpg",
+          "caption": "Kellogg’s All-Bran, “These 2 men are the same age” / “These 2 women are the same age”. Kellogg Company of Canada, London, Canada, c. 1930. Printed advertisement promising beauty to women and strength at work to men. Wellcome Collection EPH/58/37."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/22-old-maids-cats-funeral.jpg",
+          "caption": "“Old maids at a cat’s funeral”: a funeral procession of older women with cats in their arms. J. Pettit (engraver) after F. G. Byron, London, 1789. Coloured stipple engraving; a satire linking “cat ladies” to “old maids”, women outside the roles of wife and mother. Wellcome Collection 563070i."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/23-witch-at-cauldron.jpg",
+          "caption": "A witch at her cauldron surrounded by monsters. Jan van de Velde II, 1626. Etching of a young witch in her magic circle conjuring monsters and pipe-smoking demons. Wellcome Collection 37703i."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/24-woman-who-has-lost-her-hair.jpg",
+          "caption": "A woman who has lost her hair. Unknown artist, Europe, 19th century. Lithograph; a satire chastising a woman for using cosmetics and a wig to hide hair loss. Wellcome Collection 35487i."
+        },
+        {
+          "src": "/assets/img/gallery/wellcome-coming-of-age-2026/25-quote-card-saini.jpg",
+          "caption": "Quote card from the exhibition: Angela Saini, “As the ancients knew, age is not something that can be outpaced.”"
+        }
+      ]
+    },
+    {
+      "id": "eth-zurich-2026",
+      "title": "“More than Child’s Play”, ETH Zurich",
+      "date": "2026-08",
+      "when": "August 2026",
+      "place": "Zurich",
+      "kind": "Workshop",
+      "link": "/conferences/eth-zurich-2026/",
+      "photos": [
+        {
+          "src": "/assets/img/events/eth-zurich-2026/01-collage.jpg",
+          "caption": "The workshop on the history of playgrounds"
+        },
+        {
+          "src": "/assets/img/events/eth-zurich-2026/02-collage.jpg",
+          "caption": "Presenting “A Pre-history of Playgrounds”"
+        },
+        {
+          "src": "/assets/img/events/eth-zurich-2026/03-collage.jpg",
+          "caption": "From my talk: “A Pre-history of Playgrounds”"
+        },
+        {
+          "src": "/assets/img/events/eth-zurich-2026/04-collage.jpg",
+          "caption": "At the workshop"
+        },
+        {
+          "src": "/assets/img/events/eth-zurich-2026/05-collage.jpg",
+          "caption": "At the workshop"
+        },
+        {
+          "src": "/assets/img/events/eth-zurich-2026/10-slide-title.jpg",
+          "caption": "From my talk: makeshift playgrounds in primers and readers"
+        },
+        {
+          "src": "/assets/img/events/eth-zurich-2026/11-slide-makeshift.jpg",
+          "caption": "From my talk: makeshift playgrounds in primers and readers"
+        }
+      ]
+    },
+    {
+      "id": "girl-book-thing",
+      "title": "Girl, Book, Thing: a reading circle",
+      "date": "2025-07",
+      "when": "2025",
+      "place": "",
+      "kind": "Reading group",
+      "link": "/writing/girl-book-thing-reading-circle/",
+      "photos": [
+        {
+          "src": "/assets/img/writing/girl-book-thing.jpg",
+          "caption": "Girl, Book, Thing reading circle"
+        }
+      ]
+    },
+    {
+      "id": "chla-2025",
+      "title": "Tokens of Girlhood, ChLA 2025",
+      "date": "2024-10",
+      "when": "2025",
+      "place": "",
+      "kind": "Conference panel",
+      "link": "/writing/memories-of-girlhood-things/",
+      "photos": [
+        {
+          "src": "/assets/img/writing/girlhood-things.jpg",
+          "caption": "Call for papers: Tokens of Girlhoods Past"
+        }
+      ]
+    },
+    {
+      "id": "project-chatterbox",
+      "title": "Project Chatterbox, CCYSC",
+      "date": "2020-10",
+      "when": "2020",
+      "place": "Online",
+      "kind": "Event",
+      "link": "https://www.theccysc.in/essay-1",
+      "photos": [
+        {
+          "src": "/assets/img/writing/chatterbox-call.jpg",
+          "caption": "Project Chatterbox: call for submissions"
+        },
+        {
+          "src": "/assets/img/writing/chatterbox-read-alouds.jpg",
+          "caption": "Project Chatterbox read-alouds"
+        }
+      ]
+    }
+  ]
+}
