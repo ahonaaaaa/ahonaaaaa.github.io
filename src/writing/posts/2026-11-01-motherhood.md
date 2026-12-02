@@ -3,7 +3,7 @@ title: "Holding On: Mothers and Infants in the Museum"
 date: '2026-11-01'
 date_label: 2025–2026
 category: Photo-essay
-summary: "Mother goddesses, nursing figurines, a Mithila painting, a household protector and painted breakfasts and first steps, from museums in Cleveland, Mumbai, London and New York."
+summary: "Goddesses, nurses, guardians and mothers: how objects across cultures and centuries picture women who hold, feed and protect small children."
 thumb: "/assets/img/writing/motherhood/00-header-first-steps.jpg"
 templateEngineOverride: njk
 permalink: /writing/motherhood/
