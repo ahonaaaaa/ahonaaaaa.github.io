@@ -675,6 +675,213 @@
       "observations": []
     },
     {
+      "id": "sisusathi-1961",
+      "show": true,
+      "title": "Śiśusāthī",
+      "title_script": {
+        "text": "শিশুসাথী",
+        "lang": "bn"
+      },
+      "kind": "Periodical",
+      "languages": [
+        "Bengali"
+      ],
+      "place": "Calcutta",
+      "publisher": "Paresnath Bandyopadhyay, Calcutta; edited by Digindra Candra Bandyopadhyaya",
+      "date": {
+        "display": "Agrahāyaṇ 1368 – Caitra 1368 (December 1961 – March 1962)",
+        "sort": 1961,
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "British Library, Endangered Archives Programme (digitised at the Centre for Studies in Social Sciences, Calcutta)",
+        "shelfmark": "EAP781/1/5/130",
+        "link": "https://eap.bl.uk/archive-file/EAP781-1-5-130"
+      },
+      "rights": {
+        "status": "in copyright",
+        "basis": "Post-1960 publication. Shown at reduced size for non-commercial research and commentary; rights remain with the publisher."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/sisusathi-1961-12-first-page.jpg",
+          "w": 858,
+          "h": 1100,
+          "alt": "First page of Sisusathi, Agrahayan 1368, with a masthead portrait of Rabindranath Tagore and the poem Himel hawa",
+          "caption": "Title page, Agrahāyaṇ 1368 (December 1961), vol. 40 no. 8"
+        },
+        {
+          "src": "/assets/img/archive/sisusathi-1961-12-rhinoceros.jpg",
+          "w": 966,
+          "h": 1100,
+          "alt": "Story page with a wood-engraved rhinoceros under a tree",
+          "caption": "A story of a hare and a rhinoceros, with an engraving, Agrahāyaṇ 1368"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
+    },
+    {
+      "id": "eap127-45",
+      "show": true,
+      "title": "Aṅker yādu, aṅka manei buddhi (Magic Math)",
+      "title_script": {
+        "text": "অঙ্কের যাদু",
+        "lang": "bn"
+      },
+      "kind": "Book",
+      "languages": [
+        "Bengali"
+      ],
+      "place": "Kolkata",
+      "publisher": "Sandhya Prakashani",
+      "date": {
+        "display": "March 2005",
+        "sort": 2005,
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "School of Cultural Texts and Records, Jadavpur University (digital copy: British Library, Endangered Archives Programme)",
+        "shelfmark": "EAP127/1/2/45",
+        "link": "https://eap.bl.uk/archive-file/EAP127-1-2-45"
+      },
+      "rights": {
+        "status": "in copyright",
+        "basis": "Post-1960 publication. Shown at reduced size for non-commercial research and commentary; the EAP record allows access for research purposes; rights remain with the publisher."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/eap127-45-anker-jadu-2005-cover.jpg",
+          "w": 714,
+          "h": 1100,
+          "alt": "Cover of a Bengali number-puzzle booklet, Magic Math, with a wheel of numbers between two large eyes",
+          "caption": "Cover, March 2005"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
+    },
+    {
+      "id": "eap127-59",
+      "show": true,
+      "title": "Kathā saritsāgar kathāmālā",
+      "title_script": {
+        "text": "কথা সরিৎসাগর কথামালা",
+        "lang": "bn"
+      },
+      "kind": "Book",
+      "languages": [
+        "Bengali"
+      ],
+      "place": "Kolkata",
+      "publisher": "Sandhya Prakashani",
+      "date": {
+        "display": "2006",
+        "sort": 2006,
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "School of Cultural Texts and Records, Jadavpur University (digital copy: British Library, Endangered Archives Programme)",
+        "shelfmark": "EAP127/1/2/59",
+        "link": "https://eap.bl.uk/archive-file/EAP127-1-2-59"
+      },
+      "rights": {
+        "status": "in copyright",
+        "basis": "Post-1960 publication. Shown at reduced size for non-commercial research and commentary; the EAP record allows access for research purposes; rights remain with the publisher."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/eap127-59-kathamala-2006-cover.jpg",
+          "w": 682,
+          "h": 1100,
+          "alt": "Red cover of a Bengali story collection with small line drawings of scenes from the tales",
+          "caption": "Cover, 2006"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
+    },
+    {
+      "id": "eap127-7",
+      "show": true,
+      "title": "Triś māmud o tinśata bhūter galpa",
+      "title_script": {
+        "text": "ত্রিশ মামুদ ও তিনশত ভূতের গল্প",
+        "lang": "bn"
+      },
+      "kind": "Book",
+      "languages": [
+        "Bengali"
+      ],
+      "place": "Kolkata",
+      "publisher": "Sandhya Prakashani",
+      "date": {
+        "display": "January 2007",
+        "sort": 2007,
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "School of Cultural Texts and Records, Jadavpur University (digital copy: British Library, Endangered Archives Programme)",
+        "shelfmark": "EAP127/1/2/7",
+        "link": "https://eap.bl.uk/archive-file/EAP127-1-2-7"
+      },
+      "rights": {
+        "status": "in copyright",
+        "basis": "Post-1960 publication. Shown at reduced size for non-commercial research and commentary; the EAP record allows access for research purposes; rights remain with the publisher."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/eap127-7-trish-mamud-2007-cover.jpg",
+          "w": 693,
+          "h": 1100,
+          "alt": "Cover of a Bengali ghost-story booklet: a frightened man beside a skeleton",
+          "caption": "Cover, January 2007"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
+    },
+    {
+      "id": "eap127-62",
+      "show": true,
+      "title": "Kālu bhulur kāṇḍakārkhānā",
+      "title_script": {
+        "text": "কালু ভুলুর কাণ্ডকারখানা",
+        "lang": "bn"
+      },
+      "kind": "Book",
+      "languages": [
+        "Bengali"
+      ],
+      "place": "Kolkata",
+      "publisher": "Sandhya International",
+      "date": {
+        "display": "2007",
+        "sort": 2007,
+        "certainty": "documented"
+      },
+      "holding": {
+        "library": "School of Cultural Texts and Records, Jadavpur University (digital copy: British Library, Endangered Archives Programme)",
+        "shelfmark": "EAP127/1/2/62",
+        "link": "https://eap.bl.uk/archive-file/EAP127-1-2-62"
+      },
+      "rights": {
+        "status": "in copyright",
+        "basis": "Post-1960 publication. Shown at reduced size for non-commercial research and commentary; the EAP record allows access for research purposes; rights remain with the publisher."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/eap127-62-kalu-bhulur-2007-cover.jpg",
+          "w": 698,
+          "h": 1100,
+          "alt": "Cover of a Bengali comic booklet: two boys tumbling about in mischief",
+          "caption": "Cover, 2007"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
+    },
+    {
       "id": "cleveland-mother-goddess",
       "show": true,
       "title": "Mother Goddess",
