@@ -98,6 +98,23 @@ export default function (eleventyConfig) {
     return content.slice(0, hEnd) + body + content.slice(z);
   });
 
+  // ISO 15919 letters with no precomposed form (m̐, r̥): wrap each in <span class="tl"> so base and mark
+  // render together in the transliteration font instead of showing a missing-glyph box.
+  eleventyConfig.addTransform("translitClusters", function (content) {
+    const out = this.page && this.page.outputPath;
+    if (!out || !out.endsWith(".html")) return content;
+    let skip = 0;
+    return content.split(/(<[^>]*>)/).map((part) => {
+      if (part.startsWith("<")) {
+        if (/^<(script|style)\b/i.test(part)) skip++;
+        else if (/^<\/(script|style)/i.test(part)) skip = Math.max(0, skip - 1);
+        return part;
+      }
+      if (skip || !/[\u0300-\u036f]/.test(part)) return part;
+      return part.normalize("NFC").replace(/[A-Za-z][\u0300-\u036f]+/g, (m) => `<span class="tl">${m}</span>`);
+    }).join("");
+  });
+
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/CNAME": "CNAME" });
   // Public build: remove the files of embargoed images that no public page uses, so they cannot be fetched by URL.
