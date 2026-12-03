@@ -1082,6 +1082,20 @@
       ]
     },
     {
+      "id": "ccysc-dialogues-2021",
+      "title": "CCYSC Dialogues",
+      "date": "2021-06",
+      "when": "23 June 2021",
+      "place": "",
+      "kind": "Event",
+      "photos": [
+        {
+          "src": "/assets/img/events/ccysc-dialogues-2021/01-poster.jpg",
+          "caption": "Poster for “Writing and Framing Children’s and YA Literature in South Asia and Beyond”, with Raahi Adhya (SOAS London), Rabani Garg (University of Pennsylvania) and Seran Demiral (Mimar Sinan University, Istanbul), which I hosted during my CCYSC internship."
+        }
+      ]
+    },
+    {
       "id": "project-chatterbox",
       "title": "Project Chatterbox, CCYSC",
       "date": "2020-10",
