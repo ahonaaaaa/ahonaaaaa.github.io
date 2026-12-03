@@ -1,5 +1,5 @@
 ---
-title: "Holding On: Mothers and Infants in the Museum"
+title: "Acts of Care: Caregivers of History"
 date: '2026-11-01'
 date_label: 2025–2026
 category: Photo-essay
