@@ -178,11 +178,11 @@
     },
     {
       "id": "bl-reading-rooms-2026",
-      "title": "In the British Library reading rooms",
+      "title": "British Library",
       "date": "2026-08",
       "when": "July–August 2026",
       "place": "London",
-      "kind": "Archive research",
+      "kind": "Archive research and exhibition",
       "photos": [
         {
           "src": "/assets/img/gallery/bl-reading-rooms-2026/01-british-library.jpg",
@@ -211,18 +211,7 @@
         {
           "src": "/assets/img/gallery/bl-reading-rooms-2026/17-printing-press.jpg",
           "caption": "Replica hand press in the British Library."
-        }
-      ],
-      "group": "Archives & Libraries"
-    },
-    {
-      "id": "bl-treasures-2026",
-      "title": "Treasures of the British Library",
-      "date": "2026-08",
-      "when": "August 2026",
-      "place": "London",
-      "kind": "Exhibition",
-      "photos": [
+        },
         {
           "src": "/assets/img/gallery/bl-treasures-2026/01-wax-tablets-homework.jpg",
           "caption": "Two wax tablets once bound as a schoolchild’s homework book. Egypt, 2nd century AD. British Library Add MS 34186. The teacher wrote lines at the top and the student copied them; the second tablet has a multiplication table."
@@ -244,7 +233,7 @@
           "caption": "<i>Winnie-the-Pooh and Eeyore’s Tail: a Pop-Up Picture Book</i>, adapted by A. Schenk from Shepard’s illustrations. London, [1953]. British Library 12828.d.52."
         }
       ],
-      "group": "Museums & Exhibitions"
+      "group": "Archives & Libraries"
     },
     {
       "id": "british-museum-2026",
