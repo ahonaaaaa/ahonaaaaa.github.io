@@ -855,6 +855,42 @@
       ]
     },
     {
+      "id": "chla-2024",
+      "title": "ChLA 50th Annual Conference, Madison",
+      "date": "2024-05",
+      "when": "May 2024",
+      "place": "Madison, Wisconsin",
+      "kind": "Conference",
+      "photos": [
+        {
+          "src": "/assets/img/events/chla-2024/01-on-the-panel.jpg",
+          "caption": "On my panel at the Children’s Literature Association’s 50th annual conference, “Looking Back, Looking Forward”."
+        },
+        {
+          "src": "/assets/img/events/chla-2024/02-girl-in-the-mirror-slide.jpg",
+          "caption": "Title slide: “The Girl in the Mirror: Childhood Reflections in Women’s Autobiographies from Bengal”."
+        },
+        {
+          "src": "/assets/img/events/chla-2024/03-badge.jpg",
+          "caption": "Conference badge, with a “First Time Attendee” ribbon."
+        }
+      ]
+    },
+    {
+      "id": "south-asia-2025",
+      "title": "53rd Annual Conference on South Asia, Madison",
+      "date": "2025-10",
+      "when": "October 2025",
+      "place": "Madison, Wisconsin",
+      "kind": "Conference",
+      "photos": [
+        {
+          "src": "/assets/img/events/south-asia-2025/01-cellars-to-kitchens-slide.jpg",
+          "caption": "Title slide of my paper “From Cellars to Kitchens: Culinary Pathways of Childhood in South Asian Literature”, with the alphabet rhyme “Calls out O Au / Bring us rice Bara Bau”."
+        }
+      ]
+    },
+    {
       "id": "eth-zurich-2026",
       "title": "“More than Child’s Play”, ETH Zurich",
       "date": "2026-08",
