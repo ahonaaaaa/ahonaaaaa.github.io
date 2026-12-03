@@ -786,3 +786,10 @@ article.big-imgs img.post-img{aspect-ratio:auto;max-height:88vh;object-fit:conta
 
 /* letter + combining mark with no precomposed form (m̐, r̥), wrapped at build time */
 .tl { font-family: "Translit", Georgia, serif; }
+
+/* Footer social icons */
+.social-icons { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; list-style: none; padding: 0; margin: 12px 0 0; }
+.social-icons li { margin: 0; }
+.social-icons a { display: inline-flex; width: 36px; height: 36px; align-items: center; justify-content: center; border: 1px solid var(--rule); border-radius: 50%; color: var(--accent); text-decoration: none; }
+.social-icons a:hover, .social-icons a:focus-visible { background: var(--accent); color: var(--paper); border-color: var(--accent); }
+.social-icons svg { width: 18px; height: 18px; }

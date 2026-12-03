@@ -81,7 +81,7 @@
       <h2>Write to me</h2>
       <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
       <ul>{% for p in site.profiles %}{% if p.label != "ACLiSA" %}<li><a href="{{ p.url }}">{{ p.label }}</a></li>{% endif %}{% endfor %}</ul>
-      <ul class="social">{% for p in social.profiles %}{% if p.show %}<li><a href="{{ p.url }}" rel="me noopener" data-net="{{ p.network }}">{{ p.label }}</a></li>{% endif %}{% endfor %}</ul>
+      <ul class="social social-icons">{% for p in social.profiles %}{% if p.show %}<li><a href="{{ p.url }}" rel="me noopener" data-net="{{ p.network }}" aria-label="{{ p.label }}" title="{{ p.label }}">{% set net = p.network %}{% include "social-icon.njk" %}</a></li>{% endif %}{% endfor %}</ul>
     </div>
   </div>
   <div class="wrap foot-base">
