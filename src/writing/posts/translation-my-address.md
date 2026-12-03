@@ -1,6 +1,6 @@
 ---
 title: "मेरा पता: My Address"
-date: '2025-10-12'
+date: '2024-10-12'
 category: Translation
 summary: "My translation of Amrita Pritam's poem मेरा पता (My Address)"
 wide: true

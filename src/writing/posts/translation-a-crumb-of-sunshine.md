@@ -1,6 +1,6 @@
 ---
 title: "धूप का टुकड़ा: A Crumb of Sunshine"
-date: '2025-10-14'
+date: '2024-10-14'
 category: Translation
 summary: "My translation of Amrita Pritam's poem धूप का टुकड़ा (A Crumb of Sunshine)"
 wide: true

@@ -1,6 +1,6 @@
 ---
 title: "मैं तुझे फिर मिलूँगी: I will meet you again"
-date: '2025-10-15'
+date: '2024-10-15'
 category: Translation
 summary: "Translation of Amrita Pritam's poem मैं तुझे फिर मिलूँगी (I will meet you again)."
 wide: true

@@ -1,6 +1,6 @@
 ---
 title: "सिगरेट: Cigarette"
-date: '2025-10-16'
+date: '2024-10-16'
 category: Translation
 summary: "My translation of Amrita Pritam's poem सिगरेट (Cigarette)"
 wide: true
