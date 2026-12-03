@@ -205,69 +205,6 @@
    "colour": true
   },
   {
-   "src": "/assets/img/tiles/ka-kutta.jpg",
-   "w": 140,
-   "h": 120,
-   "from": "athabalopadesh",
-   "colour": false
-  },
-  {
-   "src": "/assets/img/tiles/ga-gai.jpg",
-   "w": 145,
-   "h": 120,
-   "from": "athabalopadesh",
-   "colour": false
-  },
-  {
-   "src": "/assets/img/tiles/gha-ghoda.jpg",
-   "w": 140,
-   "h": 120,
-   "from": "athabalopadesh",
-   "colour": false
-  },
-  {
-   "src": "/assets/img/tiles/pa-patang-bw.jpg",
-   "w": 130,
-   "h": 120,
-   "from": "athabalopadesh",
-   "colour": false
-  },
-  {
-   "src": "/assets/img/tiles/ta-tota.jpg",
-   "w": 140,
-   "h": 125,
-   "from": "athabalopadesh",
-   "colour": false
-  },
-  {
-   "src": "/assets/img/tiles/na-nahar.jpg",
-   "w": 130,
-   "h": 125,
-   "from": "athabalopadesh",
-   "colour": false
-  },
-  {
-   "src": "/assets/img/tiles/ha-hathi-bw.jpg",
-   "w": 171,
-   "h": 121,
-   "from": "athabalopadesh",
-   "colour": false
-  },
-  {
-   "src": "/assets/img/tiles/u-ullu-bw.jpg",
-   "w": 135,
-   "h": 114,
-   "from": "athabalopadesh",
-   "colour": false
-  },
-  {
-   "src": "/assets/img/tiles/uu-unt-bw.jpg",
-   "w": 157,
-   "h": 114,
-   "from": "athabalopadesh",
-   "colour": false
-  },
-  {
    "src": "/assets/img/tiles/a-anar.jpg",
    "w": 360,
    "h": 270,
