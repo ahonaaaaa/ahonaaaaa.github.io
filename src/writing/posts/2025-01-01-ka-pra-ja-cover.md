@@ -16,3 +16,4 @@ cv: false
 ## Where to find the book
 
 - [Boier Haat](https://boierhaat.com/product/k-pra-j-kthorvabe-praptbyskder-jnz) (all [Ghare Baire Publication books](https://boierhaat.com/shop/ghore-baire-publication-101) are listed there)
+- [Ghare Baire Publication’s post about the book](https://www.facebook.com/share/p/1JBMDejmxA/) (Facebook)
