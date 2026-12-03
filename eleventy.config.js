@@ -266,8 +266,20 @@ export default function (eleventyConfig) {
       });
     }
     for (const p of api.getFilteredByGlob("src/writing/posts/*.md")) {
-      const cv = p.data.cv;
-      if (!cv || p.data.draft) continue;
+      // A post joins the CV when it has a `cv:` block, or automatically by category
+      // (editorials, reviews and conversations always; essays and translations when published elsewhere).
+      // `cv: false` keeps a post off the CV.
+      let cv = p.data.cv;
+      if (cv === false || p.data.draft || (p.data.private && !PREVIEW)) continue;
+      if (!cv) {
+        const cat = p.data.category || "";
+        const elsewhere = !!(p.data.external_url || p.data.venue || p.data.publication);
+        if (["Editorial", "Book reviews", "Conversations"].includes(cat) || (["Essays", "Translation"].includes(cat) && elsewhere)) {
+          cv = { section: "publications", role: cat === "Editorial" ? "Editorial" : cat === "Book reviews" ? "Book review" : cat === "Conversations" ? "Interview" : cat === "Translation" ? "Translation" : "", venue: p.data.venue || p.data.publication || "" };
+        } else if (cat === "Talks & workshops") {
+          cv = { section: "talks", venue: p.data.venue || "" };
+        } else continue;
+      }
       const when = dateParts(cv.when || p.date);
       items.push({
         section: cv.section || "publications",

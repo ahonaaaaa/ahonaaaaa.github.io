@@ -6,4 +6,8 @@ summary: Co-written editorial for ACLiSA’s series on ghosts, folklore and horr
 thumb: /assets/img/writing/prets-editorial.jpg
 external_url: https://aclisa.in/2022/11/04/editorial-childhood-prets-and-other-premonitions/
 venue: Association for Children’s Literature in South Asia (ACLiSA)
+cv:
+  section: publications
+  role: Co-written editorial
+  venue: Association for Children’s Literature in South Asia (ACLiSA)
 ---
