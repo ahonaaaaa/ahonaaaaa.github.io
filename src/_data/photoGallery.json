@@ -846,6 +846,10 @@
         {
           "src": "/assets/img/gallery/other-visits/11-bangiya-sahitya-parishad.jpg",
           "caption": "The gate of the Bangiya Sahitya Parishad, Kolkata. The plaque above records that the Parishad’s building (<i>mandir</i>) stands on land given by Maharaja Sir Manindra Chandra Nandy."
+        },
+        {
+          "src": "/assets/img/events/south-asia-2025/01-cellars-to-kitchens-slide.jpg",
+          "caption": "Title slide of my paper “From Cellars to Kitchens: Culinary Pathways of Childhood in South Asian Literature”, with the alphabet rhyme “Calls out O Au / Bring us rice Bara Bau”. 53rd Annual Conference on South Asia, Madison, October 2025."
         }
       ],
       "group": "Museums & Exhibitions"
@@ -980,21 +984,6 @@
         {
           "src": "/assets/img/events/chla-2024/03-badge.jpg",
           "caption": "Conference badge, with a “First Time Attendee” ribbon."
-        }
-      ],
-      "group": "Conferences & Events"
-    },
-    {
-      "id": "south-asia-2025",
-      "title": "53rd Annual Conference on South Asia, Madison",
-      "date": "2025-10",
-      "when": "October 2025",
-      "place": "Madison, Wisconsin",
-      "kind": "Conference",
-      "photos": [
-        {
-          "src": "/assets/img/events/south-asia-2025/01-cellars-to-kitchens-slide.jpg",
-          "caption": "Title slide of my paper “From Cellars to Kitchens: Culinary Pathways of Childhood in South Asian Literature”, with the alphabet rhyme “Calls out O Au / Bring us rice Bara Bau”."
         }
       ],
       "group": "Conferences & Events"
