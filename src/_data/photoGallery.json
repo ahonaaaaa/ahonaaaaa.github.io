@@ -645,7 +645,7 @@
       "id": "uchicago-2026",
       "title": "University of Chicago Library",
       "date": "2026-04",
-      "when": "January–April 2026",
+      "when": "2022–2026",
       "place": "Chicago",
       "kind": "Exhibition",
       "link": "https://voices.uchicago.edu/yearofgames",
@@ -665,6 +665,38 @@
         {
           "src": "/assets/img/gallery/uchicago-2026/08-railway-rivals.jpg",
           "caption": "<i>Railway Rivals</i>, David Watts, 1973."
+        },
+        {
+          "src": "/assets/img/gallery/uchicago-2026/09-centipede.jpg",
+          "caption": "<i>Centipede</i> arcade marquee. The label: “Donna Bailey is one of the first women game designers.” GV1469.35.C45T56 2024."
+        },
+        {
+          "src": "/assets/img/gallery/uchicago-2026/10-empire-builder.jpg",
+          "caption": "<i>Empire Builder</i>, a railway-building board game, set out with its cards and crayon."
+        },
+        {
+          "src": "/assets/img/gallery/uchicago-2026/11-mysterious-benedict-society.jpg",
+          "caption": "Trenton Lee Stewart, <i>The Mysterious Benedict Society</i>, with a staff pick card: “a sweet middle grade mystery with puzzles at its heart”."
+        },
+        {
+          "src": "/assets/img/gallery/uchicago-2026/12-murakami-pinball.jpg",
+          "caption": "Haruki Murakami, <i>Pinball, 1973</i> (<span lang=\"ja\">1973年のピンボール</span>). Tokyo: Kodansha, 1988. PL856.U673 S4513 1988. The label: “The novel situates mechanical play within Japan’s rapidly changing urban landscape.”"
+        },
+        {
+          "src": "/assets/img/gallery/uchicago-2026/13-kunkun-monogatari.jpg",
+          "caption": "A Japanese comic page, “<span lang=\"ja\">くんくんくん ものがたり</span>” (Kunkunkun monogatari), about a puppy and scent."
+        },
+        {
+          "src": "/assets/img/gallery/uchicago-2026/14-undertale-diorama.jpg",
+          "caption": "<i>Undertale</i> diorama box, lettered “Despite everything, it’s still you.” GV1469.35.U44U63 2024. The label: “This was made mostly by one person and the indie game <i>Undertale</i> has had a huge impact on gaming culture.”"
+        },
+        {
+          "src": "/assets/img/gallery/uchicago-2026/15-urdu-childrens-magazines.jpg",
+          "caption": "A page from a Hindi book, “<span lang=\"hi\">उर्दू में बच्चों की पत्रिकाएं</span>” (Children’s magazines in Urdu), with the covers of <span lang=\"ur\">نونہال</span> (<i>Naunihāl</i>), <span lang=\"ur\">کھلونا</span> (<i>Khilaunā</i>), <span lang=\"ur\">پھول</span> (<i>Phūl</i>) and <span lang=\"ur\">پیام تعلیم</span> (<i>Payām-e Taʿlīm</i>)."
+        },
+        {
+          "src": "/assets/img/gallery/uchicago-2026/16-stacks.jpg",
+          "caption": "In the stacks, 2022."
         }
       ]
     },
