@@ -50,7 +50,7 @@ Grading: participation 20%, notebooks 20%, class presentation 30%, final project
 
 <figure class="syl-fig"><img src="/assets/img/syllabus/brides-mirror-cover.jpg" alt="" loading="lazy"><figcaption>Figure 5. Cover of Nazir Ahmad, <i>The Bride’s Mirror: A Tale of Life in Delhi a Hundred Years Ago</i> (Permanent Black).</figcaption></figure>
 
-**Weeks 4–5. From courtyards to schoolrooms I: Muslim girlhoods.** Laces, letters, ledgers, books and account-books, trousseau, trains, embroideries, dolls and dollhouses. Nazir Ahmad, <i>Mirat al-Arus</i> (<i>The Bride’s Mirror</i>), with a [shared vocabulary list](/research/notes/brides-mirror-vocabulary/).
+**Weeks 4–5. From courtyards to schoolrooms I: Muslim girlhoods.** Laces, letters, ledgers, books and account-books, trousseau, trains, embroideries, dolls and dollhouses. Nazir Ahmad, <i>Mirat al-Arus</i> (<i>The Bride’s Mirror</i>), with a shared vocabulary list.
 
 <figure class="syl-fig"><img src="/assets/img/syllabus/womens-courtyard-cover.jpg" alt="" loading="lazy"><figcaption>Figure 6. Cover of Khadija Mastur, <i>The Women’s Courtyard</i> (<i>Aangan</i>), trans. Daisy Rockwell (Penguin).</figcaption></figure>
 

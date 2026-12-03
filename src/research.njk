@@ -93,18 +93,16 @@ description: Ahona Das's research on children's literature, childhood, print cul
   </div>
 </section>
 
+{%- if collections.researchNotes | length %}
 <section class="section" id="notes" aria-labelledby="notes-h">
   <div class="section-head"><h2 id="notes-h">Notes from the research</h2></div>
-  {%- if collections.researchNotes | length %}
   <div class="grid cols-2">
     {%- for n in collections.researchNotes %}
     <article class="card"><p class="eyebrow">{{ n.data.category or "Note" }} · {{ n.date | readableDate }}</p><h3><a href="{{ n.url }}">{{ n.data.title }}</a></h3>{% if n.data.summary %}<p>{{ n.data.summary | safe }}</p>{% endif %}</article>
     {%- endfor %}
   </div>
-  {%- else %}
-  <p class="meta">Short pieces on archive trips, sources and methods will appear here.</p>
-  {%- endif %}
 </section>
+{%- endif %}
 
 <section class="section" aria-labelledby="lang-h">
   <div class="section-head"><h2 id="lang-h">Languages</h2></div>

@@ -8,8 +8,9 @@ description: Digitised archives, repositories and communities for the history of
 <h1 class="page-title">Places to begin</h1>
 <p class="lede">Digitised collections and projects for the histories of childhood, schoolbooks and children’s print in Bengali, Hindi and Urdu.</p>
 
-<nav class="atlas-nav no-print" aria-label="Resources sections"><a href="#notes">My notes</a><a href="#reading-lists">Lists</a><a href="#col-h">Digitised collections</a><a href="#vis-h">Visual archives</a><a href="#play-h">Games and play</a><a href="#teach-h">Networks</a><a href="#proj-h">Projects</a></nav>
+<nav class="atlas-nav no-print" aria-label="Resources sections">{% if collections.researchNotes | length %}<a href="#notes">My notes</a>{% endif %}<a href="#reading-lists">Lists</a><a href="#col-h">Digitised collections</a><a href="#vis-h">Visual archives</a><a href="#play-h">Games and play</a><a href="#teach-h">Networks</a><a href="#proj-h">Projects</a></nav>
 
+{%- if collections.researchNotes | length %}
 <section class="section" id="notes" style="margin-top:24px" aria-labelledby="notes-h">
   <div class="section-head"><h2 id="notes-h">My notes</h2></div>
   {%- if collections.researchNotes | length %}
@@ -22,6 +23,7 @@ description: Digitised archives, repositories and communities for the history of
   <p class="meta">Notes will appear here.</p>
   {%- endif %}
 </section>
+{%- endif %}
 
 <section class="section" id="reading-lists" aria-labelledby="reading-lists-h">
   <div class="section-head"><h2 id="reading-lists-h">Lists</h2></div>
