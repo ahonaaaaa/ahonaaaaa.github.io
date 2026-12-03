@@ -2,7 +2,7 @@
 thumb: /assets/img/writing/kutubuddin.jpg
 title: Jackfruit Justice
 date: '2020-08-14'
-category: Translation
+category: Illustration & Design
 summary: A graphic adaptation of Bibhutibhushan Bandyopadhyay’s Bengali short story
   “Haroun-Al-Rashid’er Bipod”, following two children through the unequal world of
   the schoolroom.
