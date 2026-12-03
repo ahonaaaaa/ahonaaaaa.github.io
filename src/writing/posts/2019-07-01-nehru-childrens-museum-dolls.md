@@ -1,5 +1,5 @@
 ---
-title: "The World in Dolls: The Nehru Children’s Museum, Kolkata"
+title: "The World of Dolls"
 date: '2019-07-01'
 date_label: July 2019
 category: Photo-essay
