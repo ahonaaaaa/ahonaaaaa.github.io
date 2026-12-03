@@ -797,3 +797,4 @@ article.big-imgs img.post-img{aspect-ratio:auto;max-height:88vh;object-fit:conta
 /* Pages marked no_download: no printing/saving the text or images */
 .no-download img { -webkit-user-drag: none; user-select: none; pointer-events: none; }
 @media print { body:has(.no-download) main { display: none !important; } body:has(.no-download)::after { content: "This page is not available for printing."; } }
+.r-plate.diss-title img{border:0;padding:0;background:none;box-shadow:none}
