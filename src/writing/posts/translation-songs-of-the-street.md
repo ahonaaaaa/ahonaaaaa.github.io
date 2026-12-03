@@ -1,6 +1,6 @@
 ---
 title: "Songs of the Street: Bengali songs of protest, in translation"
-date: '2019-07-21'
+date: '2019-07-27'
 category: Translation
 summary: "My translation of some Bengali songs on the theme of revolution or resistance, from Tagore and Nazrul to Salil Chowdhury and Sukanto Bhattacharya. These were part of my translation portfolio for the <i>Translation: Theory and Practice</i> course (ES 461 E) under Professor G.J.V. Prasad at Jawaharlal Nehru University (JNU)."
 thumb: /assets/img/writing/translations/thumb-songs-of-the-street.jpg

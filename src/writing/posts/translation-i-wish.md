@@ -1,6 +1,6 @@
 ---
 title: "Ichche Kore: I wish"
-date: '2019-07-21'
+date: '2019-07-22'
 category: Translation
 summary: "My translation of Nirendranath Chakraborty’s Bengali poem “Ichche Kore”."
 wide: true

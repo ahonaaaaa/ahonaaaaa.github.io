@@ -1,6 +1,6 @@
 ---
 title: "Small Worlds: Miniatures and Childhood in the Museum"
-date: '2026-11-01'
+date: '2026-11-02'
 date_label: July–November 2026
 category: Photo-essay
 summary: "Doll’s houses, a tiny jug for a third birthday, dated cradles, clay figurines and four thousand years of rattles, gathered from museum visits in the USA, the UK and India."

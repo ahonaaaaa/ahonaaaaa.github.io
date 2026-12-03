@@ -1,6 +1,6 @@
 ---
 title: "In Their Own Hand: Children’s Writing and Drawing"
-date: '2026-08-24'
+date: '2026-08-25'
 date_label: 2025–2026
 category: Photo-essay
 summary: "Jean Brill’s exercise-book adventures, a Viennese girl’s drawing, a homemade puppet, a schoolchild’s wax tablets from Roman Egypt, and a wall of first memories."

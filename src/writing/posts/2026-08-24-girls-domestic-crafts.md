@@ -1,6 +1,6 @@
 ---
 title: "Needle, Thread and Loom: Domestic Crafts for Girls"
-date: '2026-08-24'
+date: '2026-08-26'
 date_label: August 2026
 category: Photo-essay
 summary: "A girl’s alphabet sampler, French-knitting dolls, a child’s sewing machine and a toy loom at the Young V&A."

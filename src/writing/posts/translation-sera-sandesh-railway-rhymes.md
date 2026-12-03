@@ -1,6 +1,6 @@
 ---
 title: "Railway rhymes from Sera Sandesh, in translation"
-date: '2019-07-21'
+date: '2019-07-26'
 category: Translation
 summary: "Twelve illustrated rhymes about the coming of the railway, from Sera Sandesh (ed. Satyajit Ray). Each picture is followed by its rhyme in transliteration and my translation."
 wide: true

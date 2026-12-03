@@ -1,6 +1,6 @@
 ---
 title: "O je mane na mana: She doesn’t pay heed to forbiddings"
-date: '2019-07-21'
+date: '2019-07-25'
 category: Translation
 summary: "My translation of Rabindranath Tagore’s song “O je mane na mana”."
 thumb: /assets/img/writing/translations/thumb-o-je-mane-na-mana.jpg

@@ -1,6 +1,6 @@
 ---
 title: "Pakhir Moto: Like a bird"
-date: '2019-07-21'
+date: '2019-07-24'
 category: Translation
 summary: "My translation of Al Mahmud’s Bengali poem “Pakhir Moto”."
 wide: true

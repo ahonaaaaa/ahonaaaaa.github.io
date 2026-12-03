@@ -1,6 +1,6 @@
 ---
 title: "Jodi Tumi Fire Na Aso: If you never come back"
-date: '2019-07-21'
+date: '2019-07-23'
 category: Translation
 summary: "My translation of Shamsur Rahman’s Bengali poem “Jodi Tumi Fire Na Aso”."
 wide: true

@@ -1,6 +1,6 @@
 ---
 title: When Amma Went Away
-date: '2022-02-13'
+date: '2022-02-14'
 category: Book reviews
 summary: Reading Devika Rangachari’s story of a mother’s research trip, a grandmother’s
   arrival and a family learning to live with change.
