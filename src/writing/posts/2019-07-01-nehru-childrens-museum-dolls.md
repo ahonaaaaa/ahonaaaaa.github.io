@@ -3,7 +3,7 @@ title: "The World of Dolls"
 date: '2019-07-01'
 date_label: July 2019
 category: Photo-essay
-summary: "Dolls of India’s states, dolls from across the world, and the two epics told in clay, from a visit to Kolkata’s children’s museum."
+summary: "Dolls from various states of India, dolls from across the world, and the two epics told in clay, from a visit to Kolkata’s children’s museum."
 thumb: "/assets/img/writing/dolls-museum-kolkata/00-header-galleries.jpg"
 templateEngineOverride: njk
 permalink: /writing/nehru-childrens-museum-dolls/
