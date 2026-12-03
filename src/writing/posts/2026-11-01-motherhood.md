@@ -3,7 +3,7 @@ title: "Acts of Care: Caregivers through History"
 date: '2026-11-01'
 date_label: 2025–2026
 category: Photo-essay
-summary: "Goddesses, nurses, guardians and mothers: how objects across cultures and centuries picture women who hold, feed and protect small children."
+summary: "Mothers, nurses, guardians, goddesses: the hands that rocked the cradle, the voices that comforted, the ones who nourished and protected across cultures and centuries, now carved in stone, paint and ink."
 thumb: "/assets/img/writing/motherhood/00-header-first-steps.jpg"
 templateEngineOverride: njk
 permalink: /writing/motherhood/
