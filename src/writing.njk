@@ -75,13 +75,15 @@ description: Essays, translations and calls by Ahona Das.
 <section class="section" id="illustration" aria-labelledby="illustration-h">
 <div class="section-head"><h2 id="illustration-h">Illustration &amp; Design</h2></div>
 <p class="meta">Illustrations, logos and covers I have designed.</p>
-<div class="grid cols-2">
-  {%- for p in collections.illustration %}{% set img = p | postThumb %}
-  <article class="card thumb-card{% if p.data.private %} owner-only{% endif %}">{% if img %}<a class="thumb{% if p.data.thumb_fit == "contain" %} fit{% endif %}" href="{{ p.data.external_url or p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ img }}" alt="" loading="lazy" onerror="this.closest('.thumb-card').classList.remove('thumb-card');this.parentNode.remove()"></a>{% endif %}<div>
-    <p class="eyebrow">{% if p.data.date_unknown %}Date to be confirmed{% else %}{{ p.date | readableDate }}{% endif %}{% if p.data.venue %} · {{ p.data.venue | replace("Association for Children’s Literature in South Asia (ACLiSA)", "ACLiSA") }}{% endif %}</p>
-    <h3><a href="{{ p.data.external_url or p.url }}">{{ p.data.title }}</a>{% if p.data.external_url %} <span aria-label="(opens the original publication)">↗</span>{% endif %}</h3>
-    {% if p.data.summary %}<p>{{ p.data.summary | safe }}</p>{% endif %}
-  </div></article>
-  {%- endfor %}
+<div class="carousel" data-hcarousel>
+  <button class="car-btn prev" type="button" aria-label="Previous designs" data-car-prev>‹</button>
+  <ul class="car-track" tabindex="0">
+    {%- for p in collections.illustration %}{% set img = p | postThumb %}
+    <li class="car-card{% if img %} has-img{% endif %}{% if p.data.private %} owner-only{% endif %}">{% if img %}<img class="car-img{% if p.data.thumb_fit == "contain" %} fit{% endif %}" src="{{ img }}" alt="" loading="lazy" onerror="this.parentNode.classList.remove('has-img');this.remove()">{% endif %}
+      <div class="car-body"><p class="car-meta">{% if p.data.venue %}{{ p.data.venue | replace("Association for Children’s Literature in South Asia (ACLiSA)", "ACLiSA") }}<br>{% endif %}{% if p.data.date_unknown %}Date to be confirmed{% else %}{{ p.date | readableDate }}{% endif %}</p><h3><a href="{{ p.data.external_url or p.url }}">{{ p.data.title }}</a>{% if p.data.external_url %} <span aria-label="(opens the original publication)">↗</span>{% endif %}</h3></div>
+    </li>
+    {%- endfor %}
+  </ul>
+  <button class="car-btn next" type="button" aria-label="Next designs" data-car-next>›</button>
 </div>
 </section>
