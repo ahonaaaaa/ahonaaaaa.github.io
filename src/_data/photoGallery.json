@@ -870,6 +870,22 @@
         {
           "src": "/assets/img/events/ccysc-dialogues-2021/01-poster.jpg",
           "caption": "Poster for “Writing and Framing Children’s and YA Literature in South Asia and Beyond”, with Raahi Adhya (SOAS London), Rabani Garg (University of Pennsylvania) and Seran Demiral (Mimar Sinan University, Istanbul), which I hosted during my CCYSC internship. CCYSC Dialogues, 23 June 2021."
+        },
+        {
+          "src": "/assets/img/writing/chatterbox-call.jpg",
+          "caption": "Project Chatterbox (CCYSC): call for submissions, 2020."
+        },
+        {
+          "src": "/assets/img/writing/chatterbox-read-alouds.jpg",
+          "caption": "Project Chatterbox (CCYSC) read-alouds, 2020."
+        },
+        {
+          "src": "/assets/img/events/jnu-2019/01-registration-desk.jpg",
+          "caption": "At the registration desk of “What is Thinking?” (6 November 2019), JNU, held at the Convention Center and Room 212, SLL&amp;CS-I."
+        },
+        {
+          "src": "/assets/img/events/jnu-2019/02-registration-desk.jpg",
+          "caption": "At the registration desk, “What is Thinking?”, JNU, November 2019."
         }
       ],
       "group": "Museums & Exhibitions"
@@ -1009,25 +1025,6 @@
       "group": "Conferences & Events"
     },
     {
-      "id": "jnu-2019",
-      "title": "“What is Thinking?”, JNU",
-      "date": "2019-11",
-      "when": "November 2019",
-      "place": "New Delhi",
-      "kind": "Conference",
-      "photos": [
-        {
-          "src": "/assets/img/events/jnu-2019/01-registration-desk.jpg",
-          "caption": "At the registration desk of “What is Thinking?” (6 November 2019), JNU, held at the Convention Center and Room 212, SLL&amp;CS-I."
-        },
-        {
-          "src": "/assets/img/events/jnu-2019/02-registration-desk.jpg",
-          "caption": "At the registration desk, “What is Thinking?”, JNU, 2019."
-        }
-      ],
-      "group": "Conferences & Events"
-    },
-    {
       "id": "eth-zurich-2026",
       "title": "“More than Child’s Play”, ETH Zurich",
       "date": "2026-08",
@@ -1063,26 +1060,6 @@
         {
           "src": "/assets/img/events/eth-zurich-2026/11-slide-makeshift.jpg",
           "caption": "From my talk: makeshift playgrounds in primers and readers"
-        }
-      ],
-      "group": "Conferences & Events"
-    },
-    {
-      "id": "project-chatterbox",
-      "title": "Project Chatterbox, CCYSC",
-      "date": "2020-10",
-      "when": "2020",
-      "place": "Online",
-      "kind": "Event",
-      "link": "https://www.theccysc.in/essay-1",
-      "photos": [
-        {
-          "src": "/assets/img/writing/chatterbox-call.jpg",
-          "caption": "Project Chatterbox: call for submissions"
-        },
-        {
-          "src": "/assets/img/writing/chatterbox-read-alouds.jpg",
-          "caption": "Project Chatterbox read-alouds"
         }
       ],
       "group": "Conferences & Events"
