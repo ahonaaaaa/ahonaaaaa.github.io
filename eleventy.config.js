@@ -152,7 +152,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addCollection("posts", (api) =>
     api
       .getFilteredByGlob("src/writing/posts/*.md")
-      .filter((p) => p.data.in_writing !== false && !["Book reviews", "Conversations"].includes(p.data.category))
+      .filter((p) => p.data.in_writing !== false && !["Book reviews", "Conversations", "Illustration & Design"].includes(p.data.category))
       .sort((a, b) => b.date - a.date)
   );
   // Book reviews and interviews have their own pages.
@@ -160,6 +160,7 @@ export default function (eleventyConfig) {
     api.getFilteredByGlob("src/writing/posts/*.md").filter((p) => p.data.category === cat).sort((a, b) => b.date - a.date);
   eleventyConfig.addCollection("reviews", (api) => byCategory(api, "Book reviews"));
   eleventyConfig.addCollection("interviews", (api) => byCategory(api, "Conversations"));
+  eleventyConfig.addCollection("illustration", (api) => byCategory(api, "Illustration & Design"));
 
   eleventyConfig.addCollection("syllabi", (api) =>
     api.getFilteredByGlob("src/resources/syllabi/*.md").filter((p) => !p.data.draft).sort((a, b) => b.date - a.date)
