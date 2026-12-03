@@ -64,7 +64,7 @@ description: Essays, translations and calls by Ahona Das.
 <div class="grid cols-2">
   {%- for p in collections.illustration %}{% set img = p | postThumb %}
   <article class="card thumb-card{% if p.data.private %} owner-only{% endif %}">{% if img %}<a class="thumb{% if p.data.thumb_fit == "contain" %} fit{% endif %}" href="{{ p.data.external_url or p.url }}" tabindex="-1" aria-hidden="true"><img src="{{ img }}" alt="" loading="lazy" onerror="this.closest('.thumb-card').classList.remove('thumb-card');this.parentNode.remove()"></a>{% endif %}<div>
-    <p class="eyebrow">{{ p.date | readableDate }}{% if p.data.venue %} · {{ p.data.venue | replace("Association for Children’s Literature in South Asia (ACLiSA)", "ACLiSA") }}{% endif %}</p>
+    <p class="eyebrow">{% if p.data.date_unknown %}Date to be confirmed{% else %}{{ p.date | readableDate }}{% endif %}{% if p.data.venue %} · {{ p.data.venue | replace("Association for Children’s Literature in South Asia (ACLiSA)", "ACLiSA") }}{% endif %}</p>
     <h3><a href="{{ p.data.external_url or p.url }}">{{ p.data.title }}</a>{% if p.data.external_url %} <span aria-label="(opens the original publication)">↗</span>{% endif %}</h3>
     {% if p.data.summary %}<p>{{ p.data.summary | safe }}</p>{% endif %}
   </div></article>
