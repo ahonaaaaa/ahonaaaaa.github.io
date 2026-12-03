@@ -793,3 +793,7 @@ article.big-imgs img.post-img{aspect-ratio:auto;max-height:88vh;object-fit:conta
 .social-icons a { display: inline-flex; width: 36px; height: 36px; align-items: center; justify-content: center; border: 1px solid var(--rule); border-radius: 50%; color: var(--accent); text-decoration: none; }
 .social-icons a:hover, .social-icons a:focus-visible { background: var(--accent); color: var(--paper); border-color: var(--accent); }
 .social-icons svg { width: 18px; height: 18px; }
+
+/* Pages marked no_download: no printing/saving the text or images */
+.no-download img { -webkit-user-drag: none; user-select: none; pointer-events: none; }
+@media print { body:has(.no-download) main { display: none !important; } body:has(.no-download)::after { content: "This page is not available for printing."; } }

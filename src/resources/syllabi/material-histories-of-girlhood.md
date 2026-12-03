@@ -5,6 +5,7 @@ term: Course I designed · Spring 2025 (draft)
 category: Syllabus
 summary: How objects such as dolls, dresses, rings, toys, books and cookware animate the world of the girl, and how girlhood is shaped through these objects in print, across vernacular literature, autobiography, periodicals, advertisements, etiquette manuals and poetry.
 draft: false
+no_download: true
 ---
 
 <p class="meta">This is a draft syllabus and is subject to change.</p>

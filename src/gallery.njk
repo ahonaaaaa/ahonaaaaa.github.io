@@ -10,13 +10,13 @@ description: Photographs from Ahona Das's archival trips, conferences, workshops
 
 <div class="filters gal-filters" role="group" aria-label="Show photos from">
   <button type="button" data-gfilter="all" aria-pressed="true">All</button>
-  {%- for a in photoGallery.albums | publicAlbums | sort(true, false, "date") %}
-  <button type="button" data-gfilter="{{ a.id }}" aria-pressed="false">{{ a.kind }} · {{ a.when }}</button>
+  {%- for g in photoGallery.groups %}
+  <button type="button" data-gfilter="{{ g }}" aria-pressed="false">{{ g }}</button>
   {%- endfor %}
 </div>
 
 {%- for a in photoGallery.albums | publicAlbums | sort(true, false, "date") %}
-<section class="gal-album" data-album="{{ a.id }}" aria-labelledby="g-{{ a.id }}">
+<section class="gal-album" data-album="{{ a.id }}" data-group="{{ a.group }}" aria-labelledby="g-{{ a.id }}">
   <div class="gal-head">
     <h2 id="g-{{ a.id }}">{% if a.link %}<a href="{{ a.link }}">{{ a.title | safe }}</a>{% else %}{{ a.title | safe }}{% endif %}</h2>
     <p class="meta">{{ a.kind }}{% if a.place %} · {{ a.place }}{% endif %} · {{ a.when }}</p>

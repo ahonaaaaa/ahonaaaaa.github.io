@@ -306,7 +306,7 @@ document.querySelectorAll("[data-hcarousel]").forEach((c) => {
   var bs = document.querySelectorAll("[data-gfilter]");
   bs.forEach(function (b) { b.addEventListener("click", function () {
     bs.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
-    document.querySelectorAll("[data-album]").forEach(function (s) { s.hidden = b.dataset.gfilter !== "all" && s.dataset.album !== b.dataset.gfilter; });
+    document.querySelectorAll("[data-album]").forEach(function (s) { s.hidden = b.dataset.gfilter !== "all" && s.dataset.group !== b.dataset.gfilter; });
   }); });
   var lb = document.querySelector("[data-lb]"); if (!lb) return;
   var img = lb.querySelector("img"), cap = lb.querySelector("figcaption"), list = [], i = 0, last = null;
@@ -320,3 +320,6 @@ document.querySelectorAll("[data-hcarousel]").forEach((c) => {
   lb.querySelector("[data-lb-next]").addEventListener("click", function () { show(i + 1); });
   document.addEventListener("keydown", function (e) { if (lb.hidden) return; if (e.key === "Escape") close(); if (e.key === "ArrowLeft") show(i - 1); if (e.key === "ArrowRight") show(i + 1); });
 })();
+
+/* No right-click save on pages marked no_download */
+document.querySelectorAll(".no-download").forEach(function (el) { el.addEventListener("contextmenu", function (e) { e.preventDefault(); }); });

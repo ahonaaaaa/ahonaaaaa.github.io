@@ -3,7 +3,7 @@ layout: base.njk
 ---
 {% if private %}<p class="not-owner meta" style="margin-top:40px">This page is not public yet.</p>
 <p class="owner-only embargo-note">Private: only you can see this post. It is not on the public site.</p>
-{% endif %}<article class="{{ 'owner-only ' if private }}{{ 'tr-wide' if wide else 'narrow' }}{{ ' big-imgs' if big_images }}" style="margin:0 auto">
+{% endif %}<article class="{{ 'owner-only ' if private }}{{ 'tr-wide' if wide else 'narrow' }}{{ ' big-imgs' if big_images }}{{ ' no-download' if no_download }}" style="margin:0 auto">
   <header class="post-head">
     <p class="eyebrow">{{ category or "Blog" }} · {% if date_label %}{{ date_label }}{% elif date_unknown %}<span class="date-tbc">Date to be confirmed</span>{% else %}<time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>{% endif %}</p>
     <h1>{% if title_html %}{{ title_html | safe }}{% else %}{{ title }}{% endif %}</h1>

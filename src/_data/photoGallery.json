@@ -57,7 +57,8 @@
           "src": "/assets/img/gallery/csmvs-2026/12-garden.jpg",
           "caption": "In the museum garden"
         }
-      ]
+      ],
+      "group": "Museums & Exhibitions"
     },
     {
       "id": "bl-fairy-tales-2026",
@@ -172,7 +173,8 @@
           "src": "/assets/img/gallery/bl-fairy-tales-2026/27-hansel-gretel-miniature.jpg",
           "caption": "Miniature <i>Hansel and Gretel</i> with a cut-paper silhouette plate: “Then Gretel gave her a shove that sent her right in”. British Library, London."
         }
-      ]
+      ],
+      "group": "Museums & Exhibitions"
     },
     {
       "id": "bl-reading-rooms-2026",
@@ -210,7 +212,8 @@
           "src": "/assets/img/gallery/bl-reading-rooms-2026/17-printing-press.jpg",
           "caption": "Replica hand press in the British Library."
         }
-      ]
+      ],
+      "group": "Archives & Libraries"
     },
     {
       "id": "bl-treasures-2026",
@@ -240,7 +243,8 @@
           "src": "/assets/img/gallery/bl-treasures-2026/05-pooh-eeyore-pop-up.jpg",
           "caption": "<i>Winnie-the-Pooh and Eeyore’s Tail: a Pop-Up Picture Book</i>, adapted by A. Schenk from Shepard’s illustrations. London, [1953]. British Library 12828.d.52."
         }
-      ]
+      ],
+      "group": "Museums & Exhibitions"
     },
     {
       "id": "british-museum-2026",
@@ -278,7 +282,8 @@
           "src": "/assets/img/gallery/british-museum-2026/07-clay-figures.jpg",
           "caption": "Painted clay figures in a group scene."
         }
-      ]
+      ],
+      "group": "Museums & Exhibitions"
     },
     {
       "id": "young-va-2026",
@@ -365,7 +370,8 @@
           "src": "/assets/img/gallery/young-va-2026/20-etch-a-sketch.jpg",
           "caption": "Etch A Sketch, Ohio Art Company, 1970s."
         }
-      ]
+      ],
+      "group": "Museums & Exhibitions"
     },
     {
       "id": "oxford-pets-2026",
@@ -416,7 +422,8 @@
           "src": "/assets/img/gallery/oxford-pets-2026/10-ottoman-album.jpg",
           "caption": "Ottoman album, 1588. Bodleian, MS. Bodl. Or. 430."
         }
-      ]
+      ],
+      "group": "Museums & Exhibitions"
     },
     {
       "id": "oxford-bodleian-2026",
@@ -458,7 +465,8 @@
           "src": "/assets/img/gallery/oxford-bodleian-2026/14-radcliffe.jpg",
           "caption": "The Radcliffe Camera."
         }
-      ]
+      ],
+      "group": "Archives & Libraries"
     },
     {
       "id": "fitzwilliam-2026",
@@ -484,7 +492,8 @@
           "src": "/assets/img/gallery/fitzwilliam-2026/04-hurdy-gurdy.jpg",
           "caption": "Boy and girl playing a hurdy-gurdy. Ludwigsburg, c. 1765–70. Hard-paste porcelain. Given by Mrs W. D. Dickson, C.63-1950."
         }
-      ]
+      ],
+      "group": "Museums & Exhibitions"
     },
     {
       "id": "national-gallery-2026",
@@ -506,7 +515,8 @@
           "src": "/assets/img/gallery/national-gallery-2026/03-degas-dancers.jpg",
           "caption": "Edgar Degas, <i>Ballet Dancers</i>, about 1890–1900."
         }
-      ]
+      ],
+      "group": "Museums & Exhibitions"
     },
     {
       "id": "yale-2025",
@@ -573,7 +583,8 @@
           "src": "/assets/img/gallery/yale-2025/14-first-memory-card.jpg",
           "caption": "One card from the wall: “My first memory is from age… 0–1”, with a visitor’s drawing of a small animal holding a seed."
         }
-      ]
+      ],
+      "group": "Museums & Exhibitions"
     },
     {
       "id": "uiuc-oak-street-2026",
@@ -639,7 +650,8 @@
           "src": "/assets/img/gallery/uiuc-oak-street-2026/14-magazine-envelope.jpg",
           "caption": "A Hindi children’s magazine open at “<span lang=\"hi\">अपनी अपनी आदत</span>” (Each to their habit), with a posted envelope left between the pages (address blurred)."
         }
-      ]
+      ],
+      "group": "Archives & Libraries"
     },
     {
       "id": "uchicago-2026",
@@ -698,7 +710,8 @@
           "src": "/assets/img/gallery/uchicago-2026/16-stacks.jpg",
           "caption": "In the stacks, 2022."
         }
-      ]
+      ],
+      "group": "Museums & Exhibitions"
     },
     {
       "id": "cleveland-2025",
@@ -728,7 +741,8 @@
           "src": "/assets/img/gallery/cleveland-2025/05-hundred-children.jpg",
           "caption": "Painting on silk of children at play in a garden beside a balustrade, in the Chinese “hundred children” theme."
         }
-      ]
+      ],
+      "group": "Museums & Exhibitions"
     },
     {
       "id": "dolls-museum-kolkata",
@@ -790,7 +804,8 @@
           "src": "/assets/img/gallery/dolls-museum-kolkata/13-matryoshka.jpg",
           "caption": "Russian nesting dolls."
         }
-      ]
+      ],
+      "group": "Museums & Exhibitions"
     },
     {
       "id": "boys-own-library",
@@ -812,7 +827,8 @@
           "src": "/assets/img/gallery/boys-own-library/boys-own-library-committee-1935.jpg",
           "caption": "Framed photograph of the library’s Executive Committee, 1935–36. Names as printed on the mount, standing, left to right: Ahindra K. Basak, Sachindra L. Mitra, Khagendra N. Chowdhury, Nirmal K. Bose, Prodyot K. Rudra, Jiban K. De, Krishna Prosanna Ghosh, Bijoy K. De; sitting: Debi Prosanna Mitra, Banku B. Ghosh, Dr Bankim Ch. Mukherjee, Jyotish Ch. Mitra, Birendra K. Sett, Pranay K. Rudra, Jibendra Kr. Barat."
         }
-      ]
+      ],
+      "group": "Archives & Libraries"
     },
     {
       "id": "other-visits",
@@ -846,7 +862,8 @@
           "src": "/assets/img/gallery/other-visits/11-bangiya-sahitya-parishad.jpg",
           "caption": "The gate of the Bangiya Sahitya Parishad, Kolkata. The plaque above records that the Parishad’s building (<i>mandir</i>) stands on land given by Maharaja Sir Manindra Chandra Nandy."
         }
-      ]
+      ],
+      "group": "Museums & Exhibitions"
     },
     {
       "id": "wellcome-coming-of-age-2026",
@@ -956,7 +973,8 @@
           "src": "/assets/img/gallery/wellcome-coming-of-age-2026/25-quote-card-saini.jpg",
           "caption": "Quote card from the exhibition: Angela Saini, “As the ancients knew, age is not something that can be outpaced.”"
         }
-      ]
+      ],
+      "group": "Museums & Exhibitions"
     },
     {
       "id": "chla-2024",
@@ -978,7 +996,8 @@
           "src": "/assets/img/events/chla-2024/03-badge.jpg",
           "caption": "Conference badge, with a “First Time Attendee” ribbon."
         }
-      ]
+      ],
+      "group": "Conferences & Events"
     },
     {
       "id": "south-asia-2025",
@@ -992,7 +1011,8 @@
           "src": "/assets/img/events/south-asia-2025/01-cellars-to-kitchens-slide.jpg",
           "caption": "Title slide of my paper “From Cellars to Kitchens: Culinary Pathways of Childhood in South Asian Literature”, with the alphabet rhyme “Calls out O Au / Bring us rice Bara Bau”."
         }
-      ]
+      ],
+      "group": "Conferences & Events"
     },
     {
       "id": "ju-aclisa-2022",
@@ -1007,7 +1027,8 @@
           "src": "/assets/img/events/ju-aclisa-2022/01-banner.jpg",
           "caption": "Banner for “Narratives of Criminality, Punishment and Social Justice in Children’s Literature”, organised by the Department of English, Jadavpur University, with ACLiSA. I co-organised it for ACLiSA."
         }
-      ]
+      ],
+      "group": "Conferences & Events"
     },
     {
       "id": "ju-seminar-2020",
@@ -1021,7 +1042,8 @@
           "src": "/assets/img/events/ju-seminar-2020/01-certificate.jpg",
           "caption": "Certificate for my paper “Rewriting Rupkatha: An eco-feminist reading of Nabaneeta Dev Sen’s fairy tales”, at the 12th Annual Debrupa Bal Memorial National Students’ Seminar, “Cartographers of Literatures: The Arrivals and Departures of Nabaneeta Dev Sen and Manabendra Bandopadhyay”, Department of Comparative Literature, Jadavpur University."
         }
-      ]
+      ],
+      "group": "Conferences & Events"
     },
     {
       "id": "jnu-2019",
@@ -1039,7 +1061,8 @@
           "src": "/assets/img/events/jnu-2019/02-registration-desk.jpg",
           "caption": "At the registration desk, “What is Thinking?”, JNU, 2019."
         }
-      ]
+      ],
+      "group": "Conferences & Events"
     },
     {
       "id": "eth-zurich-2026",
@@ -1078,7 +1101,8 @@
           "src": "/assets/img/events/eth-zurich-2026/11-slide-makeshift.jpg",
           "caption": "From my talk: makeshift playgrounds in primers and readers"
         }
-      ]
+      ],
+      "group": "Conferences & Events"
     },
     {
       "id": "girl-book-thing",
@@ -1093,7 +1117,8 @@
           "src": "/assets/img/writing/girl-book-thing.jpg",
           "caption": "Girl, Book, Thing reading circle"
         }
-      ]
+      ],
+      "group": "Conferences & Events"
     },
     {
       "id": "chla-2025",
@@ -1108,7 +1133,8 @@
           "src": "/assets/img/writing/girlhood-things.jpg",
           "caption": "Call for papers: Tokens of Girlhoods Past"
         }
-      ]
+      ],
+      "group": "Conferences & Events"
     },
     {
       "id": "ccysc-dialogues-2021",
@@ -1122,7 +1148,8 @@
           "src": "/assets/img/events/ccysc-dialogues-2021/01-poster.jpg",
           "caption": "Poster for “Writing and Framing Children’s and YA Literature in South Asia and Beyond”, with Raahi Adhya (SOAS London), Rabani Garg (University of Pennsylvania) and Seran Demiral (Mimar Sinan University, Istanbul), which I hosted during my CCYSC internship."
         }
-      ]
+      ],
+      "group": "Conferences & Events"
     },
     {
       "id": "project-chatterbox",
@@ -1141,7 +1168,13 @@
           "src": "/assets/img/writing/chatterbox-read-alouds.jpg",
           "caption": "Project Chatterbox read-alouds"
         }
-      ]
+      ],
+      "group": "Conferences & Events"
     }
+  ],
+  "groups": [
+    "Museums & Exhibitions",
+    "Archives & Libraries",
+    "Conferences & Events"
   ]
 }
