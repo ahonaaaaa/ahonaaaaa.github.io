@@ -311,9 +311,9 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("shown", (items) => (items || []).filter((i) => i.show));
   eleventyConfig.addFilter("onArchivePage", (items) => (items || []).filter((i) => i.archive_page !== false && !(i.pending && !PREVIEW)));
-  eleventyConfig.addFilter("hidden", (items) => (items || []).filter((i) => !i.show));
+  eleventyConfig.addFilter("hidden", (items) => (items || []).filter((i) => !i.show && !i.hero_only));
   eleventyConfig.addFilter("heroItems", (items) =>
-    (items || []).filter((i) => i.show && i.hero && !i.embargo).sort((a, b) => a.hero - b.hero)
+    (items || []).filter((i) => (i.show || i.hero_only) && i.hero && !i.embargo).sort((a, b) => a.hero - b.hero)
   );
   eleventyConfig.addFilter("byDate", (items) =>
     [...(items || [])].sort((a, b) => (a.date?.sort || 0) - (b.date?.sort || 0))

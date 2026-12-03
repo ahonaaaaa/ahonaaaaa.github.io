@@ -203,6 +203,49 @@
       "undated": true
     },
     {
+      "id": "athabalopadesh",
+      "show": false,
+      "title": "Athabālōpadēś kī Pustak",
+      "title_script": {
+        "text": "अथबालोपदेशकीपुस्तक",
+        "lang": "hi"
+      },
+      "kind": "Primer",
+      "languages": [
+        "Hindi"
+      ],
+      "place": "Delhi",
+      "maker": "Gaṅgādās Jainī",
+      "publisher": "Gangadas, bookseller, Dariba Kalan, Delhi",
+      "date": {
+        "display": "c. 1900",
+        "sort": 1900,
+        "basis": "Undated; the catalogue estimates about 1900.",
+        "certainty": "inferred"
+      },
+      "holding": {
+        "library": "Library of Congress",
+        "collection": "Microfiche.",
+        "shelfmark": "Microfiche 91/70130"
+      },
+      "rights": {
+        "status": "open",
+        "basis": "Published about 1900, before 1931: public domain."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/athabalopadesh-title.jpg",
+          "w": 609,
+          "h": 900,
+          "alt": "Lithographed title page of Athabalopadesh ki Pustak, showing Ganesh above and a teacher with pupils below",
+          "caption": "Title page"
+        }
+      ],
+      "hero": 2,
+      "hero_image": "/assets/img/archive/athabalopadesh-title.jpg",
+      "hero_only": true
+    },
+    {
       "id": "mouchak-1934",
       "show": true,
       "title": "Mouchak",

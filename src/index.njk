@@ -19,10 +19,10 @@ title: Home
     <div class="covers">
       {%- for item in hero %}
       {%- set im = item.images[0] %}{% for x in item.images %}{% if item.hero_image and x.src == item.hero_image %}{% set im = x %}{% endif %}{% endfor %}
-      <figure><a href="/archive/#{{ item.id }}"><img src="{{ im.src }}" width="{{ im.w }}" height="{{ im.h }}" alt="{{ im.alt }}" {% if loop.index > 2 %}loading="lazy"{% endif %}></a></figure>
+      <figure>{% if not item.hero_only %}<a href="/archive/#{{ item.id }}">{% endif %}<img src="{{ im.src }}" width="{{ im.w }}" height="{{ im.h }}" alt="{{ im.alt }}" {% if loop.index > 2 %}loading="lazy"{% endif %}>{% if not item.hero_only %}</a>{% endif %}</figure>
       {%- endfor %}
     </div>
-    <p class="covers-caption">From the archive: a Bengali primer (1868), a Hindi primer (Delhi, c. 1900), an Urdu reader from Lahore (undated) and an English–Hindi primer (1889). <a href="/archive/">Library credits and details →</a></p>
+    <p class="covers-caption">From the archive: a Bengali primer (1868), a Hindi primer (Delhi, c. 1900; Library of Congress, Microfiche 91/70130), an Urdu reader from Lahore (undated) and an English–Hindi primer (1889). <a href="/archive/">Library credits and details →</a></p>
   </div>
 </section>
 
