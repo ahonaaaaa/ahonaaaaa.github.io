@@ -80,7 +80,7 @@ description: Essays, translations and calls by Ahona Das.
   <ul class="car-track" tabindex="0">
     {%- for p in collections.illustration %}{% set img = p | postThumb %}
     <li class="car-card{% if img %} has-img{% endif %}{% if p.data.private %} owner-only{% endif %}">{% if img %}<img class="car-img{% if p.data.thumb_fit == "contain" %} fit{% endif %}" src="{{ img }}" alt="" loading="lazy" onerror="this.parentNode.classList.remove('has-img');this.remove()">{% endif %}
-      <div class="car-body"><p class="car-meta">{% if p.data.venue %}{{ p.data.venue | replace("Association for Children’s Literature in South Asia (ACLiSA)", "ACLiSA") }}<br>{% endif %}{% if p.data.date_unknown %}Date to be confirmed{% else %}{{ p.date | readableDate }}{% endif %}</p><h3><a href="{{ p.data.external_url or p.url }}">{{ p.data.title }}</a>{% if p.data.external_url %} <span aria-label="(opens the original publication)">↗</span>{% endif %}</h3></div>
+      <div class="car-body"><p class="car-meta">{% if p.data.venue %}{{ p.data.venue | replace("Association for Children’s Literature in South Asia (ACLiSA)", "ACLiSA") }}<br>{% endif %}{% if p.data.date_label %}{{ p.data.date_label }}{% elif p.data.date_unknown %}Date to be confirmed{% else %}{{ p.date | readableDate }}{% endif %}</p><h3><a href="{{ p.data.external_url or p.url }}">{{ p.data.title }}</a>{% if p.data.external_url %} <span aria-label="(opens the original publication)">↗</span>{% endif %}</h3></div>
     </li>
     {%- endfor %}
   </ul>
