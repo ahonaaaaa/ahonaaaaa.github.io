@@ -33,6 +33,10 @@
 <style>html:not(.is-owner) .owner-only{display:none!important}html.is-owner .not-owner{display:none!important}html:not(.is-owner).splash-open,html:not(.is-owner).splash-open body{overflow:auto!important}</style>
 <script>(function(){try{if(window.claude&&window.claude.use){window.claude.use("user").then(function(u){return u.isOwner()}).then(function(ok){if(ok)document.documentElement.classList.add("is-owner")}).catch(function(){})}}catch(e){}})();</script>
 {%- endif %}
+{%- if page.url == "/" %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ahona Das","url":"{{ site.url }}/","image":"{{ site.url }}/assets/img/ahona-portrait-full.jpg","jobTitle":"PhD candidate, South Asian Languages and Civilizations","affiliation":{"@type":"CollegeOrUniversity","name":"University of Chicago"},"description":{{ site.description | dump | safe }},"knowsAbout":["Children's literature","South Asian studies","Childhood studies","Colonial education","Print culture","Bengali","Hindi","Urdu"],"sameAs":[{% for p in social.profiles %}{% if p.show %}"{{ p.url }}",{% endif %}{% endfor %}{% for p in site.profiles %}"{{ p.url }}"{% if not loop.last %},{% endif %}{% endfor %}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Ahona Das","url":"{{ site.url }}/"}</script>
+{%- endif %}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
