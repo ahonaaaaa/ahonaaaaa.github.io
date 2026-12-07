@@ -15,7 +15,7 @@ description: Photographs from Ahona Das's archival trips, conferences, workshops
   {%- endfor %}
 </div>
 
-{%- for a in photoGallery.albums | publicAlbums | galleryOrder %}
+{%- for a in photoGallery.albums | publicAlbums | sort(true, false, "date") %}
 <section class="gal-album" data-album="{{ a.id }}" data-group="{{ a.group }}" aria-labelledby="g-{{ a.id }}">
   <div class="gal-head">
     <h2 id="g-{{ a.id }}">{% if a.link %}<a href="{{ a.link }}">{{ a.title | safe }}</a>{% else %}{{ a.title | safe }}{% endif %}</h2>

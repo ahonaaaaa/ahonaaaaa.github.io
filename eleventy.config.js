@@ -76,20 +76,6 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("publicAlbums", (albums) => (PREVIEW ? albums : (albums || [])
     .map((a) => ({ ...a, photos: (a.photos || []).filter((p) => !String(p.src).startsWith("/_blob/")) }))
     .filter((a) => a.photos.length)));
-  // Gallery order (Ahona, 2026-12-03): newest first, but all "Conferences & Events" albums sit together
-  // as one block, placed where the newest of them (ETH Zurich) falls.
-  eleventyConfig.addFilter("galleryOrder", (albums) => {
-    const byDate = [...(albums || [])].sort((a, b) => String(b.date).localeCompare(String(a.date)));
-    const isConf = (a) => /^Conferences/.test(a.group || "");
-    const conf = byDate.filter(isConf);
-    const out = [];
-    let placed = false;
-    for (const a of byDate) {
-      if (isConf(a)) { if (!placed) { out.push(...conf); placed = true; } }
-      else out.push(a);
-    }
-    return out;
-  });
   eleventyConfig.addFilter("unembargoed", (items) => (PREVIEW ? items : (items || []).filter((i) => !i.embargo)));
   eleventyConfig.addFilter("publicLinks", (links) => (PREVIEW ? links : (links || []).filter((l) => !PRIVATE_URLS.includes(l.url))));
   // Standing rule (Ahona, 2026-11-26): every image in a post is the same size, except a header/title image
