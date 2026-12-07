@@ -848,10 +848,6 @@
           "caption": "The gate of the Bangiya Sahitya Parishad, Kolkata. The plaque above records that the Parishad’s building (<i>mandir</i>) stands on land given by Maharaja Sir Manindra Chandra Nandy."
         },
         {
-          "src": "/assets/img/events/south-asia-2025/01-cellars-to-kitchens-slide.jpg",
-          "caption": "Title slide of my paper “From Cellars to Kitchens: Culinary Pathways of Childhood in South Asian Literature”, with the alphabet rhyme “Calls out O Au / Bring us rice Bara Bau”. 53rd Annual Conference on South Asia, Madison, October 2025."
-        },
-        {
           "src": "/assets/img/events/ju-aclisa-2022/01-banner.jpg",
           "caption": "Banner for “Narratives of Criminality, Punishment and Social Justice in Children’s Literature”, organised by the Department of English, Jadavpur University, with ACLiSA. I was part of the ACLiSA organising team. 5–7 August 2022."
         },
@@ -1064,6 +1060,40 @@
         {
           "src": "/assets/img/events/eth-zurich-2026/11-slide-makeshift.jpg",
           "caption": "From my talk: makeshift playgrounds in primers and readers"
+        }
+      ],
+      "group": "Conferences & Events"
+    },
+    {
+      "id": "childhood-empire-2026",
+      "title": "Childhood and Empire symposium, University of Chicago",
+      "date": "2026-04",
+      "when": "April 2026",
+      "place": "Chicago",
+      "kind": "Symposium",
+      "photos": [
+        {
+          "src": "/assets/img/events/childhood-empire-2026/01-presenting.jpg",
+          "caption": "Presenting my paper at the Childhood and Empire symposium of the Nicholson Center for British Studies. The title slide reads “The Child of Technology: In the Age of Empire”."
+        }
+      ],
+      "group": "Conferences & Events"
+    },
+    {
+      "id": "south-asia-2025",
+      "title": "53rd Annual Conference on South Asia, Madison",
+      "date": "2025-10",
+      "when": "October 2025",
+      "place": "Madison, Wisconsin",
+      "kind": "Conference",
+      "photos": [
+        {
+          "src": "/assets/img/events/south-asia-2025/00-presenting.jpg",
+          "caption": "Presenting my paper “From Cellars to Kitchens: Culinary Pathways of Childhood in South Asian Literature”."
+        },
+        {
+          "src": "/assets/img/events/south-asia-2025/01-cellars-to-kitchens-slide.jpg",
+          "caption": "Title slide of my paper, with the alphabet rhyme “Calls out O Au / Bring us rice Bara Bau”."
         }
       ],
       "group": "Conferences & Events"
