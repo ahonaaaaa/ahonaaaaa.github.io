@@ -501,6 +501,27 @@
           "h": 1100,
           "alt": "Lotpot news page: a schoolgirl from Lucknow shows her robot, which won a silver medal in Toronto in March 1994",
           "caption": "“Bhāratīy chātrā ku. Jūlī ke robot ko rajat padak milā” (Indian student Julie’s robot wins silver): a news page, issue 1161, p. 30"
+        },
+        {
+          "src": "/assets/img/archive/lotpot-1017-p30-delwara.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Lotpot page on the Delwara temples at Mount Abu, with a black-and-white photograph of a carved temple interior",
+          "caption": "The Delwara temples at Mount Abu: “सफेद संगमरमरी सौंदर्य से खिलते गरिमामय मंदिर है आबू पर्वत पर देलवाड़ा के।” Issue 1017, p. 30"
+        },
+        {
+          "src": "/assets/img/archive/lotpot-1022-mount-diablo.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Lotpot fact column under a pen drawing, about a mountain in California and the first description of snow",
+          "caption": "Fact column: “अमेरिका के केलिफोर्निया प्रान्त में एक पहाड़ है, जिसका नाम माउंट डायकोलो है।” Issue 1022"
+        },
+        {
+          "src": "/assets/img/archive/lotpot-1033-p45-maa-ka-pyar.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Lotpot comic page Maa ka pyaar, three panels of mothers and children above a short story",
+          "caption": "“Māṁ kā pyār” (A mother’s love), by Suman Gupta: “इस तरह रह जाता है केवल माँ का प्यार ही प्यार।” Issue 1033, p. 45"
         }
       ],
       "alphabet": [],
@@ -540,6 +561,59 @@
           "h": 619,
           "alt": "A Hindi children’s magazine open at the story Apni apni aadat, with an old postal envelope tucked between the pages; the address is blurred",
           "caption": "“Apnī apnī ādat” (Each to their habit), p. 19, with a postal envelope left between the pages (address blurred)"
+        }
+      ],
+      "alphabet": [],
+      "observations": []
+    },
+    {
+      "id": "hindi-magazine-bal-samachar",
+      "show": true,
+      "title": "Hindi children’s magazine",
+      "title_script": {
+        "text": "बाल समाचार",
+        "lang": "hi"
+      },
+      "kind": "Periodical",
+      "languages": [
+        "Hindi"
+      ],
+      "place": "",
+      "publisher": "",
+      "date": {
+        "display": "Post-1960 (issue not identified)",
+        "sort": 1990,
+        "certainty": "uncertain"
+      },
+      "holding": {
+        "library": "University of Illinois Urbana-Champaign Library",
+        "collection": "Photographed and scanned by Ahona Das"
+      },
+      "rights": {
+        "status": "in copyright",
+        "basis": "Post-1960 publication, still in copyright. Shown at reduced size for non-commercial research and commentary; rights remain with the publisher."
+      },
+      "images": [
+        {
+          "src": "/assets/img/archive/hindi-magazine-bal-samachar-pradushan.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Children’s news page headed Bal Samachar, with a boxed headline on pollution in Delhi, Bombay and Calcutta",
+          "caption": "“Bāl samācār” (Children’s news): “दिल्ली, बम्बई व कलकत्ता में प्रदूषण” (Pollution in Delhi, Bombay and Calcutta). Issue not identified"
+        },
+        {
+          "src": "/assets/img/archive/hindi-magazine-robot-aag.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "News column headed Aag bujhayega robot, about a fire-fighting robot developed in Tokyo",
+          "caption": "“आग बुझायेगा रोबोट” (A robot will put out fires): “टोक्यो के अग्नि नियंत्रण विभाग ने एक रोबोट विकसित किया है जो आग से टकरायेगा।” Issue not identified"
+        },
+        {
+          "src": "/assets/img/archive/hindi-magazine-quran-trivia.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Fact column signed Sushil Kumar Shrivastava, about the most expensive copy of the Quran",
+          "caption": "Fact column signed Suśīl Kumār Śrīvāstav: “दुनिया की सबसे महंगी पुस्तक कुरान की वह प्रति है, जो अमीर अफगानिस्तान को फारस के शाह ने दी थी।” Issue not identified"
         }
       ],
       "alphabet": [],
@@ -635,7 +709,7 @@
       "place": "Madras",
       "publisher": "Chandamama Publications, Madras",
       "date": {
-        "display": "1972–2006",
+        "display": "1972–2009",
         "sort": 1972,
         "certainty": "documented"
       },
@@ -689,6 +763,69 @@
           "h": 1287,
           "alt": "Chandamama cover, June 2006: two women in a palace",
           "caption": "Cover, June 2006"
+        },
+        {
+          "src": "/assets/img/archive/chandamama-2001-05-p26-satyajit-ray.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Chandamama page with a painted portrait of Satyajit Ray, hand on chin, beside a short biography",
+          "caption": "“Is māh jinkī jayantī hai” (Born this month): Satyajit Ray, “उनके पिता सुकुमार राय बंगला के जाने माने लेखक और कवि थे।” May 2001, p. 26"
+        },
+        {
+          "src": "/assets/img/archive/chandamama-2001-05-p27-bharat-bhraman.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Chandamama editor’s letter Bharat Bhraman, with a cartoon boy and girl carrying cameras and binoculars",
+          "caption": "“Bhārat bhramaṇ” (Travels in India): the editor’s letter, signed Viśvam, “त्रिशा और तुहिन बड़े भाग्यशाली बच्चे हैं।” May 2001, p. 27"
+        },
+        {
+          "src": "/assets/img/archive/chandamama-p35-rasogolla-mishti-doi.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Chandamama comic page: Trisha and Tuhin in Kolkata learn about rasogolla, ledikeni and how to make mishti doi",
+          "caption": "Triśā and Tuhin in Kolkata, with a recipe for mishti doi: “रसोगुल्ला सबसे पहले १८६८ में सुतान्ती के नॉबिन चन्द्रदास द्वारा बनाया गया।” p. 35 (issue not shown on the page)"
+        },
+        {
+          "src": "/assets/img/archive/chandamama-2004-01-p25-bharat-darshak.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Chandamama page Bharat Darshak, with a painting of kites over the sea and a rock painting of figures and a bull",
+          "caption": "“Bhārat darśak” (India viewer): “Sāgar kī pūjā” (Worship of the sea) and the Bhimbetka rock shelters, January 2004, p. 25"
+        },
+        {
+          "src": "/assets/img/archive/chandamama-2004-01-pp34-35-nadi-se-laye-gaye.jpg",
+          "w": 1100,
+          "h": 618,
+          "alt": "Chandamama open at the story Nadi se laye gaye bacche, headed A folk tale from Bengal, with painted illustrations",
+          "caption": "“Baṅgāl kī ek lok kathā: Nadī se lāye gaye bacce” (A folk tale from Bengal: The children brought from the river), “एक समय एक राजा था जो अपनी प्रजा को समर्पित था।” January 2004, pp. 34–35"
+        },
+        {
+          "src": "/assets/img/archive/chandamama-2004-01-pp36-37.jpg",
+          "w": 1100,
+          "h": 618,
+          "alt": "Chandamama open at the next two pages of the Bengali folk tale, with paintings of a queen and a mendicant",
+          "caption": "“Nadī se lāye gaye bacce”, continued, January 2004, pp. 36–37"
+        },
+        {
+          "src": "/assets/img/archive/chandamama-2004-01-pp38-39.jpg",
+          "w": 1100,
+          "h": 618,
+          "alt": "Chandamama open at the last pages of the Bengali folk tale, with paintings of a parrot in a cage",
+          "caption": "“Nadī se lāye gaye bacce”, continued, January 2004, pp. 38–39"
+        },
+        {
+          "src": "/assets/img/archive/chandamama-2006-06-p66-chitra-caption.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Chandamama photo caption contest page with photographs of children and a cartoon rabbit by a postbox",
+          "caption": "“Citra kaipśan pratiyogitā” (Photo caption contest), with the winning caption “देखते बच्चे, बाहरी दुनिया के रंग-ढंग” June 2006, p. 66"
+        },
+        {
+          "src": "/assets/img/archive/chandamama-2009-02-p73-aap-ke-panne.jpg",
+          "w": 787,
+          "h": 1400,
+          "alt": "Chandamama page Aap ke panne, with a drawing of a man teaching a child to swim with a gourd, and a bael fruit",
+          "caption": "“Āp ke panne” (Your pages): “दैनिक जीवन में विज्ञान” (Science in everyday life) and medicinal plants, February 2009, p. 73"
         }
       ],
       "alphabet": [],
