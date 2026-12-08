@@ -5,6 +5,7 @@ date: '2024-10-29'
 summary: A call for papers on girlhood objects as vessels of time and memory, for
   the ChLA 2025 conference.
 category: Calls & events
+also_illustration: true
 tags:
 - girlhood
 - material memory

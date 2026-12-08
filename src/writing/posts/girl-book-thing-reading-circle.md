@@ -5,6 +5,7 @@ date: '2025-07-06'
 summary: A virtual reading group for graduate students and early-career scholars in
   girlhood studies, children’s book history and the material cultures of childhood.
 category: Calls & events
+also_illustration: true
 in_writing: false
 status: past
 tags:

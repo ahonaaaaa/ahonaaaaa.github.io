@@ -161,7 +161,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addCollection("reviews", (api) => byCategory(api, "Book reviews"));
   eleventyConfig.addCollection("interviews", (api) => byCategory(api, "Conversations"));
   eleventyConfig.addCollection("translations", (api) => byCategory(api, "Translation").filter((p) => p.data.in_writing !== false));
-  eleventyConfig.addCollection("illustration", (api) => byCategory(api, "Illustration & Design"));
+  eleventyConfig.addCollection("illustration", (api) => api.getFilteredByGlob("src/writing/posts/*.md").filter((p) => p.data.category === "Illustration & Design" || p.data.also_illustration).sort((a, b) => b.date - a.date));
+  // also_illustration: true puts a post's image in the Illustration & Design carousel too, without moving it from where it already is.
 
   eleventyConfig.addCollection("syllabi", (api) =>
     api.getFilteredByGlob("src/resources/syllabi/*.md").filter((p) => !p.data.draft).sort((a, b) => b.date - a.date)
