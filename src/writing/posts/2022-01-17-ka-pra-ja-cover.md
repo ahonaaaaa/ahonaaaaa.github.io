@@ -6,9 +6,9 @@ summary: "The cover I designed for the book ক·প্রা·জ: কঠোর
 cv: false
 ---
 
-<figure><img src="/assets/img/writing/ka-pra-ja/front-cover.jpg" alt="Front cover of ক·প্রা·জ by সুজয় কুমার দাস: a dark blue cover with square colour tiles of line drawings, including a steam train, a crab, a seahorse, a pot of sweets, a shell and children’s faces." loading="lazy"><figcaption>Front cover. Cover design by Ahona Das.</figcaption></figure>
+<figure><img src="/assets/img/writing/ka-pra-ja/front-cover.jpg" alt="Front cover of Ka·Prā·Ja by Sujoy Kumar Das: a dark blue cover with square colour tiles of line drawings, including a steam train, a crab, a seahorse, a pot of sweets, a shell and children’s faces." loading="lazy"><figcaption>Front cover. Cover design by Ahona Das.</figcaption></figure>
 
-<figure><img src="/assets/img/writing/ka-pra-ja/full-cover.jpg" alt="The full wraparound cover of ক·প্রা·জ, with the author’s photograph and biography on the back and the Ghare Baire Publication logo." loading="lazy"><figcaption>The full cover, with the back cover and spine.</figcaption></figure>
+<figure><img src="/assets/img/writing/ka-pra-ja/full-cover.jpg" alt="The full wraparound cover of Ka·Prā·Ja, with the author’s photograph and biography on the back and the Ghare Baire Publication logo." loading="lazy"><figcaption>The full cover, with the back cover and spine.</figcaption></figure>
 
 <p class="meta">সুজয় কুমার দাস (Sujoy Kumar Das), <i>ক·প্রা·জ: কঠোরভাবে প্রাপ্তবয়স্কদের জন্য</i>. ঘরে বাইরে পাবলিকেশন (Ghare Baire Publication). Hardcover, ₹250. Cover design: Ahona Das.</p>
 

@@ -666,6 +666,7 @@ article img.post-img, .rhyme figure img.post-img, .tr-figure img.post-img, .stac
 .pe-fig { margin: 0; } .pe-fig img.post-img { width: 100%; }
 .pe-fig figcaption, .pe-header figcaption { display: grid; gap: 4px; margin-top: 10px; font-size: .9rem; line-height: 1.5; }
 .pe-hi { font-family: "Tiro Devanagari Hindi", serif; font-style: normal; color: var(--ink); }
+.pe-tr { font-family: inherit; font-style: italic; }
 .pe-en { color: var(--ink); } .pe-src { color: var(--muted); font-size: .82rem; }
 @media (max-width: 640px) { .pe-grid { grid-template-columns: 1fr; } }
 .list-sub { font-size: 1.15rem; margin: 22px 0 12px; color: var(--accent); }
