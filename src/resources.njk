@@ -37,6 +37,9 @@ description: Digitised archives, repositories and communities for the history of
   {%- else %}
   <p class="meta">Reading lists will appear here.</p>
   {%- endif %}
+  {#- Misc list hidden for now (Ahona, 2026-12-08). Set show_misc to true to restore. #}
+  {%- set show_misc = false %}
+  {%- if show_misc %}
   <h3 class="list-sub" id="lists-misc">Misc</h3>
   {%- set misc = [] %}{% for n in collections.all %}{% if n.data.misc_list and not n.data.draft %}{% set misc = (misc.push(n), misc) %}{% endif %}{% endfor %}
   {%- if misc | length %}
@@ -47,6 +50,7 @@ description: Digitised archives, repositories and communities for the history of
   </div>
   {%- else %}
   <p class="meta">Other lists will appear here.</p>
+  {%- endif %}
   {%- endif %}
 </section>
 
