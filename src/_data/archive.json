@@ -542,7 +542,7 @@
       "place": "",
       "publisher": "",
       "date": {
-        "display": "Post-1960 (issue not identified)",
+        "display": "Post-1960",
         "sort": 1990,
         "certainty": "uncertain"
       },
@@ -581,7 +581,7 @@
       "place": "",
       "publisher": "",
       "date": {
-        "display": "Post-1960 (issue not identified)",
+        "display": "Post-1960",
         "sort": 1990,
         "certainty": "uncertain"
       },
@@ -599,21 +599,21 @@
           "w": 787,
           "h": 1400,
           "alt": "Children’s news page headed Bal Samachar, with a boxed headline on pollution in Delhi, Bombay and Calcutta",
-          "caption": "“Bāl samācār” (Children’s news): “दिल्ली, बम्बई व कलकत्ता में प्रदूषण” (Pollution in Delhi, Bombay and Calcutta). Issue not identified"
+          "caption": "“Bāl samācār” (Children’s news): “दिल्ली, बम्बई व कलकत्ता में प्रदूषण” (Pollution in Delhi, Bombay and Calcutta)"
         },
         {
           "src": "/assets/img/archive/hindi-magazine-robot-aag.jpg",
           "w": 787,
           "h": 1400,
           "alt": "News column headed Aag bujhayega robot, about a fire-fighting robot developed in Tokyo",
-          "caption": "“आग बुझायेगा रोबोट” (A robot will put out fires): “टोक्यो के अग्नि नियंत्रण विभाग ने एक रोबोट विकसित किया है जो आग से टकरायेगा।” Issue not identified"
+          "caption": "“आग बुझायेगा रोबोट” (A robot will put out fires): “टोक्यो के अग्नि नियंत्रण विभाग ने एक रोबोट विकसित किया है जो आग से टकरायेगा।”"
         },
         {
           "src": "/assets/img/archive/hindi-magazine-quran-trivia.jpg",
           "w": 787,
           "h": 1400,
           "alt": "Fact column signed Sushil Kumar Shrivastava, about the most expensive copy of the Quran",
-          "caption": "Fact column signed Suśīl Kumār Śrīvāstav: “दुनिया की सबसे महंगी पुस्तक कुरान की वह प्रति है, जो अमीर अफगानिस्तान को फारस के शाह ने दी थी।” Issue not identified"
+          "caption": "Fact column signed Suśīl Kumār Śrīvāstav: “दुनिया की सबसे महंगी पुस्तक कुरान की वह प्रति है, जो अमीर अफगानिस्तान को फारस के शाह ने दी थी।”"
         }
       ],
       "alphabet": [],
@@ -783,7 +783,7 @@
           "w": 787,
           "h": 1400,
           "alt": "Chandamama comic page: Trisha and Tuhin in Kolkata learn about rasogolla, ledikeni and how to make mishti doi",
-          "caption": "Triśā and Tuhin in Kolkata, with a recipe for mishti doi: “रसोगुल्ला सबसे पहले १८६८ में सुतान्ती के नॉबिन चन्द्रदास द्वारा बनाया गया।” p. 35 (issue not shown on the page)"
+          "caption": "Triśā and Tuhin in Kolkata, with a recipe for mishti doi: “रसोगुल्ला सबसे पहले १८६८ में सुतान्ती के नॉबिन चन्द्रदास द्वारा बनाया गया।” p. 35"
         },
         {
           "src": "/assets/img/archive/chandamama-2004-01-p25-bharat-darshak.jpg",
