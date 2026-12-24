@@ -3,7 +3,6 @@ title: "Sized for Small Bodies: Children’s Furniture"
 date: '2026-08-24'
 date_label: July–August 2026
 category: Photo-essay
-summary: "Furniture made to the measure of a child, and of a child’s dolls."
 thumb: "/assets/img/writing/childrens-furniture/00-header-little-buffer.jpg"
 templateEngineOverride: njk
 permalink: /writing/childrens-furniture/
