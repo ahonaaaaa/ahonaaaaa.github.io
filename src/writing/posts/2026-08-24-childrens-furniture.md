@@ -3,7 +3,6 @@ title: "Sized for Small Bodies: Children’s Furniture"
 date: '2026-08-24'
 date_label: July–August 2026
 category: Photo-essay
-summary: "A cane chair from the 1680s, a carved owl chair, a 1920s potty-chair on wheels, doll’s beds and cradles, and M. F. Husain’s lotus furniture for children."
 thumb: "/assets/img/writing/childrens-furniture/00-header-little-buffer.jpg"
 templateEngineOverride: njk
 permalink: /writing/childrens-furniture/
